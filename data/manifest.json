@@ -1,0 +1,20 @@
+{
+  "exported_at": "2026-12-09T00:19:11.214358+00:00",
+  "tables": {
+    "analysis_runs": 95,
+    "dispatches": 95,
+    "callbacks": 3609,
+    "results": 82,
+    "result_details": 82,
+    "evidence": 384,
+    "actions": 362,
+    "be_ai_usage": 320,
+    "requirements": 533,
+    "acceptance_criteria": 848,
+    "ai_jobs": 87,
+    "ai_outbox": 4739,
+    "ai_usage": 320,
+    "ai_operations": 31,
+    "ai_operation_usage": 15
+  }
+}

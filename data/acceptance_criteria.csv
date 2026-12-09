@@ -1,0 +1,849 @@
+project_id,requirement_id,text,position,id
+ca7e35cd-79c0-4891-ab00-dcf756646463,0047f204-71ae-491c-ba72-c23a977aa52a,The dashboard shall display recent workout activity.,0,39e72d24-d60c-41f8-bb5e-71bf9bc402eb
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,00f1f514-11f5-4437-a9ae-2904e7b64e0c,"The system collects full name, address, city, postal code, and country during the shipping step of checkout.",0,2f701f67-0e4d-441e-90c8-93db84c3c343
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,01c68567-6c7e-4fce-9bbd-8bb82e319523,"Product detail page shows image, name, brand, description, price, rating, review count, and stock.",0,49e9633f-82a1-4b5f-a421-3938d8635d74
+2bce1571-2649-4be1-bb5e-3b8015605820,02565e3e-4cbd-4e1a-a663-28f9310cc13a,Product recommendations must be displayed to the shopper on the product page and in the cart based on the maintained statistics.,0,6714d486-1c11-4bee-92bb-57752627fc41
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,02af326b-a86a-41eb-a9bb-d6ec004ce9e7,"the system shall provide an order-detail page showing address, method, line items, totals, and status",0,3e45fa3e-0547-4687-b122-d7966a58847e
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,02bdc25c-4efd-4e73-a2b3-110e9b879a84,The system shall allow the purchase funnel to be completable end-to-end in demo mode with no setup.,0,b50a4db4-012a-4a41-9d88-f21527b06c5e
+5109c6a8-d870-4327-a7f3-6a61ddb0d144,04e06517-0a9b-41d7-aa8d-f62df759baad,The product grid must show all products available in the catalog.,0,81073adf-d442-417e-b57b-bd9ddb3fd826
+5109c6a8-d870-4327-a7f3-6a61ddb0d144,04e06517-0a9b-41d7-aa8d-f62df759baad,Each product should display basic information such as name and price.,1,040851fe-8f7d-45ae-8789-7209d7eae2de
+2bce1571-2649-4be1-bb5e-3b8015605820,0500aa6a-abe4-4979-a185-d5ae7ef3e693,The shopper must be able to leave a shipping note with the order where enabled by the installation.,0,6d9c4833-2b10-4e1c-9fab-acc5ec057423
+ca7e35cd-79c0-4891-ab00-dcf756646463,061602a9-9d51-4b03-be5b-2f9eefa56634,The dashboard shall display weekly workout frequency.,0,65dbb401-64aa-4bc3-a287-88d739eb168c
+ca7e35cd-79c0-4891-ab00-dcf756646463,066f8dd1-5e14-4d6d-82c2-f1c92b25683c,The system shall allow users to edit or delete historical entries.,0,6544ffdf-8bce-4466-b039-55f76d205c03
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,081f9a63-6543-48ce-af3e-44062bf5f7fa,The checkout process must guide users through entering shipping and payment information.,0,51b2ffbb-b4fe-430b-9487-37a815138016
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,08434f38-9ef4-4b63-9734-cc24f14bba68,"Brand, rating, or availability filters.",0,a23caa82-5ee1-4ed9-81d0-3bceb77f2757
+2bce1571-2649-4be1-bb5e-3b8015605820,0856c64e-f2da-40fd-b3ec-4596d3458150,A logged-in customer must be able to view and edit their profile.,0,d9335442-5a93-4e1c-8636-d01a51607026
+2bce1571-2649-4be1-bb5e-3b8015605820,08f41cca-e248-4a4f-8a88-886bed6c7afc,Payment gateway callbacks must be verified for authenticity before being acted upon.,0,0dbda1c4-e102-4eed-94ce-f36053dc3c72
+2bce1571-2649-4be1-bb5e-3b8015605820,0a29b13b-3368-43cc-8b7a-1f784e3a7624,The total amount refunded for an order must not exceed the amount that was originally captured for that order.,0,87d81085-f1f0-4d7f-af79-ba46b661287b
+2bce1571-2649-4be1-bb5e-3b8015605820,0a612cc1-7259-48ad-8a42-76116ce017af,All transitions must be recorded in the activity log.,0,50b67e64-dd40-41bf-a96a-30596239c831
+2bce1571-2649-4be1-bb5e-3b8015605820,0a612cc1-7259-48ad-8a42-76116ce017af,The rollup must be driven by items.,1,86271f1f-fb5f-4f64-8cab-0b2c8f7df4d6
+2bce1571-2649-4be1-bb5e-3b8015605820,0a612cc1-7259-48ad-8a42-76116ce017af,The customer must see two tracking numbers for the shipments.,2,0c6fecd0-6cef-46fd-9ef2-e448e8519048
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,0ab887fb-c779-4b7a-882e-e3def6ec2411,"Order totals must be recomputed server-side from product IDs and quantities, ignoring client-supplied prices.",0,7fe89549-66ce-477e-8c64-e9c0f578577c
+2bce1571-2649-4be1-bb5e-3b8015605820,0bdae32b-b0ec-4ae0-a88c-7c5d36cfb548,Every admin page and API endpoint must reject requests that are unauthenticated.,0,16c3af6f-23f0-4e85-8f3a-1856bc8bbe97
+2bce1571-2649-4be1-bb5e-3b8015605820,0c3aee90-e877-45ee-ad26-84881f649bc8,The administrator must be able to discard an in-progress changeset without affecting the live content.,0,bb47768d-6706-46ab-b1fc-0ce06f2f619b
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,0cb63ff1-994a-4865-a4db-a3aef1c7c756,Unauthenticated users are redirected from protected pages.,0,a6ea1547-8a6e-4747-b198-d5addfbb16e2
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,0cc2be92-5833-4c2a-ac51-318d14b9e319,"The system loads and renders the PayPal SDK payment button during the payment step of checkout, and marks the order as paid with a timestamp upon approval.",0,4def8a3f-eeff-4c79-9a4a-17d14a12505c
+2bce1571-2649-4be1-bb5e-3b8015605820,0d380b59-2690-4076-9dfb-5eb827626768,"Rounding behaviour for tax and totals must be configurable and applied consistently across cart, checkout and order.",0,bfa56bbc-3e8b-4c17-99c8-f99731594cca
+2bce1571-2649-4be1-bb5e-3b8015605820,0d634133-fcb9-4d53-944f-8fbc0ef7e6c7,"The overall status of an order must be derived primarily from the terminal payment status, overriding any shipment progress.",0,4ff7b330-68c1-4e38-8d79-ff2aa079580d
+5109c6a8-d870-4327-a7f3-6a61ddb0d144,0d8a8bf5-cedb-48e0-811c-89d89a6a98f0,The promotional banner should be auto-advancing.,0,ccfa1ba5-a73b-4b4f-ab21-69bc01ab9395
+5109c6a8-d870-4327-a7f3-6a61ddb0d144,0d8a8bf5-cedb-48e0-811c-89d89a6a98f0,The carousel should transition smoothly.,1,69cc5c8f-9df0-48ce-afc2-48cd9deb8560
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,0f70c9bc-418e-4858-bf29-4250e0ac7857,The system must return 404 when the user does not exist.,0,403e501b-58e2-4022-a212-6d39aa7abd92
+2bce1571-2649-4be1-bb5e-3b8015605820,0f808e1c-0454-4bbd-963e-415c4a0c3211,"A shipment records a carrier, a tracking number and the items it contains.",0,4cd75256-93ea-4900-bae4-db1ba6d501a7
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,0fb87e7d-e518-44db-bd5e-3d5b6a12c354,Users must be authenticated to proceed with checkout.,0,0ab2c749-7b9e-4dde-8003-413ca0ab1001
+ca7e35cd-79c0-4891-ab00-dcf756646463,10e525a8-7e6c-48c3-9480-03bc48237905,The dashboard shall provide quick action to start a workout.,0,e8405c59-8961-42d8-aeac-24d6f297f779
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,1150c936-2b1a-4b18-80f0-803235c4b186,The system shall have a backend deployment artifact.,0,7bb970e6-13bf-4f13-ad44-96587d9d6785
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,130f2fc8-2e72-4dd4-9e4d-e3582825ba70,the system shall provide free shipping for orders above a $100 threshold,0,ca1364ef-1777-4291-9814-fcf6e236f35a
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,1347a6cf-6bb6-45c8-ab9c-8348b545ba8e,Users can complete payment using PayPal.,0,73b059d8-832e-4df3-87a1-d5d40cfd25b2
+2225df18-3438-4788-8334-fb756e3b8319,134b1d76-5a6a-4ca3-b343-905f080be0d1,Clicking the enabled start control creates a new test run.,0,598f9bdb-5e0f-4cac-bf15-7b70db8a520b
+2225df18-3438-4788-8334-fb756e3b8319,134b1d76-5a6a-4ca3-b343-905f080be0d1,The Run History list gains an entry for that run marked QUEUED or RUNNING.,1,80272948-c277-46eb-b0f5-77516e4fd3f4
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,13628243-3e1d-41df-b997-c9fe2a3ff2fc,The cart total is updated and visible to the user as they add items to the cart.,0,dd4a31df-6a5d-4241-866f-20140e034482
+2bce1571-2649-4be1-bb5e-3b8015605820,1374ccb9-ff69-44b2-8963-2f1d06c428dc,Node.js 20 or later must be used.,0,edf07a3e-be5f-44ef-a1d3-6b11bd20c92e
+2bce1571-2649-4be1-bb5e-3b8015605820,138b1343-470c-4115-a7cb-e340524e3e33,Any changes made in the page-builder must not be visible to shoppers until those changes are officially published.,0,1dac1b90-0020-4127-83c0-997b3afbe0a0
+2bce1571-2649-4be1-bb5e-3b8015605820,1393b021-d385-40f3-8f08-09d55f5a4dc3,"Checkout must be idempotent against a double submission, ensuring one payment authorization yields exactly one order.",0,96b2bbf3-9466-4cb9-9f31-d9746d01532b
+ca7e35cd-79c0-4891-ab00-dcf756646463,13d1c3a9-d75f-4b22-b282-0a12e2645697,The system shall show exercises performed.,0,4dc33c76-2b1a-4464-9857-8c04bd08fa2e
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,14e9898b-8bb4-4ff4-9b36-6d7da53f7b68,the system shall scope orders to their owner,0,168458db-d202-47f3-9d74-05afc0e476e8
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,14f1b3d4-9e53-4ffb-8a78-c76df6961528,Users can cancel or return their orders.,0,d01159bb-2382-43db-b5fd-1e4b05473d33
+2bce1571-2649-4be1-bb5e-3b8015605820,15a575e0-637a-4767-ade0-8b15cee615b2,The system must use PostgreSQL 13 or later as the data store.,0,43aae012-9879-4828-874e-8fb07ade3f35
+2bce1571-2649-4be1-bb5e-3b8015605820,15a575e0-637a-4767-ade0-8b15cee615b2,The product utilizes PostgreSQL-specific features such as JSONB and generated identity columns.,1,f429632f-c9de-4257-beb1-80ffa8b5d712
+2bce1571-2649-4be1-bb5e-3b8015605820,1607ec20-5a6f-4501-9723-7988697d8826,"To access a guest order, both the order number and the email address used during the order must be provided; the order number alone is insufficient.",0,a71b930b-2e42-4a43-a4f7-3033cfaeac68
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,174bd35a-9b8f-4503-8453-f6e6616f4449,Automated tests must be implemented for the backend and frontend.,0,5c41b2a3-42a0-48d4-b016-d3021099cbb6
+2bce1571-2649-4be1-bb5e-3b8015605820,17510903-aa5a-494f-be03-2d4af3d9f6ec,Webhook deliveries must be logged with their outcome.,0,ea49ec5e-6109-4da3-8821-93887467fd34
+2bce1571-2649-4be1-bb5e-3b8015605820,17510903-aa5a-494f-be03-2d4af3d9f6ec,Failed deliveries must be retried on a backoff schedule.,1,c9b5893c-a45a-4898-930b-006feed897b6
+2bce1571-2649-4be1-bb5e-3b8015605820,17510903-aa5a-494f-be03-2d4af3d9f6ec,Failed deliveries must be able to be retried manually.,2,422fe693-c410-45f1-9a97-59c5c35c66f2
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,179f9566-0cdc-421e-bf39-d7b208c4fec7,The system successfully integrates with a third-party payment provider for processing payments.,0,d9207d1a-ba55-48ed-b026-57568dab096a
+2bce1571-2649-4be1-bb5e-3b8015605820,17e9379d-3964-4d09-86cc-0ed16bac9411,"An administrator must be able to refund an order in full or in part, with each refund recorded and the payment status reflecting the cumulative amount.",0,5431e552-f450-4014-8d18-2d949afa3ac1
+ca7e35cd-79c0-4891-ab00-dcf756646463,180a9fb7-7593-4389-8554-16cd77a279c5,The system shall allow users to browse available exercises.,0,1a1bd790-6802-42e2-a169-557310798202
+2bce1571-2649-4be1-bb5e-3b8015605820,183cf55a-c453-4c39-8261-7300dce02c47,The system must not include gift cards as a payment method.,0,b7277074-0900-4d5f-aafd-c2f8efb24b01
+2bce1571-2649-4be1-bb5e-3b8015605820,183cf55a-c453-4c39-8261-7300dce02c47,The system must not include store credit as a payment method.,1,0b6a4a30-a59f-4051-b7c2-428cc093d82c
+ca7e35cd-79c0-4891-ab00-dcf756646463,199eda98-6bc0-4a7f-aa1b-03bb1fbec365,The system shall allow users to track goal completion.,0,430f1bcd-26e3-4f73-8a45-1940d9f2b2b5
+2bce1571-2649-4be1-bb5e-3b8015605820,1a1fd01a-c859-420b-a297-5f4abcb707ba,Transactional email must not be sent.,0,dc688382-8dec-413a-943d-6cca82f247b1
+2bce1571-2649-4be1-bb5e-3b8015605820,1a1fd01a-c859-420b-a297-5f4abcb707ba,Order placement must still succeed.,1,9559f402-150d-445f-bf4c-d99855efc261
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,1afa30df-f5c2-44a6-b532-55cdee034724,The system allows admins to manage user accounts.,0,7be53beb-33b8-4fbc-95da-a5b09e2c92d9
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,1b1fd2ba-cfa8-4165-9d18-ffa7f2845235,Complete select account to link according to FR-008 acceptance criteria.,0,acdd2821-a06f-4263-af1c-c29035b161db
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,1b1fd2ba-cfa8-4165-9d18-ffa7f2845235,Complete enter and submit patient information according to FR-009 acceptance criteria.,1,32c4604a-bb06-4c72-9a5e-c3d616d98b5d
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,1b1fd2ba-cfa8-4165-9d18-ffa7f2845235,Complete complete onboarding and confirm according to FR-010 acceptance criteria.,2,f7d2b295-9587-421f-b27a-c8fe069966ae
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,1bba79f8-15a1-490c-b59c-5d97b3ebd7c9,The checkout process includes visual indicators of progress through the steps.,0,48b2acd5-1a7d-41ab-8f68-f8b780b3f594
+ca7e35cd-79c0-4891-ab00-dcf756646463,1bc9d6f8-f47b-4e80-a2e3-fa81db11ee9a,Layouts adjust appropriately to different screen sizes.,0,310f7294-baa0-4a04-a9db-78e2933aa3dc
+2bce1571-2649-4be1-bb5e-3b8015605820,1c25c445-09c0-4ef0-b373-6c6ddd780e85,Shipment status can be updated based on carrier tracking data provided by an extension.,0,34af986e-f5fa-4fe7-93d9-7e3980c795b7
+2bce1571-2649-4be1-bb5e-3b8015605820,1c3ffd4e-2c9d-4db3-b002-358a91657c70,A developer must be able to run a dev server.,0,7fb3e74f-a149-4b0c-9b7c-e673d3eb6dec
+2bce1571-2649-4be1-bb5e-3b8015605820,1c3ffd4e-2c9d-4db3-b002-358a91657c70,The dev server must rebuild and hot-reload changed code.,1,3b3147b2-cec1-4c1a-9bfa-8b7eaad44287
+2bce1571-2649-4be1-bb5e-3b8015605820,1c746990-f2bf-4305-a41e-74f92099455c,The system shall implement bounded delivery for webhook receivers to prevent unbounded delivery backlog.,0,0fdd7984-c212-444b-ad7c-4e6dcabe9166
+2bce1571-2649-4be1-bb5e-3b8015605820,1c9ca93f-670d-4f74-83aa-87afcbfcb179,Each product must have an independent stock quantity and stock-availability flag for inventory tracking.,0,dd766a8d-d41a-4c89-a7cf-0c4d6f150482
+2bce1571-2649-4be1-bb5e-3b8015605820,1cd9ca05-338a-4abd-9ab4-1aa15831a755,"Administrators can add, edit, and delete product information.",0,ac9b130f-18db-4f51-a143-18b06b6616fa
+2bce1571-2649-4be1-bb5e-3b8015605820,1cd9ca05-338a-4abd-9ab4-1aa15831a755,Administrators can manage category information.,1,20d5f54a-87ee-4848-ae9f-42e529f28ee8
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,1dc5a2cd-c1e2-405b-ab72-dfa4c65461d6,"A visitor SHALL be able to register with name, email, and password.",0,c91e54d6-7f2d-41e4-9b4d-dfeb2d9506b7
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,1dc5a2cd-c1e2-405b-ab72-dfa4c65461d6,Email addresses SHALL be unique across users.,1,e3c0b80a-afc5-401d-aa1d-af4b401b2f0b
+2bce1571-2649-4be1-bb5e-3b8015605820,1dd38ea3-72aa-4d3b-beec-965c8b5b0701,The shipment status must update to shipped.,0,f1699951-14b0-48fc-ab1d-d76677ee5e05
+2bce1571-2649-4be1-bb5e-3b8015605820,1dd38ea3-72aa-4d3b-beec-965c8b5b0701,Both parcels must be listed with their respective tracking numbers.,1,820bcf0c-1c34-436b-bdb0-12515637e135
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,1e08c96b-9701-410e-8c62-c731e2a25cfd,The system creates the order server-side and redirects the visitor to the order-detail page after the order is placed.,0,cefa8ae3-87c0-4e03-b295-e346e3172e47
+2bce1571-2649-4be1-bb5e-3b8015605820,1fdb1fdc-4cee-4133-ad53-ed9003eb48a9,Stripe API Card payments must be unavailable.,0,851bab2f-d105-4a8d-9fe5-53dafe7c02a1
+2bce1571-2649-4be1-bb5e-3b8015605820,1fdb1fdc-4cee-4133-ad53-ed9003eb48a9,Other payment methods must remain unaffected.,1,3efde7cb-f7ba-423a-b2ef-1e80f1dee83e
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,20e8ad34-bf82-4bfd-9d40-fdf26c0493f0,The payment UI is no longer visible after the order is paid.,0,52a07f38-a126-47b5-905b-140a5ce686c7
+2bce1571-2649-4be1-bb5e-3b8015605820,238f4352-4682-4fb4-b2d4-2ce71dff1cc0,"The changeset must be published, and the live homepage must update atomically.",0,797552e0-0bf0-4157-9fb0-f8f755aa5ead
+ca7e35cd-79c0-4891-ab00-dcf756646463,24c6a8e0-8d64-4c51-94a8-48564666bd87,Users can edit existing workout records.,0,6740f55a-8007-43b9-b355-61e3472d14c0
+ca7e35cd-79c0-4891-ab00-dcf756646463,24c6a8e0-8d64-4c51-94a8-48564666bd87,Users can delete workout records.,1,7fcab57d-bffe-4f61-914a-65a24b1d8f54
+ca7e35cd-79c0-4891-ab00-dcf756646463,2557495b-2f5c-4989-99b8-12ecf38ac34f,Users can successfully filter exercises.,0,e6a70cbf-cf15-444c-b40a-e2920cca7d16
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,2570f92e-cfd2-4a58-af5a-14afb877f015,Complete review pain logs according to FR-011 acceptance criteria.,0,decbc9c4-4b1c-4b07-88e0-f373c89576e8
+2bce1571-2649-4be1-bb5e-3b8015605820,26a7ddab-6c48-49fb-8795-f24e6374063b,An administrator can create a landing page from page-builder content and publish it at a chosen URL.,0,64fdee27-cce2-43f2-8fb6-2723e8288dbb
+2bce1571-2649-4be1-bb5e-3b8015605820,2754f0f6-068e-4698-a673-f6f53354fa8c,The user can proceed to checkout without creating an account.,0,656ecac3-3d4d-44c7-8136-f8cf7a9b0caf
+2bce1571-2649-4be1-bb5e-3b8015605820,2754f0f6-068e-4698-a673-f6f53354fa8c,The user can enter an email address.,1,91eeabf2-7ed5-40a0-afe0-aa8488c3591e
+2bce1571-2649-4be1-bb5e-3b8015605820,2754f0f6-068e-4698-a673-f6f53354fa8c,The user can enter a shipping address.,2,52377dfa-8669-4769-a1ae-b7e433343a2a
+ca7e35cd-79c0-4891-ab00-dcf756646463,2832a449-cf21-4d04-af96-81fa6615f44d,Users can successfully record the weight used for exercises.,0,45d872a5-c105-442e-ac77-3fc94c4455f0
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,28cb927d-8ba2-4a0d-9cad-5d31128d9dd2,Loading and error states for every asynchronous fetch.,0,89f8e8ce-60ef-43d5-9bd3-41c306b988d5
+2bce1571-2649-4be1-bb5e-3b8015605820,29171920-c723-450d-95d6-9a66ea5ca437,Users can access the product catalog.,0,525cae15-beaa-41e2-b0c6-0f9d2c874d4c
+2bce1571-2649-4be1-bb5e-3b8015605820,29171920-c723-450d-95d6-9a66ea5ca437,"Users can see product details including name, price, and description.",1,107e81ee-fffb-4f55-a66a-7875e806283d
+811d1e2d-569d-4420-a913-91b541bdf47a,29ff8eb2-6a8a-4887-be12-740033a37ea2,Product listings are displayed.,0,d12840cb-b735-48d1-bd9b-a7079c912fa1
+811d1e2d-569d-4420-a913-91b541bdf47a,29ff8eb2-6a8a-4887-be12-740033a37ea2,Products have visible names.,1,848c693c-e990-4a85-b9b4-e7a13e4ada66
+811d1e2d-569d-4420-a913-91b541bdf47a,29ff8eb2-6a8a-4887-be12-740033a37ea2,Product prices are displayed.,2,bc1d850d-c90e-45fa-8df9-ccfc6b242e07
+811d1e2d-569d-4420-a913-91b541bdf47a,29ff8eb2-6a8a-4887-be12-740033a37ea2,Product images render correctly.,3,69d78967-61dc-4fa1-8c16-ae39e7b0bf5e
+811d1e2d-569d-4420-a913-91b541bdf47a,29ff8eb2-6a8a-4887-be12-740033a37ea2,Users can interact with product listings.,4,03a83cb8-8b10-424b-ad30-de0577cf35c1
+2bce1571-2649-4be1-bb5e-3b8015605820,2a7468de-df14-41f5-8e15-8012b2ce998a,The administrator must be able to preview the page without affecting the live store.,0,c7e9eabd-b719-466a-8497-be5a676c6539
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,2b0b1cd9-92e7-474a-b3b5-46316087c178,The system must maintain cart and session data per browser.,0,d3e269c2-37e2-4158-9c0c-6560940a56bb
+2bce1571-2649-4be1-bb5e-3b8015605820,2c10d6bf-45df-4a3d-a3d0-af764a074105,The blog has a home page.,0,3efa0142-0f79-47cf-a63b-c671f20cefa4
+2bce1571-2649-4be1-bb5e-3b8015605820,2c10d6bf-45df-4a3d-a3d0-af764a074105,The blog has category pages.,1,a82c0f20-5d6a-4b10-b22a-433d1525c897
+2bce1571-2649-4be1-bb5e-3b8015605820,2c10d6bf-45df-4a3d-a3d0-af764a074105,The blog has tag pages.,2,a11c1bfa-d0cb-468a-b156-03b2630a9f0c
+2bce1571-2649-4be1-bb5e-3b8015605820,2c10d6bf-45df-4a3d-a3d0-af764a074105,The blog has individual post pages.,3,18c0c8ba-be09-443d-a0bd-50cc28760ef5
+2bce1571-2649-4be1-bb5e-3b8015605820,2c7b3e53-0377-425b-aed2-4408785600f7,"An administrator must be able to attach shipping methods to a zone and set a rate per method, which can be flat or calculated from cart total or weight.",0,2024f55f-3bd8-468e-8433-f65324733306
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,2d195230-37c2-4252-b6e0-50cc5188e14e,The backend deployment pipeline is implemented.,0,5d7edb30-7626-4a88-be6f-9700deef3b53
+2225df18-3438-4788-8334-fb756e3b8319,2d1e8f0f-58b1-4d5c-a7f0-c9902f4f1f03,The panel must report that 1 requirement is selected after 'Product Detail Page' is selected.,0,3fd0906a-c15f-41b9-9453-66d60485b51c
+2225df18-3438-4788-8334-fb756e3b8319,2d1e8f0f-58b1-4d5c-a7f0-c9902f4f1f03,The start control must be enabled after 'Product Detail Page' is selected.,1,c1e465d0-edfb-45e2-b270-27cdbd5e6eb8
+2bce1571-2649-4be1-bb5e-3b8015605820,2e38f399-4eb1-49e6-a8fb-45c6d3077ed5,A shopper must be able to perform keyword searches in the catalog and receive relevant product matches.,0,691db600-1dfe-430a-a8fa-7037d8b84277
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,2e996484-ef2d-4f52-a1c0-8d35479e1e4f,The SDK script is injected only once and reused for all relevant operations.,0,f46934a7-b518-4b09-aab6-658527498a2b
+ca7e35cd-79c0-4891-ab00-dcf756646463,301d2785-167d-4eea-bc3f-e9ab9aecb673,Users can view a list of exercises.,0,cd95c215-4de9-4202-a084-595715622e62
+ca7e35cd-79c0-4891-ab00-dcf756646463,301d2785-167d-4eea-bc3f-e9ab9aecb673,Users can search for specific exercises by name or category.,1,0c753afc-7ddf-4e00-b8b8-6c00e7da9548
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,30411df3-b525-40a8-a0a4-23f1d46b2f0f,the system shall create an order with an immutable priced line-item snapshot,0,58206b8c-533b-49c2-9955-d6d3857fb426
+2bce1571-2649-4be1-bb5e-3b8015605820,304d4b55-fb3f-4c97-8337-e7944f8c529b,"An operator can create a shipment covering some or all of the order’s items, repeatedly, until all items are accounted for.",0,37e4d598-0946-444f-8f71-d51b485f41fd
+5109c6a8-d870-4327-a7f3-6a61ddb0d144,30c3b4a2-dbde-4c8c-b73c-f719f3b097f5,Registration must require confirmation of the password.,0,5349696b-735d-4f87-a1be-f03ce64f10df
+5109c6a8-d870-4327-a7f3-6a61ddb0d144,30c3b4a2-dbde-4c8c-b73c-f719f3b097f5,Duplicate email registration should be rejected with a clear message.,1,f9469ef8-fb29-4c5a-8f5e-ccc08a8aa22f
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,314d63b5-ee2e-4525-a902-90a86a2dff55,REACT_APP_API_URL must be set for Live mode to connect to the Express API and MongoDB.,0,3f142560-92ec-4e2e-a94c-99604c5a5437
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,319f94c8-e6bb-4cbc-8b8f-db39ee916958,The installation process must accommodate the specified dependency installation requirement.,0,63119bac-2321-4282-8b6b-17ddcbc63979
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,32ea375d-dd64-4ccb-b4a5-f8f5a01ca170,The checkout step 1 form collects the user's full name.,0,e5f9a6cb-ea49-4f1a-b667-ff5a50b7b900
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,32ea375d-dd64-4ccb-b4a5-f8f5a01ca170,The checkout step 1 form collects the user's address.,1,3578ae2b-fc26-450f-acff-bb2d877228d9
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,32ea375d-dd64-4ccb-b4a5-f8f5a01ca170,The checkout step 1 form collects the user's city.,2,cb85b51f-b48a-4fca-bc1a-416939eb9ead
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,32ea375d-dd64-4ccb-b4a5-f8f5a01ca170,The checkout step 1 form collects the user's postal code.,3,9b4d96cf-b8fb-4fcf-8d49-9d1134477c5d
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,32ea375d-dd64-4ccb-b4a5-f8f5a01ca170,The checkout step 1 form collects the user's country.,4,a82e23cd-7a1f-4d10-97c5-747f9a294d94
+2bce1571-2649-4be1-bb5e-3b8015605820,33f8ee0f-75a8-4173-ba29-6eddebfaf9df,The integrator must be able to download the product import template.,0,d9bb6512-2306-4928-af90-ef4e2d896347
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,34068225-7fa8-4933-ae6d-a8d645d019d2,The system allows the visitor to open Order History and see the order listed with its paid status.,0,ca3e49c2-9d75-49f9-acd7-c762947428ef
+2bce1571-2649-4be1-bb5e-3b8015605820,342da5aa-48e5-4640-a4e7-9bba7af2904a,The system must not treat returns (RMA) as a first-class entity.,0,1266b75d-febd-4a1e-a8fc-097375a34af1
+2bce1571-2649-4be1-bb5e-3b8015605820,34c2a85f-1b48-4105-ab31-eb9afd6a61ee,The shopper must receive an order-confirmation email where enabled by the installation.,0,692f9f50-dc4d-44f2-bc22-6b34121689ca
+2bce1571-2649-4be1-bb5e-3b8015605820,353a216c-2bdd-46e0-ba81-a435f68eef43,The developer must be able to scaffold a module in the project's extension directory.,0,54ad912f-6219-49a7-899c-b2a042060b36
+2bce1571-2649-4be1-bb5e-3b8015605820,355f5e5e-c79e-4f58-ba1f-de39849af121,"Database schema changes must be delivered as ordered, versioned migrations.",0,367555b9-fba0-4a2f-b640-11b8ebdea942
+2bce1571-2649-4be1-bb5e-3b8015605820,355f5e5e-c79e-4f58-ba1f-de39849af121,Migrations must run automatically on start-up.,1,0d51ad51-ecd8-4b7d-9ebf-1a26916516c6
+2bce1571-2649-4be1-bb5e-3b8015605820,3568675d-a02d-4a22-b2f5-6996fbf5f18a,The system shall include an admin permission model if its absence blocks adoption by merchants with more than a handful of staff.,0,412933de-e71a-4a4e-b5e8-b1072ac4bddc
+ca7e35cd-79c0-4891-ab00-dcf756646463,357bae12-c0e1-44ab-8399-e2915ba03899,The system shall allow users to search exercises by name.,0,eabb960c-a9a4-482d-a33c-5e501312f8ac
+2225df18-3438-4788-8334-fb756e3b8319,35808b30-978b-4641-90d7-8a710dd40d74,The Test Runs page of the Amazon-Clone project is at the path /projects/caedb8eb-0cf7-4445-940f-fbd4ab8310a3/runs and its 'Start a new run' panel lists the approved requirement named 'Product Detail Page' as a selectable choice.,0,8ced0ca8-f90e-45bd-a980-a90e969206b1
+2225df18-3438-4788-8334-fb756e3b8319,35808b30-978b-4641-90d7-8a710dd40d74,"When no requirement is selected, the panel reports that 0 requirements are selected and the start control is disabled.",1,bf62c907-fdc6-4586-8741-fba52ede6499
+2225df18-3438-4788-8334-fb756e3b8319,35808b30-978b-4641-90d7-8a710dd40d74,Selecting 'Product Detail Page' updates the panel to report that 1 requirement is selected and enables the start control.,2,4bbfcef6-8a33-4816-94bc-a8100d4a345c
+2225df18-3438-4788-8334-fb756e3b8319,35808b30-978b-4641-90d7-8a710dd40d74,"Activating the enabled start control creates a new test run, and the page confirms the creation.",3,aa1f7f08-acc3-46b6-95bd-c3cd0d0f520d
+ca7e35cd-79c0-4891-ab00-dcf756646463,35d251d1-04a0-474d-9c8f-68f5bc257a95,Users can successfully update their body measurements.,0,00e0e7ee-7cb1-41b0-a570-bfb9f8963cdb
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,36f1bec7-0982-4eea-8e3f-330de832838b,"The transaction ID, status, timestamp, and payer email are stored after a successful payment.",0,a9cbf594-645a-49a5-99ea-9843de9164e4
+2bce1571-2649-4be1-bb5e-3b8015605820,37242d11-6db1-4387-b71e-15188d4abab1,The administrator must be able to open the page builder for the homepage.,0,9c80b7eb-457e-4911-9bc6-360bac6b5cfb
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,375bb01e-199f-43fb-a68f-52a30827d79a,The seeded account credentials are admin2023@gmail.com and password 1234.,0,d05dc900-4fc8-46f2-a976-599ff00a53aa
+2bce1571-2649-4be1-bb5e-3b8015605820,375e7932-7ab3-4ddc-831e-f8323f8f0076,An administrator must be able to define packages with dimensions and weight for rate calculation and label generation.,0,175a164f-ae53-4966-9164-4954de11ab47
+2225df18-3438-4788-8334-fb756e3b8319,379f454d-1e63-42d1-a73c-1fde846c1936,Activating the start control must create a new test run.,0,644d50ea-8a92-4910-8719-ed0b661160e2
+2225df18-3438-4788-8334-fb756e3b8319,379f454d-1e63-42d1-a73c-1fde846c1936,The page must confirm that the run has started without navigating away from the current page.,1,67285209-66b7-4a03-b899-d03d8acfd0f7
+2bce1571-2649-4be1-bb5e-3b8015605820,37d87be6-89b2-4b82-a608-abfc5f87de7d,An administrator must be able to define tax classes and assign one to each product.,0,4a7974ba-54a4-4f42-b71a-fed9e763e9ae
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,38364fcb-888f-455a-9723-0a91bb60b247,"Users can register by providing their name, email, and password.",0,c69a25c7-a003-4947-b2f4-408f79bf03c5
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,383ccfbd-aa9d-4836-b25f-62acaffc9ac6,Cart contents remain intact after a page reload or browser restart.,0,db52ee19-23f6-4b81-9659-6ac4dcaaf37d
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,384f10d3-8e44-4d3a-9e19-6163141458ce,the system shall list the signed-in user’s own orders in the order history,0,22843754-33d2-4bce-924e-b356e9b296ce
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,38505d54-d5d9-4eb0-86c4-9696a56e766e,Clear-filters control resets the price band.,0,ef6534a0-1c21-45bd-a754-b0b923768f19
+2bce1571-2649-4be1-bb5e-3b8015605820,38d27c0f-67b5-4203-b4e4-5c932359e3b2,"The integrator must be able to download the rejected rows, fix them, re-upload, and re-check the file.",0,008d85ad-2530-4d3f-83fc-a60a63ebab6f
+ca7e35cd-79c0-4891-ab00-dcf756646463,3901a535-86f0-4a7b-b506-c56b962a75e7,The application operates smoothly on mobile devices.,0,e823ae14-9dd2-404c-8f0c-fd36981e2d2c
+2bce1571-2649-4be1-bb5e-3b8015605820,39b07f22-5e0a-4cdc-9a0c-877d2ce19f9e,Extensions must only be registered during the start-up phase.,0,c1c01a5b-0133-4395-8894-a8f430b009ac
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,39d39540-3c6c-4361-b5d9-df692165206a,The system can operate in demo mode without requiring backend infrastructure.,0,25157ee4-d95f-42af-95b5-a1ed02bf3cd9
+ca7e35cd-79c0-4891-ab00-dcf756646463,39f20c78-0279-46ea-b58b-5d0164da5645,Users can successfully register an account.,0,9c1d3433-56b7-4a8d-b4b8-321c6619d816
+ca7e35cd-79c0-4891-ab00-dcf756646463,39f20c78-0279-46ea-b58b-5d0164da5645,Users can successfully log in to their account.,1,e9b70d3d-2250-471c-837a-d33ca510ccee
+2bce1571-2649-4be1-bb5e-3b8015605820,3a68e920-4238-48f9-b156-9c027743e688,The administrator must be able to define metafields for products.,0,e97edbc4-6dbb-4b36-a270-604506514341
+2bce1571-2649-4be1-bb5e-3b8015605820,3a68e920-4238-48f9-b156-9c027743e688,The administrator must be able to define metafields for categories.,1,28e68c2e-bc1e-4bde-ae05-1834787cf3e7
+2bce1571-2649-4be1-bb5e-3b8015605820,3a68e920-4238-48f9-b156-9c027743e688,The administrator must be able to define metafields for customers.,2,e55f10a4-5eb5-4b27-a81d-12fa4c3824d9
+2bce1571-2649-4be1-bb5e-3b8015605820,3a68e920-4238-48f9-b156-9c027743e688,The administrator must be able to define metafields for orders.,3,8619daca-72f3-495b-9e83-601c3c5471aa
+2bce1571-2649-4be1-bb5e-3b8015605820,3a68e920-4238-48f9-b156-9c027743e688,The administrator must be able to define metafields for the shop itself.,4,3ce94ce6-7dfb-48f0-80d5-141512998d9f
+2bce1571-2649-4be1-bb5e-3b8015605820,3a68e920-4238-48f9-b156-9c027743e688,The administrator must be able to edit the values of metafields.,5,99930f53-e6b8-437a-8bd3-25ae253352f6
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,3a6d2654-55f6-4742-a739-7c3490e422f2,The debug console.log(userInfo) must be removed from every header render.,0,a9a2739e-34b4-420d-86d9-12022ea64ea5
+2bce1571-2649-4be1-bb5e-3b8015605820,3ad72e63-3abd-4b22-a633-33c12aa53be9,Shipping rate conditions must be expressible as a minimum or maximum order total.,0,35fe297a-e01e-4543-a6da-0f34323f012c
+2bce1571-2649-4be1-bb5e-3b8015605820,3adaa857-26e9-44b1-a008-4283e29eca29,Orders that are abandoned during payment must be cancelled automatically after a specified interval.,0,b9e6dc76-e03a-4893-8ac7-a8745c1e863a
+2bce1571-2649-4be1-bb5e-3b8015605820,3b244cc2-b0e3-471f-a7aa-1093a333f1e9,A reader can react to a post.,0,0b1c5b57-9da3-48ba-a03b-12ecd8aa7642
+2bce1571-2649-4be1-bb5e-3b8015605820,3b244cc2-b0e3-471f-a7aa-1093a333f1e9,A reader can like a comment.,1,1b84cc65-85f9-4730-a55c-2b2ddaa6e1de
+2bce1571-2649-4be1-bb5e-3b8015605820,3b244cc2-b0e3-471f-a7aa-1093a333f1e9,Each reader’s reaction counts once.,2,33912e0a-3deb-4c97-a2a6-9a7d7d746ca7
+2bce1571-2649-4be1-bb5e-3b8015605820,3b85331f-a2a1-40d9-99bb-0e94d02c2c76,The user can pay using a card.,0,3009eddf-9630-4881-ae22-7bc1addc186e
+2bce1571-2649-4be1-bb5e-3b8015605820,3b85331f-a2a1-40d9-99bb-0e94d02c2c76,The payment must be authorised successfully.,1,c2fa9219-c1f6-4b1e-93e5-a8cae1364f98
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,3cf15b27-c55a-4ffb-b79b-edd8a748b812,The PayPal JavaScript SDK must be successfully loaded from paypal.com during runtime.,0,fe3e69de-fd04-49e2-9380-5292946362df
+2bce1571-2649-4be1-bb5e-3b8015605820,3d1ed0b0-2ef3-4e35-8145-aac4f4dceceb,A shopper can submit a contact form.,0,10548bd0-0de3-4d68-a78c-dc03ecb46222
+2bce1571-2649-4be1-bb5e-3b8015605820,3d1ed0b0-2ef3-4e35-8145-aac4f4dceceb,Submissions are queued for administrator review.,1,1b71a414-ab79-4ae2-b518-2a089be36f49
+2bce1571-2649-4be1-bb5e-3b8015605820,3d1ed0b0-2ef3-4e35-8145-aac4f4dceceb,Submissions can be marked handled.,2,e9145d00-a6bc-4cf3-8d8e-922ddab911c3
+2bce1571-2649-4be1-bb5e-3b8015605820,3d1ed0b0-2ef3-4e35-8145-aac4f4dceceb,Submissions can be deleted.,3,0da79a92-00b0-419c-b4fc-75ff1a1e01e0
+ca7e35cd-79c0-4891-ab00-dcf756646463,3e0c684e-fbcd-43c3-a6f3-f1c965508da2,The system shall track total workout volume.,0,797fce8c-5c41-4c47-8f7c-00c06ba65167
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,3efc9443-7cda-4a10-bb7f-9b94463b1c68,The application operates fully in demo mode without backend dependencies.,0,56aba040-a7a1-4fc9-857f-282dc7383f66
+811d1e2d-569d-4420-a913-91b541bdf47a,3fec6fa1-f71b-4eae-b8ba-60bc031962c8,Product details can be opened.,0,c4a50826-0f58-4987-8d41-ecf81a3b0881
+811d1e2d-569d-4420-a913-91b541bdf47a,3fec6fa1-f71b-4eae-b8ba-60bc031962c8,Product information is visible.,1,ecb0decf-11e9-418d-a1cd-f28c1944a139
+811d1e2d-569d-4420-a913-91b541bdf47a,3fec6fa1-f71b-4eae-b8ba-60bc031962c8,Product images display correctly.,2,94ca2d95-1110-4254-bef3-ee54259b39f2
+811d1e2d-569d-4420-a913-91b541bdf47a,3fec6fa1-f71b-4eae-b8ba-60bc031962c8,Users can navigate back to the catalog.,3,070a409e-7b50-4026-ad16-802faea04b02
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,3ff064da-ffd5-4879-a94a-d56546b90ebc,The order-summary screen displays detailed information about shipping and tax before final confirmation.,0,7aa8bf0a-bf55-4b41-a69c-28cb19e652ab
+2bce1571-2649-4be1-bb5e-3b8015605820,40ad7b45-cf9e-441f-a5f5-ca11ce28b0a5,"All monetary values must be consistently stored and calculated in the store's currency, with a defined scale and a single rounding point applied uniformly across cart, checkout, order, and refund processes.",0,8f29ec19-862b-4439-aa81-24bcbbaf3593
+2bce1571-2649-4be1-bb5e-3b8015605820,4141dee2-a2c4-4d6b-93c3-dc538f4a053e,An administrator must be able to define customer groups and assign customers to those groups.,0,22fced53-f01a-4c02-874c-560585d62059
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,41b50038-35cc-4402-a7d7-10b360a7a2f9,The system must allow fetching and filtering of the full catalog client-side.,0,548223c3-bb12-44cd-bf45-3e4144521d75
+2bce1571-2649-4be1-bb5e-3b8015605820,425b275e-273e-49d3-98b1-2315710e3bb5,The import process starts successfully.,0,4d90f26d-5d7a-426f-8b8a-46a1882262c3
+2bce1571-2649-4be1-bb5e-3b8015605820,425b275e-273e-49d3-98b1-2315710e3bb5,Progress of the import is visible during execution.,1,8daf4d3b-c9fe-4b3d-a8b9-88c81eab6758
+2bce1571-2649-4be1-bb5e-3b8015605820,425b275e-273e-49d3-98b1-2315710e3bb5,The job can be cancelled while it is running.,2,a47665dc-526f-4c82-b13c-20d16509f021
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,42b8d477-b8cb-46e8-99d8-48440642783a,Users must be prompted to log in or create an account before completing a purchase.,0,cf89c58b-b252-4d27-a236-6d8117a1272e
+ca7e35cd-79c0-4891-ab00-dcf756646463,4376ee79-fdbc-4373-ae53-8aa676152c5e,The dashboard shall display progress summaries.,0,fdfb23a6-2ed6-467f-b635-306c9bb0b467
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,438ad8ed-08a1-4a67-82d3-f55c26e8d785,Users can add items to the cart and view the cart without being authenticated.,0,64f8b591-9cbf-4bdc-9d1f-f5575e9ef83f
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,43ebe517-0421-49ae-8830-fa23960c591d,The admin surface displays a list of products in a read-only format.,0,a078b34f-92cd-4c0e-bd14-08e4865eb1e8
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,448ebdf4-bdac-4410-8a9c-01231c843093,The system must allow users to submit and view product reviews.,0,d0819b3f-b346-45bc-a443-92470932ea5b
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,459d2024-19eb-44df-89e1-d8220624be5f,A PayPal button is displayed on the order-detail page for orders that have not been paid.,0,297c0158-024c-4302-9c39-07a5cb75c646
+ca7e35cd-79c0-4891-ab00-dcf756646463,46731bf7-8094-4626-a271-e19338b933c0,Users can create an account using email and password.,0,ffbaaabe-6b77-4af8-b752-d48b1d5286eb
+ca7e35cd-79c0-4891-ab00-dcf756646463,46731bf7-8094-4626-a271-e19338b933c0,Users can update their profile information at any time.,1,65956bd2-aa72-4ba5-aab6-952c8a63096e
+2bce1571-2649-4be1-bb5e-3b8015605820,46b2c6aa-6e56-4818-8705-2154d17b2f1f,An administrator must be able to create a coupon with a code and a discount (percentage or fixed).,0,999af6b7-a159-42c0-b7e9-f717b969bf50
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,48ecd768-b8b4-4f16-b2d0-9b293dd3d760,Stock is decremented when an order is created.,0,aa8abfd0-666f-475f-b14a-69cecfecd937
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,48ecd768-b8b4-4f16-b2d0-9b293dd3d760,Orders are rejected if there is insufficient stock.,1,68db4f94-967e-4645-9fe3-fe958460aff3
+2bce1571-2649-4be1-bb5e-3b8015605820,49482cf0-066b-4d13-a531-82939a1d9d03,Storefront pages must be keyboard-navigable.,0,aaa1a2dd-846e-4dd8-934a-796f2bce4303
+2bce1571-2649-4be1-bb5e-3b8015605820,49482cf0-066b-4d13-a531-82939a1d9d03,Storefront pages must be usable with a screen reader.,1,dd9194bc-d835-4952-9b56-5f55033476d6
+2bce1571-2649-4be1-bb5e-3b8015605820,4973b494-47ba-4433-8162-adf4d54ee6e7,An administrator can edit the storefront navigation menu.,0,54f23a8b-ffaf-491f-b89f-e9a311b92c7e
+2bce1571-2649-4be1-bb5e-3b8015605820,4a10e8af-bc91-4673-b0a0-777de2eaa337,"Inventory levels must be reduced at the time of order placement, not when items are added to the cart, allowing multiple shoppers to compete for the last available unit.",0,cec39f74-0b06-40c7-802a-6fed8a625878
+2bce1571-2649-4be1-bb5e-3b8015605820,4c30a4fe-a759-462e-b87a-6cf0efe7502c,The installation must be configurable to treat entered prices as tax-inclusive or tax-exclusive.,0,53490b3f-37d4-40a4-bc41-d5ab41c85867
+ca7e35cd-79c0-4891-ab00-dcf756646463,4c7496e7-032d-4090-ab67-64be10b2209c,The user interface is intuitive and easy to navigate.,0,18f7c71b-04e5-4693-830d-9d13611ecfd7
+ca7e35cd-79c0-4891-ab00-dcf756646463,4c7496e7-032d-4090-ab67-64be10b2209c,Users can access all features within three clicks.,1,0da52927-dcef-4d7d-8068-083c9a41539f
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,4d7ae28c-e3dc-4602-9b77-3177fdd297f6,"The transaction must be verified against the PayPal API, or move to webhook-driven capture.",0,5ac3d83c-365f-499e-aec0-01bc065a7b8a
+2bce1571-2649-4be1-bb5e-3b8015605820,4db93fa0-386f-4fa6-9441-4b80b76e9ac6,A coupon’s usage is counted and the coupon stops applying once its limit is reached.,0,b2b81f43-5c87-4aa7-96e1-98997b16b252
+2bce1571-2649-4be1-bb5e-3b8015605820,4dc15654-8411-4992-a231-293b8f681d4c,The system shall reserve inventory at add-to-cart for high-contention catalogs if determined necessary.,0,fdabd912-a246-4117-8302-6909846785b6
+2225df18-3438-4788-8334-fb756e3b8319,4def5229-2893-42d7-9156-5a265288bb4f,The Test Runs page of the Amazon-Clone project is at the path /projects/caedb8eb-0cf7-4445-940f-fbd4ab8310a3/runs and its “Start a new run” panel lists the approved requirement named “Product Detail Page” with a checkbox beside it.,0,7c27898e-b319-4242-8da0-0f706b47d27b
+2225df18-3438-4788-8334-fb756e3b8319,4def5229-2893-42d7-9156-5a265288bb4f,"When no requirement is checked, the panel reports that 0 requirements are selected and the start control is disabled.",1,17dc498d-7c62-4f8a-9640-149188103fb3
+2225df18-3438-4788-8334-fb756e3b8319,4def5229-2893-42d7-9156-5a265288bb4f,Ticking the checkbox beside “Product Detail Page” updates the panel to report that 1 requirement is selected and enables the start control.,2,61ae760e-c160-461f-a8d8-0b058d7b9211
+2225df18-3438-4788-8334-fb756e3b8319,4def5229-2893-42d7-9156-5a265288bb4f,Clicking the enabled start control creates a new test run.,3,71883979-8fa8-478d-b5ca-2afea68cbcee
+2bce1571-2649-4be1-bb5e-3b8015605820,4e19a57d-fc34-45e7-be62-0421b741f7d4,"An administrator must be able to define tax rates scoped by country, province, postcode and customer group.",0,d507414c-b1be-4c1a-982d-0868014ef81b
+2bce1571-2649-4be1-bb5e-3b8015605820,4e2c17c5-0fed-4e13-8966-30b39263bd2c,The operator can issue a refund for the damaged item.,0,9132493c-7ff8-4391-b515-f54e76b44e64
+2bce1571-2649-4be1-bb5e-3b8015605820,4e2c17c5-0fed-4e13-8966-30b39263bd2c,The refund must include a proportion of the shipping cost.,1,cb2f8b95-fc93-48d5-b808-14ba2d58ab0a
+2bce1571-2649-4be1-bb5e-3b8015605820,4e4be17a-fed7-4155-bbd3-494d99cbe1be,"The integrator must be able to start the import process, with visible progress and the ability to cancel mid-run.",0,71b5d645-7734-4e5d-b1e6-1b5da34c57a7
+ca7e35cd-79c0-4891-ab00-dcf756646463,4ea93bf4-f29e-4327-ab51-c6ff0624fde7,Users can successfully edit or delete workout records.,0,cd209107-8da4-43f6-b2be-1406c33035d9
+2bce1571-2649-4be1-bb5e-3b8015605820,4edb477f-35ba-4108-a4d7-9822030db880,A customer must be able to maintain an address book and select a default address.,0,00be314f-2b34-4909-9c6c-7163302c63ee
+2bce1571-2649-4be1-bb5e-3b8015605820,4f41e034-18b5-4932-bf78-ee82c3e019bb,The developer must be able to add a GraphQL field to the admin schema that exposes the ERP reference.,0,f664b174-05cf-4f18-92c4-1fd5b859acc9
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,4f6e5689-5061-4388-a2e3-450650b13f70,The system shall provide a way to submit a review.,0,498eee53-178d-48eb-9a9c-43cc9ced98cc
+2bce1571-2649-4be1-bb5e-3b8015605820,4f85c571-d8e6-40bf-a88b-08f44a08f295,An author can create blog posts.,0,9b48a522-0885-494c-b5d9-fe31570e6d3e
+2bce1571-2649-4be1-bb5e-3b8015605820,4f85c571-d8e6-40bf-a88b-08f44a08f295,An author can edit blog posts.,1,5a83f35d-8758-47e3-b8ca-cd615fd21d60
+2bce1571-2649-4be1-bb5e-3b8015605820,4f85c571-d8e6-40bf-a88b-08f44a08f295,An author can schedule blog posts.,2,c4076031-fb2f-4da8-a7ef-8741490aecd5
+2bce1571-2649-4be1-bb5e-3b8015605820,4f85c571-d8e6-40bf-a88b-08f44a08f295,An author can delete blog posts.,3,fee9d111-1cbe-4c77-8ba2-b6f59c0b6e34
+2bce1571-2649-4be1-bb5e-3b8015605820,4f85c571-d8e6-40bf-a88b-08f44a08f295,"Blog posts must include a title, body, cover image, and SEO metadata.",4,db4d9262-beee-4205-805c-cfd7565797a6
+2bce1571-2649-4be1-bb5e-3b8015605820,50836390-e7ce-4b3b-a866-ee35dcab0c8e,Media upload and serving must fail when object storage is configured.,0,6ef9236c-d1df-4833-bc6b-1f2203648079
+2bce1571-2649-4be1-bb5e-3b8015605820,50836390-e7ce-4b3b-a866-ee35dcab0c8e,Local-filesystem mode must remain unaffected.,1,213a7f73-2236-4934-b50a-53e69648acc8
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,5090b8c8-c17c-4504-8a79-37a6c91e4e0e,All prices must be represented in USD.,0,e79cb647-fa1a-4a37-8048-1b73809087a5
+2bce1571-2649-4be1-bb5e-3b8015605820,509fbfae-dce8-4a14-9ac9-06fc67e4a202,"Storefront and admin render in at least 15 languages; prices, dates and addresses follow locale and country formats.",0,be13e165-cdab-429a-b589-4bc9b38120d5
+2bce1571-2649-4be1-bb5e-3b8015605820,50b57ec1-7bed-4bf2-9144-2a57487d2770,An administrator can create a rollout plan.,0,bdfa86b8-1d4b-41b6-8dee-00f107f24545
+2bce1571-2649-4be1-bb5e-3b8015605820,50b57ec1-7bed-4bf2-9144-2a57487d2770,The rollout plan applies a set of page-builder changes.,1,2ad5fa55-056f-4031-b8f4-607b463f6218
+2bce1571-2649-4be1-bb5e-3b8015605820,50b57ec1-7bed-4bf2-9144-2a57487d2770,The rollout plan can be cancelled.,2,10d8c62d-7b90-4ed1-8237-de7aedb6944d
+2bce1571-2649-4be1-bb5e-3b8015605820,50b57ec1-7bed-4bf2-9144-2a57487d2770,The rollout plan can be re-synchronised.,3,ba0466c8-fad9-4615-9eca-901491a546e2
+ca7e35cd-79c0-4891-ab00-dcf756646463,51278d5c-d876-4002-b118-b5506c1d2050,The dashboard shall display current fitness goals.,0,f54d8502-9836-4eb1-a325-2b59a7f080e9
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,51436157-7806-4abb-8a7a-25eac6dbb050,"The system provides token-based authentication for users and admins, differentiating their roles.",0,cf7bbc03-b01a-49d2-a102-545d91b51061
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,51663af6-52c5-4db4-bbf7-c52a7cda02c8,the system shall reject duplicate-email registration with a clear message,0,526f3bd6-e2eb-42d9-b5fe-237d707363b8
+2bce1571-2649-4be1-bb5e-3b8015605820,528e641c-d44e-4f02-a1e2-1002c07df8f2,"Submitting payment must create an order, decrement inventory, clear the cart, and show a confirmation page with the order number.",0,e968f32c-9376-48fd-a6ac-6f669b448889
+b6e4aec4-7fa2-4899-883a-002401b9dac7,52c03c24-7a71-4d51-a46a-f9bb085503f8,Users must be able to click on a search result and be directed to the corresponding destination.,0,95ea49f5-874f-4dcf-8f54-9d956343bc02
+b6e4aec4-7fa2-4899-883a-002401b9dac7,52c03c24-7a71-4d51-a46a-f9bb085503f8,Navigation must maintain session state where relevant.,1,20f0b6e7-d512-4886-9a4c-1b4f620c8dcf
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,536b16ee-eb12-4cf7-9e64-9de53d3db42c,The system shall implement 100% of P0 requirements.,0,896f55db-4642-4c4f-9509-a7637ccc13a4
+2bce1571-2649-4be1-bb5e-3b8015605820,54350f5a-446d-4669-ac92-0b3bd46d8a06,"A category page must display its products with options for pagination, sorting, and filtering based on attributes.",0,8fbb365b-5229-41d8-8748-b2ad7dac61c7
+2bce1571-2649-4be1-bb5e-3b8015605820,54f456d0-62f7-424a-9ea5-628d1a3ffa57,"An order is considered fully shipped only when all items are included in a shipment; if only some items are shipped, the order is considered partially shipped.",0,52101da2-bd73-4431-83d0-e282057a2515
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,55eeb1f8-b3f4-4037-9e7d-9f89da4218c7,A flat tax of 15% is applied to the total of applicable orders.,0,dd2b83df-3287-4b6f-8bee-905cab4636c2
+2bce1571-2649-4be1-bb5e-3b8015605820,55eeff8d-fafe-43af-a735-53380863d65f,Historical order data that references a catalog entity must remain intact even if the catalog entity itself is deleted.,0,0526f650-324b-457c-a8f9-b646ffe687b1
+811d1e2d-569d-4420-a913-91b541bdf47a,56ce3cc0-9981-4762-b0a1-b2f33a3089d3,The homepage responds successfully.,0,e07a3606-0f2d-4ba4-8265-abf0e0d1729b
+811d1e2d-569d-4420-a913-91b541bdf47a,56ce3cc0-9981-4762-b0a1-b2f33a3089d3,The storefront is visible.,1,7a0e5ae3-399a-4198-8f10-7d89ddfdebc3
+811d1e2d-569d-4420-a913-91b541bdf47a,56ce3cc0-9981-4762-b0a1-b2f33a3089d3,Main navigation elements render.,2,8877f469-b696-4329-bbbd-805d4be2023b
+811d1e2d-569d-4420-a913-91b541bdf47a,56ce3cc0-9981-4762-b0a1-b2f33a3089d3,No fatal application errors prevent interaction.,3,793ef256-1707-472f-ba45-fd30214d56e3
+811d1e2d-569d-4420-a913-91b541bdf47a,589f5d37-9745-453e-a6b0-abe768c57bde,The search interface is accessible.,0,1cde17b8-bad7-4ece-a049-db70d72698ed
+811d1e2d-569d-4420-a913-91b541bdf47a,589f5d37-9745-453e-a6b0-abe768c57bde,Users can enter search terms.,1,3ee8ceb6-8a36-47e1-a280-a465818421f7
+811d1e2d-569d-4420-a913-91b541bdf47a,589f5d37-9745-453e-a6b0-abe768c57bde,Search results reflect matching products.,2,89271008-344c-4260-9caa-f8a74f00ada2
+811d1e2d-569d-4420-a913-91b541bdf47a,589f5d37-9745-453e-a6b0-abe768c57bde,Empty searches do not crash the application.,3,4bdda476-a547-4298-b97d-589e929b9226
+811d1e2d-569d-4420-a913-91b541bdf47a,589f5d37-9745-453e-a6b0-abe768c57bde,No-results searches display an appropriate response.,4,2a1796a5-c298-4f51-a551-90e3a04d49d7
+2bce1571-2649-4be1-bb5e-3b8015605820,58b1d415-956b-4b4b-88ff-1c9e9b423233,Authentication must be secure.,0,1a222a28-9c15-462e-9682-786f7343fafa
+2bce1571-2649-4be1-bb5e-3b8015605820,58b1d415-956b-4b4b-88ff-1c9e9b423233,Authorisation must be secure.,1,e1a65da1-1027-4e18-8608-fd03d630f7c7
+2bce1571-2649-4be1-bb5e-3b8015605820,58b1d415-956b-4b4b-88ff-1c9e9b423233,Input validation must be implemented.,2,ab2ca763-27ef-4068-a19b-cdf4fac17e26
+2bce1571-2649-4be1-bb5e-3b8015605820,58b1d415-956b-4b4b-88ff-1c9e9b423233,Upload restriction must be enforced.,3,86c3cd62-2f6e-45c2-a283-9c6b8a2d2673
+2bce1571-2649-4be1-bb5e-3b8015605820,58b1d415-956b-4b4b-88ff-1c9e9b423233,Protection against injection must be in place.,4,9b4ae13c-6d1d-4e18-9470-ab3b30a8c73e
+2bce1571-2649-4be1-bb5e-3b8015605820,58b1d415-956b-4b4b-88ff-1c9e9b423233,Protection against cross-site scripting must be in place.,5,e6cb5c33-fe67-451b-811c-6790a7033dc4
+2bce1571-2649-4be1-bb5e-3b8015605820,58b1d415-956b-4b4b-88ff-1c9e9b423233,Protection against cross-site request forgery must be in place.,6,0e786cee-475d-4cb3-9a43-a4721299328e
+2bce1571-2649-4be1-bb5e-3b8015605820,58b1d415-956b-4b4b-88ff-1c9e9b423233,Protection against server-side request forgery must be in place.,7,f8983938-3f9f-4228-b0cf-916af56741bb
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,5a441df5-7dcb-4a9c-a020-8b022b6421af,"the system shall provide an order-summary review before commitment, itemising subtotal, shipping, tax, and total",0,2fe4fd45-bdf2-4883-89fa-94131e3bfb9a
+ca7e35cd-79c0-4891-ab00-dcf756646463,5bc32183-edc3-4a05-8994-8079566b081c,Users can successfully update their fitness goals.,0,c30541c5-1033-4bda-a59d-cbeef7fe4f22
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,5bd84afa-f666-4019-8e7c-70e5df16143b,"The system allows returning shoppers to update their name, email, and password from the account page.",0,4eeed6d4-0d43-41c8-b5bb-ae0dff329ca1
+2bce1571-2649-4be1-bb5e-3b8015605820,5be2a257-f738-4571-ae7f-d7ac38099152,Card payments must rely on the availability of the Stripe API.,0,60572ba4-d949-4f8e-94df-2dd0b2bc830a
+2bce1571-2649-4be1-bb5e-3b8015605820,5c3473ee-11d4-4dd0-b316-08d6cd8499dd,An administrator must be able to capture an authorised payment from the admin console.,0,db893438-4c3b-49de-bf1f-67c388ff8f3f
+2bce1571-2649-4be1-bb5e-3b8015605820,5c763892-6e37-4d12-a7b1-72dd8f99e94b,No account is required for the checkout process.,0,6532244e-994c-4652-aec6-0c5c01e42cca
+2bce1571-2649-4be1-bb5e-3b8015605820,5c763892-6e37-4d12-a7b1-72dd8f99e94b,The total shown at step 6 must equal the amount charged at step 7.,1,1fe700ce-d936-4f1a-a3bd-16e299d717c6
+2bce1571-2649-4be1-bb5e-3b8015605820,5c763892-6e37-4d12-a7b1-72dd8f99e94b,Only one order should exist regardless of user actions.,2,ec0761f0-cf9f-40bd-ab05-1aa00926aeb2
+ca7e35cd-79c0-4891-ab00-dcf756646463,5d24fa58-856d-4fca-9c37-53b40a566f59,Users can access performance analytics such as average weights lifted and total workout duration.,0,1b42fd0f-51d5-4af5-bf13-cecf60995227
+ca7e35cd-79c0-4891-ab00-dcf756646463,5d24fa58-856d-4fca-9c37-53b40a566f59,Insights are presented in an easy-to-understand format.,1,160fbaa4-00f5-4cf3-bfa2-c624e1209151
+2bce1571-2649-4be1-bb5e-3b8015605820,5d4c2dd5-b8be-4d90-ad33-64e0ccafbdd6,The customer can report a damaged item.,0,e273f404-1f54-443b-b305-95886b1d8d35
+b6e4aec4-7fa2-4899-883a-002401b9dac7,5d73e000-68e8-4883-a071-b4d1c82b64fc,Users must be able to type text into the search input field.,0,a30cbdc3-7bf4-4445-85ae-f505da2f0d53
+b6e4aec4-7fa2-4899-883a-002401b9dac7,5d73e000-68e8-4883-a071-b4d1c82b64fc,The system must process the entered text for searching.,1,820fbc64-e54b-4e0a-a52e-0d61c0ba36e1
+2bce1571-2649-4be1-bb5e-3b8015605820,5e144430-eae4-4e91-894b-a3f9f5076587,The running import must be cancellable.,0,4198e6e7-de9a-4de3-a3ff-72526b679927
+2bce1571-2649-4be1-bb5e-3b8015605820,5e144430-eae4-4e91-894b-a3f9f5076587,The running import must be resumable.,1,f5ed952e-4ca8-4d66-bfa3-cd22df373af9
+2bce1571-2649-4be1-bb5e-3b8015605820,5e144430-eae4-4e91-894b-a3f9f5076587,Rejected rows from the running import must be downloadable as a CSV for correction.,2,d907c9e5-a153-478f-9aa0-b14ca0342c64
+b6e4aec4-7fa2-4899-883a-002401b9dac7,5ead93cb-c95b-4206-acef-84173a3e6edc,Ranked results must be displayed on the results page.,0,309e5dfc-52d8-426f-b18a-f56612546472
+b6e4aec4-7fa2-4899-883a-002401b9dac7,5ead93cb-c95b-4206-acef-84173a3e6edc,Results must adhere to the ranking algorithm defined.,1,6204954d-7b90-40c7-88e8-10b0eb410ff6
+2bce1571-2649-4be1-bb5e-3b8015605820,5ebecf25-0a03-4f2a-8ced-cb9873b85003,"An order carries three statuses: a payment status, a shipment status, and a derived overall status.",0,8fe92e72-123b-4510-82d5-1c14c50a0594
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,5ec600ec-2608-4f90-9c9e-60929f2b407a,the system shall implement a password-reset / forgot-password flow,0,1c269007-9528-44b5-8925-54d67dd39ce8
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,5ed1fe8e-797d-4bdb-af23-b9ceaa24d1a6,Non-admin users do not see navigation options that are only available to admins.,0,f7c69a66-ec51-44cc-882b-d9377005fe90
+2bce1571-2649-4be1-bb5e-3b8015605820,5f9707ad-d654-4fa5-aedb-e5c02f5d2786,"An administrator can relate products to one another as related, up-sell or cross-sell products.",0,b9e4a461-32d7-4c12-8097-84cfe36bb5c9
+2bce1571-2649-4be1-bb5e-3b8015605820,600244b1-8349-4322-b037-e5d7dbd12d47,The system must validate the uploaded file and report any issues grouped by cause.,0,63bc596c-090c-4a24-b817-857b77fe5fbf
+2bce1571-2649-4be1-bb5e-3b8015605820,602ed4c3-021a-465d-81d6-de35c6290d0e,All significant actions related to an order are recorded.,0,34b2d8b1-89d2-4219-8046-fcab3c463d1b
+2bce1571-2649-4be1-bb5e-3b8015605820,602ed4c3-021a-465d-81d6-de35c6290d0e,The log is immutable and cannot be altered.,1,eb33c947-6804-485c-8413-3b54491e7bc1
+2bce1571-2649-4be1-bb5e-3b8015605820,6053e82c-7c2e-4e9c-bab9-2e46176e7039,The user can select a shipping method.,0,72a28ce0-c623-4613-8547-574f51763d50
+2bce1571-2649-4be1-bb5e-3b8015605820,6053e82c-7c2e-4e9c-bab9-2e46176e7039,The grand total updates to reflect the selected shipping method and tax.,1,2f77afca-0c1c-40c9-bc73-68e8ddd4350a
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,60795b5b-de6e-4262-beb8-38fd270a44a0,the system shall perform client-side validation of email format and password strength,0,3e6fb464-87a5-45ed-9730-4a8dd2789cc6
+2bce1571-2649-4be1-bb5e-3b8015605820,60ec012f-e890-488d-97e8-30c18676f7b2,"The administrator must be able to drag and configure a slideshow widget, a featured-products widget, and a rich-text block into a two-column row.",0,4bdb463e-0cce-43f1-9765-ae2ce70e2be5
+ca7e35cd-79c0-4891-ab00-dcf756646463,617ef9ed-5b65-4f7b-984f-62181c1c4b7a,User data is encrypted during transmission.,0,86c8e841-4e28-435e-993d-9319db19baf8
+ca7e35cd-79c0-4891-ab00-dcf756646463,617ef9ed-5b65-4f7b-984f-62181c1c4b7a,User data is stored securely.,1,75751ffe-daf0-4f7f-9623-66e49a6111a3
+ca7e35cd-79c0-4891-ab00-dcf756646463,623876c0-d880-46a3-b9e4-0542d69c15c3,Users can successfully browse available exercises.,0,e98deb2b-92b3-4af1-9b38-11e47af46b59
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,63d40d9a-4283-4327-acbb-1fdf3234f4a4,The backend and frontend must declare their respective Node version requirements.,0,da26b877-8228-4501-b8c4-40adb3be972b
+ca7e35cd-79c0-4891-ab00-dcf756646463,65334da5-4601-4ed3-9cc1-e79414054bac,Charts render without significant delay.,0,62f11ca7-8a1c-45c8-ab20-c36fef6218cd
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,656af067-90e8-48ce-bcc2-1b8fbfd04eb4,The system must compare order.user to req.user._id and allow admins through explicitly.,0,5f3185d2-df20-4e9e-b4d5-2a5a1e2c0a3b
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,6688740d-940a-4c2a-983b-20e8ccd9dbfc,The build process must include the specified PostCSS override.,0,29a08e39-8b2c-4f2c-95b6-34bb8a364c21
+ca7e35cd-79c0-4891-ab00-dcf756646463,66af4711-8eef-4095-89eb-81a2bb967ca8,The system shall allow users to set strength or performance targets.,0,9b6f764a-f9d7-45ff-822e-6345e8ad7d09
+ca7e35cd-79c0-4891-ab00-dcf756646463,66fc890f-3261-43ab-bf9c-72115abba5c9,The system shall allow users to compare performance across different periods.,0,257f5046-c5b3-4395-a5b4-0e189dbd5d18
+2bce1571-2649-4be1-bb5e-3b8015605820,6770f325-8e1a-4021-bef1-476118c879af,The user can look up the order using the order number and email address.,0,b4b9da84-f274-4fe4-b40a-8e62b6247229
+2bce1571-2649-4be1-bb5e-3b8015605820,6770f325-8e1a-4021-bef1-476118c879af,The user sees a tracking number once the order has been shipped.,1,76b35313-29a6-48e0-aec9-680807db376e
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,6784ec45-1dcc-45a9-a758-6da7930b2577,"The frontend must be deployable to a static host without requiring a server, database, or secrets in Demo mode.",0,3a50b0ff-756d-437f-9a27-09bb301bc48c
+2225df18-3438-4788-8334-fb756e3b8319,6797b3b8-fdb0-4ff3-882c-c13fe5eaeb4b,Activating the start control creates a new test run.,0,c078f732-1aa2-4f77-aacf-32d6aa6b1ce5
+2225df18-3438-4788-8334-fb756e3b8319,6797b3b8-fdb0-4ff3-882c-c13fe5eaeb4b,The page confirms that the run has started without navigation away from the page.,1,f08b5adc-279a-46e2-96f8-0cefefbd6c34
+2bce1571-2649-4be1-bb5e-3b8015605820,67eff6cf-95a0-4a57-9bae-747fc5c884ca,"The system must track per-product statistics such as views and purchases, and allow for on-demand recomputation.",0,155ebfff-b3a6-4d6f-baef-edfd0734875d
+2bce1571-2649-4be1-bb5e-3b8015605820,687951b3-922f-4cca-a032-7e9c30c8d14e,Shoppers must use a browser that is no more than two years old.,0,66461e47-2d92-4eb0-9c80-12d0729714e6
+2bce1571-2649-4be1-bb5e-3b8015605820,68bc6987-227c-43db-bc81-631e97e34480,An operator can cancel a shipment. Cancelling every shipment does not cancel the order — the order returns to a fulfilable state.,0,cadcfcc1-51ea-4cd9-99c7-81f244d110db
+ca7e35cd-79c0-4891-ab00-dcf756646463,68c99667-07ef-4e63-a0b2-f10403903ee5,The system shall show workout dates.,0,2a40e10a-e623-4140-a78b-1bc8702ddc60
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,68dcc25c-f8d1-4a1f-b76d-8a7dbde43cb0,Users can sign in using their registered email and password.,0,aa4fa39b-c395-4c8a-96e8-1cf565378dcc
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,68fec5c0-d613-471d-8b41-5ad6806f9799,the system shall collect and persist a shipping address,0,5c90c9f2-0ae0-4be5-bd1f-36dfdc5de8f4
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,692d236f-29c5-4448-abeb-0d81c260b205,Complete review progress reports according to FR-012 acceptance criteria.,0,dd47d3ac-a666-4e1c-a387-53c5d3f00e57
+ca7e35cd-79c0-4891-ab00-dcf756646463,694ed9dd-6a27-4fce-b75f-c285960638b3,The system shall track weight progression for individual exercises.,0,e9bfc52f-938d-4edf-8929-b175bb246085
+2bce1571-2649-4be1-bb5e-3b8015605820,6accd31b-c404-40b1-82bb-3a63a1f51a7d,"The system must support a catalog scale of approximately 100,000 products.",0,717d5549-c6ce-4eb8-bf2a-e2e32b409c24
+2bce1571-2649-4be1-bb5e-3b8015605820,6c013782-5b84-4d27-aa81-53db1ad4c9f0,The system shall run imports as bounded jobs with batched writes and a concurrency cap to prevent exhaustion of database connections.,0,7d9ae17d-4b2e-46c3-891a-f56d4dae9e47
+2bce1571-2649-4be1-bb5e-3b8015605820,6c14156b-5a3c-471a-98ab-9e5372d6dcd6,A module must be able to register a scheduled job using a cron expression.,0,43808c96-38c0-41e5-bfb5-933486f1d315
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,6d29149e-e6dc-4d5f-bd48-f5008e54b251,The deployment pipeline is implemented using AWS Amplify and amplify.yml.,0,9fd71ca3-2b1e-4b80-aca8-f5f3769cacbe
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,6d46b0a3-6645-44c1-8d1c-bc222214d91a,Stock levels are reduced by the quantity ordered when an order is placed.,0,fdd1a714-61d2-4fa6-9b8c-87b4a44cb991
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,6d60abab-ca23-440c-ae60-518fc5443f8e,Passwords are stored securely using bcrypt hashing.,0,718c709b-ad0b-4933-95f5-eecbce1d3f7d
+2bce1571-2649-4be1-bb5e-3b8015605820,6d72e53a-0ba1-431c-97e0-89e692fce149,Posts can be assigned to one or more categories.,0,9e05db9c-ee4d-470a-950d-56a397663140
+2bce1571-2649-4be1-bb5e-3b8015605820,6d72e53a-0ba1-431c-97e0-89e692fce149,Posts can be tagged freely.,1,7de7f84d-79ed-4284-9831-fbab10cb6511
+2bce1571-2649-4be1-bb5e-3b8015605820,6e19bdda-d400-4360-831a-eeb60e4ffce5,All contributions must comply with GPL-3.0 licensing.,0,b7b5357e-52ce-4e8e-9879-903a30860839
+2bce1571-2649-4be1-bb5e-3b8015605820,6eb1d99d-cf45-4925-a98e-34e30d444f91,"Each module must have a unique identifier within the installation; if two modules attempt to use the same identifier, it should result in a start-up failure.",0,7fa66c6f-efdb-4ee5-8deb-ad196f39953d
+ca7e35cd-79c0-4891-ab00-dcf756646463,6eb844ae-5712-4eda-ac0b-358d4822a341,Users receive reminders to log workouts based on their previous activity.,0,f60dd4ac-0638-4f88-b6b4-875a09d236ae
+ca7e35cd-79c0-4891-ab00-dcf756646463,6eb844ae-5712-4eda-ac0b-358d4822a341,The system tracks and displays streaks of consecutive workout days.,1,87cf22b8-2298-4dd6-b0c3-f75f1387a25d
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,6f19350e-d4e7-40d4-b519-83d70715f5a6,the system shall allow users to select a payment method,0,82b9f29f-22ac-4856-9305-fc761acf254e
+2bce1571-2649-4be1-bb5e-3b8015605820,6f96608b-5a8b-4ef2-a32b-b783727336a8,PayPal checkout must be unavailable.,0,d42ce3b3-2ad8-4362-ad0e-d1c3104187d7
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,7095b54a-7aa0-45be-8261-f80a8f4a5c67,Demo mode allows users to exercise every flow in under five minutes with no setup.,0,b74dbcc8-c1dc-448b-a293-c705dc71ad5e
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,712304f0-53f5-421b-8016-8903580ace78,Users can remove a line item from the cart.,0,56ca2496-4a7f-4327-9c47-8109f2ada955
+ca7e35cd-79c0-4891-ab00-dcf756646463,7124c527-43d9-4d74-8809-9828e4ea9622,Users can successfully add exercises to a workout.,0,6a89973f-3349-45db-8b31-d2cdce7bec49
+2bce1571-2649-4be1-bb5e-3b8015605820,721bc01a-5606-4973-a018-f8f2bd3c92fc,The payment status must reflect a partial refund while keeping the order completed.,0,93e73106-b646-44a5-b667-afef553604e1
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,72483cfb-2b83-4ee4-81cf-ac71a8378689,"The system restores the session from localStorage on load for returning shoppers, allowing them to go directly to Order History.",0,5a2f4d2e-d619-4373-9965-809b52889c90
+ca7e35cd-79c0-4891-ab00-dcf756646463,725f2500-7903-4e40-8990-d7fb52ee8e57,Users can input the number of sets.,0,0fef10c8-eb2e-4cff-8133-3b9e598ce7ba
+ca7e35cd-79c0-4891-ab00-dcf756646463,725f2500-7903-4e40-8990-d7fb52ee8e57,Users can input the number of repetitions for each set.,1,d34e1051-ca72-4db7-873a-56b750275abc
+ca7e35cd-79c0-4891-ab00-dcf756646463,725f2500-7903-4e40-8990-d7fb52ee8e57,Users can input the weight used for each set.,2,73d6c165-fbd1-4f11-be89-a3e68cec34d5
+2bce1571-2649-4be1-bb5e-3b8015605820,727bb407-3ea3-4965-b556-fbe695e64d69,The system must allow users to create and manage CMS pages.,0,a678cdbe-7d69-4f11-8d80-9e8cca78a0a9
+2bce1571-2649-4be1-bb5e-3b8015605820,727bb407-3ea3-4965-b556-fbe695e64d69,The system must support widgets for content display.,1,5ea2b6e3-8f49-473a-8cf6-86986c1b83a6
+2bce1571-2649-4be1-bb5e-3b8015605820,727bb407-3ea3-4965-b556-fbe695e64d69,The system must provide a page builder with staged changesets and rollout plans.,2,ccc0532f-eb75-4e2a-aa03-03dab3727096
+2bce1571-2649-4be1-bb5e-3b8015605820,727bb407-3ea3-4965-b556-fbe695e64d69,The system must allow for blog creation with categories and tags.,3,8fc6f1c3-c0c4-4efd-83ad-fb98a2081d1e
+2bce1571-2649-4be1-bb5e-3b8015605820,727bb407-3ea3-4965-b556-fbe695e64d69,The system must support comments and reactions on blog posts.,4,72435629-5497-4a9e-9a65-f38be493d808
+2bce1571-2649-4be1-bb5e-3b8015605820,727bb407-3ea3-4965-b556-fbe695e64d69,The system must provide a contact form for user inquiries.,5,f6b6b8b3-148b-48ef-84bb-d587e2987d96
+2bce1571-2649-4be1-bb5e-3b8015605820,727bb407-3ea3-4965-b556-fbe695e64d69,The system must include a file and image library for media management.,6,e6cfe17b-471c-4baa-a3a5-fdfc7aa8ead8
+2bce1571-2649-4be1-bb5e-3b8015605820,72a568b8-3f76-49df-b71a-0abcb16c3737,The system shall handle currency minor units that differ from two decimal places in promotions that compute percentage discounts.,0,2e9b77c8-cb4a-41f4-a273-fccb9385220a
+b6e4aec4-7fa2-4899-883a-002401b9dac7,72a79a0e-33fd-4d83-926e-75cfaa22027d,Users must be able to enter queries that retrieve results from the general web.,0,aab411bf-1e63-42c9-9e75-c7676fdc3f57
+b6e4aec4-7fa2-4899-883a-002401b9dac7,72a79a0e-33fd-4d83-926e-75cfaa22027d,Results must reflect general web search content.,1,dd556f13-5870-4931-9654-24a59c2d43f9
+2bce1571-2649-4be1-bb5e-3b8015605820,72c81981-bed6-4cdf-b8c7-7db48de8b30d,Every M requirement is satisfied as demonstrated.,0,a07947be-084c-4d80-a1a7-70e6cff648ec
+2bce1571-2649-4be1-bb5e-3b8015605820,72c81981-bed6-4cdf-b8c7-7db48de8b30d,The automated suite passes unit tests across all modules.,1,288fb2be-ebe8-4511-9845-d7ef72e75563
+2bce1571-2649-4be1-bb5e-3b8015605820,72c81981-bed6-4cdf-b8c7-7db48de8b30d,The end-to-end suites covering the release smoke path pass successfully.,2,c1fddfc6-e6f5-4721-bbbb-16e540b7cb20
+811d1e2d-569d-4420-a913-91b541bdf47a,72fdef79-17bf-43ec-a08d-a679b2bfd61d,Required fields are validated.,0,020dd621-fb30-4ef0-af65-c7d3edce3ad1
+811d1e2d-569d-4420-a913-91b541bdf47a,72fdef79-17bf-43ec-a08d-a679b2bfd61d,Invalid input receives appropriate feedback.,1,0295f903-e48b-476e-9885-078739a621b6
+811d1e2d-569d-4420-a913-91b541bdf47a,72fdef79-17bf-43ec-a08d-a679b2bfd61d,Validation messages are understandable.,2,2e5c1586-f894-40a9-acc8-ebce8f6cc3b4
+811d1e2d-569d-4420-a913-91b541bdf47a,72fdef79-17bf-43ec-a08d-a679b2bfd61d,Forms do not submit invalid data unexpectedly.,3,75839616-c385-46f4-9746-337ab654d170
+2bce1571-2649-4be1-bb5e-3b8015605820,730c5760-d9b1-40e9-b108-f10ed1862cdc,Every extension point used by the three reference extensions is a published API; no reference extension patches core files.,0,77c8f4bf-6d44-460f-8f7c-fc3846e9b50b
+2bce1571-2649-4be1-bb5e-3b8015605820,73cfceca-1ec6-437e-999e-e18ab82c6e22,Users can select from multiple payment options.,0,9ef8308a-2f73-469e-8f17-ef9b0e604cee
+2bce1571-2649-4be1-bb5e-3b8015605820,73cfceca-1ec6-437e-999e-e18ab82c6e22,The system processes payments securely.,1,7cfdf045-ba37-4337-8958-64a5090f1345
+2bce1571-2649-4be1-bb5e-3b8015605820,7459590f-d976-4cf7-b924-62bb01a21516,The operator can access the order queue.,0,5b8a60ea-be47-4c81-938b-a9d91a4217db
+2bce1571-2649-4be1-bb5e-3b8015605820,7459590f-d976-4cf7-b924-62bb01a21516,The order queue is filtered to show only paid and unshipped orders.,1,7371b363-37c7-4db3-9418-62ffbcc2da74
+2bce1571-2649-4be1-bb5e-3b8015605820,745ae832-52a7-4559-8439-7ff8b8ebcbe0,"The integrator must be able to fill the product import template with 20,000 rows and upload it.",0,d0e2ae1b-f545-4264-9682-0a686cd7b30f
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,7489ec9b-6130-4269-954e-ee8cd5282b6b,The system shall ensure that the time from opening the public URL to a paid order is less than 5 minutes.,0,5eae9473-a451-476a-a8fc-8e4e10a641e4
+ca7e35cd-79c0-4891-ab00-dcf756646463,7620d773-3be6-4ac8-ac7e-361a8cc29365,Workout records and progress statistics are consistent.,0,afa703c7-7f72-4ba3-8c3f-a3148ec83a92
+2bce1571-2649-4be1-bb5e-3b8015605820,762dba26-fbab-4736-a6f1-7a8b190653fc,An administrator can duplicate a landing page.,0,0dce869c-958d-4536-975f-01a16d8c7867
+2bce1571-2649-4be1-bb5e-3b8015605820,77126b03-4feb-485a-917e-9dc82212089a,The application must be server-rendered and hydrated without a client-side router.,0,427c9bfe-0875-451f-b852-59d5adcaaede
+b6e4aec4-7fa2-4899-883a-002401b9dac7,779f28d0-96c0-4f2f-9e2e-20ce19e0c38b,Both Enter key and search button actions must trigger the search process.,0,f05a7f0e-ad1c-4faa-9525-2af6f7fceadc
+b6e4aec4-7fa2-4899-883a-002401b9dac7,779f28d0-96c0-4f2f-9e2e-20ce19e0c38b,Submission actions must result in displaying search results.,1,668a3795-ce5b-4a3d-ae0b-dd7008fe4d0e
+ca7e35cd-79c0-4891-ab00-dcf756646463,78701601-1855-4309-a48a-bf166b7f6466,Users receive feedback when data is being saved.,0,c10e667e-3e87-44ca-9166-91566e315688
+2bce1571-2649-4be1-bb5e-3b8015605820,78b5aa49-ce03-4202-b0f1-454b07c1025d,Domain events must be emitted for significant state changes.,0,c1700c55-0334-41f7-901f-d80c868f3bf4
+2bce1571-2649-4be1-bb5e-3b8015605820,78b5aa49-ce03-4202-b0f1-454b07c1025d,Any module must be able to subscribe to these events.,1,a9aa722b-d9b9-441e-8a36-dd2a50f3d906
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,7afd795c-c37e-43b8-b5ae-4d3f9b134d54,"Price-range filter with eight preset bands, applicable to search and category pages.",0,bfb0c038-c1c4-4ef3-b3ca-1ee00e79ccfa
+2bce1571-2649-4be1-bb5e-3b8015605820,7b02ce58-5824-441d-9710-cb30032b731c,eSQL 13 or later must be used as the data store.,0,c9d0fa1b-84fa-4646-bc5f-cd35e7fb533f
+2bce1571-2649-4be1-bb5e-3b8015605820,7bed2ceb-9a57-44f9-89ca-e1285d0bb914,The order_refunded event must be triggered.,0,a72996e7-7b4e-41b5-a7af-09b6d19a2ddb
+2bce1571-2649-4be1-bb5e-3b8015605820,7bed2ceb-9a57-44f9-89ca-e1285d0bb914,Any subscribed integration must be notified of the refund.,1,3853b7f0-0aad-4ef7-9a3c-2484b5b2120d
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,7c124428-c004-4ce5-9e37-0d2febaa6dec,An admin can mark an order as delivered.,0,6fac1416-d23c-4b29-a894-0db246eebf11
+ca7e35cd-79c0-4891-ab00-dcf756646463,7c599cc6-9167-4bb4-958e-f40303ea2dac,Text is legible and easy to read.,0,b89d51c2-5fbd-41da-98f0-d5c0478b7575
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,7c943b13-595b-4f84-b79b-105ecbdf732a,The system shall have automated test coverage of checkout greater than 0%.,0,95462fd8-a59e-4ad7-abfe-b7b9e8f6b413
+ca7e35cd-79c0-4891-ab00-dcf756646463,7cf8e630-914d-4b3e-b785-f36d8be2cd48,The system shall allow users to add exercises to workouts.,0,af311fb8-fca0-48f9-899f-46c60b7e5a54
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,7d00026e-80d6-417b-b86f-381db839ad82,The system must support Live mode and Demo mode.,0,f64817c3-6a87-4484-b3a7-91da4cca7230
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,7e60c406-2484-4bd5-bebb-92ea47d63377,the system shall implement a four-step checkout process with a visible progress indicator,0,99fa26f6-7cd1-4460-8a06-01ab3862feaf
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,7e96638b-b97a-4d51-be77-a8ed2fe9d669,The system must operate with the PayPal sandbox for testing.,0,b09ed026-6d44-4f2d-8867-51b04d48b6d3
+2bce1571-2649-4be1-bb5e-3b8015605820,7f60ef85-6ef9-4ebf-880f-726be7b78a81,Storefront pages must render fast enough for shoppers.,0,2ce4d0c2-f155-402b-9317-cd47931c9bee
+2bce1571-2649-4be1-bb5e-3b8015605820,7f60ef85-6ef9-4ebf-880f-726be7b78a81,Admin grids must remain responsive at realistic data volumes.,1,f5485fdf-c6ad-4dc5-9a70-f4f111d7d7d1
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,7f8098ba-cf2b-40f7-9cdf-cf3c6730c601,Admins can view the product list in a read-only format.,0,b7333810-b989-4f37-a8c3-9eb3397b4f91
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,7faf45be-ebc3-4f5c-85c5-b426a7fc857f,Complete assigned-patient dashboard according to FR-005 acceptance criteria.,0,115dde86-9479-4598-884e-bc490e27da82
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,7faf45be-ebc3-4f5c-85c5-b426a7fc857f,Complete patient name search according to FR-006 acceptance criteria.,1,d8489912-9443-4efb-b5a3-0b56ea7bbfb7
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,7faf45be-ebc3-4f5c-85c5-b426a7fc857f,Complete patient selection and identity according to FR-007 acceptance criteria.,2,fd0f45ef-d8a6-488e-b716-148482f78232
+ca7e35cd-79c0-4891-ab00-dcf756646463,80918e5f-b4a5-417d-920d-774420dd9eb8,Users can successfully save completed workouts.,0,c55fd2b4-3547-4fe1-88c0-d8993b175b01
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,816486f2-01f8-4128-a617-88edb5fa7dc2,The admin order dashboard displays orders from all users.,0,15f62117-759c-45fd-9ae5-d0a14a47307e
+ca7e35cd-79c0-4891-ab00-dcf756646463,82318877-97aa-42be-8923-7518c202e47d,The system shall allow users to update or remove goals.,0,45e07edc-7e11-4fab-ae0d-21f2c0767888
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,829bb0b4-9ca6-4c65-8071-6e9f3d233077,"Product detail page shows image, name, brand, description, price, rating, review count, and stock.",0,bfb4b575-b90d-41fc-a985-d1d28616fc1f
+2bce1571-2649-4be1-bb5e-3b8015605820,82e0660c-c239-48d6-a4ff-aa3ddb0faafc,"A coupon can carry conditions on order total, item quantity, specific products, categories or customer groups.",0,d3d73a7d-ca9c-43c1-84bf-3f72e301be0a
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,8338c296-d908-4967-aaf6-35da630fd57a,Stripe is presented as a payment option in the user interface.,0,a8c09797-17fa-4d87-ab4a-2ad2000eafc8
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,8361061f-a02e-458a-9531-6cfb10564b68,Complete read patient messages according to FR-013 acceptance criteria.,0,624b9833-0864-4316-ab6e-7855f8848ceb
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,8361061f-a02e-458a-9531-6cfb10564b68,Complete send patient text message according to FR-014 acceptance criteria.,1,525b80b2-3cd9-4aa7-8222-afa4f1e3f95f
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,8361061f-a02e-458a-9531-6cfb10564b68,Complete refresh conversation according to FR-015 acceptance criteria.,2,92b697cb-2c39-4187-b7fa-8ee04e1f648d
+ca7e35cd-79c0-4891-ab00-dcf756646463,8493945a-72e4-4998-9d03-bc88f49e968f,The system shall display previously completed workouts.,0,9bc1c2fc-6611-4310-8e58-eeca48b18e33
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,84bf5098-6d28-4745-aae2-8a7fcb4253d8,Users can request refunds for their orders.,0,c4b8227b-a8fe-4813-955b-f6ae51bef123
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,8525bbb7-73c5-4bdf-b1be-fb04d0120279,Shipping costs are displayed itemised on the order-summary screen.,0,5a00681e-0f78-445c-a2be-31730070c32b
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,8525bbb7-73c5-4bdf-b1be-fb04d0120279,Tax costs are displayed itemised on the order-summary screen.,1,02b0afeb-6a0d-4c16-93a9-175844837a7c
+ca7e35cd-79c0-4891-ab00-dcf756646463,854faf3e-792c-4fe0-aee5-b45baaaf27e4,Users can log a workout with minimal effort.,0,d4242386-3291-4e7e-b3e1-339271067174
+2bce1571-2649-4be1-bb5e-3b8015605820,8564ba66-6acb-478f-a3cd-66fc82b15249,The system shall throw an error if an extension registers a hook outside of start-up.,0,065c5038-9556-447f-89b2-0792b5518bc5
+811d1e2d-569d-4420-a913-91b541bdf47a,86083c43-5749-4bd5-b293-29ca8b431f92,Registration form is accessible.,0,2cf770d9-97d6-41e4-890a-897d4d2ebb6b
+811d1e2d-569d-4420-a913-91b541bdf47a,86083c43-5749-4bd5-b293-29ca8b431f92,Required fields are identified.,1,2e31b54a-c5e3-4ef4-b1a9-4285dacc7922
+811d1e2d-569d-4420-a913-91b541bdf47a,86083c43-5749-4bd5-b293-29ca8b431f92,Invalid input is handled appropriately.,2,96ee7191-e7ba-469c-bf2d-3a0eaa5a1bfb
+811d1e2d-569d-4420-a913-91b541bdf47a,86083c43-5749-4bd5-b293-29ca8b431f92,Validation feedback is displayed.,3,fb412976-4944-476f-9838-848cf0e2a5be
+811d1e2d-569d-4420-a913-91b541bdf47a,86083c43-5749-4bd5-b293-29ca8b431f92,Successful registration produces an appropriate confirmation.,4,8b4c0e37-7506-477c-ab7b-b22af068b8d3
+811d1e2d-569d-4420-a913-91b541bdf47a,86083c43-5749-4bd5-b293-29ca8b431f92,Use test accounts and dummy information only.,5,804900b9-597d-46f2-aef3-6b7ed0f55a01
+2bce1571-2649-4be1-bb5e-3b8015605820,868f9d2e-0f7f-4cb8-b240-22748bcd61fe,Product listings must maintain a stable sort order to ensure pagination does not result in duplicate or skipped items.,0,c51984cf-fd6e-42a5-a219-59ccbe79283d
+2bce1571-2649-4be1-bb5e-3b8015605820,8714ccb4-ec38-448f-ac50-995aa58cdeba,The shopper must be able to apply one coupon code to the cart and remove it.,0,9e49d0eb-441c-443f-90ae-56f6ee249c64
+2bce1571-2649-4be1-bb5e-3b8015605820,87341146-43ee-4da5-8c18-ce91bc58db6e,"A developer with Node.js and PostgreSQL available reaches a seeded, browsable storefront in under 15 minutes.",0,6a2ba9a5-b329-4580-9bc3-f5546cf1126c
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,88dc5382-7d49-4f6f-b082-88de4b50133e,Users can browse products and add items to their cart without needing to sign in.,0,ff8a2265-ac40-4a50-a586-fa33a6e9fde5
+2bce1571-2649-4be1-bb5e-3b8015605820,895c5627-a2b5-4843-827f-0be2c2e1fa82,The system must support the management of the order lifecycle.,0,43a6fdfd-9c3c-4828-ab74-1bb96b956c7b
+2bce1571-2649-4be1-bb5e-3b8015605820,895c5627-a2b5-4843-827f-0be2c2e1fa82,The system must allow for multi-shipment fulfilment of orders.,1,2f5409ac-8923-451d-bca1-537d169c9017
+2bce1571-2649-4be1-bb5e-3b8015605820,895c5627-a2b5-4843-827f-0be2c2e1fa82,The system must integrate with carriers for shipping.,2,14ce0f7f-ca45-4226-a890-cf48c72e9606
+2bce1571-2649-4be1-bb5e-3b8015605820,895c5627-a2b5-4843-827f-0be2c2e1fa82,The system must handle refunds for orders.,3,0f3e207c-8705-4ee8-a385-3b2c12490237
+2bce1571-2649-4be1-bb5e-3b8015605820,895c5627-a2b5-4843-827f-0be2c2e1fa82,The system must allow for order cancellation.,4,869c2250-f709-40d4-ac6a-13ae936c852a
+2bce1571-2649-4be1-bb5e-3b8015605820,895c5627-a2b5-4843-827f-0be2c2e1fa82,The system must maintain an order activity log.,5,bca997c3-d3b1-414d-a827-5c34d9b15b9d
+2bce1571-2649-4be1-bb5e-3b8015605820,895c5627-a2b5-4843-827f-0be2c2e1fa82,The system must provide sales statistics for analysis.,6,2b7a8bcd-72e4-48b9-b696-221b553d8733
+2bce1571-2649-4be1-bb5e-3b8015605820,896d0a3e-f59a-4034-8da6-7f8cffbb8c55,Documentation must be curated and maintained alongside code changes to prevent drift from actual behaviour.,0,89da9ca8-9f66-4558-a70c-c65fb5888657
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,89dbf5cc-adb4-44a2-b3a7-1aac71ee89fa,Complete email sign-in according to FR-001 acceptance criteria.,0,a042a852-009c-4e8a-8ca9-945438042a13
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,89dbf5cc-adb4-44a2-b3a7-1aac71ee89fa,Complete google sign-in and role routing according to FR-002 acceptance criteria.,1,1827190c-6162-49a7-ab77-8b6f2fc9b466
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,89dbf5cc-adb4-44a2-b3a7-1aac71ee89fa,Complete protected route access according to FR-003 acceptance criteria.,2,3168fb20-20de-4cb1-b075-7d9185e15d5e
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,89dbf5cc-adb4-44a2-b3a7-1aac71ee89fa,Complete logout according to FR-004 acceptance criteria.,3,56ace9ff-d2e6-4e9a-bc2a-c98145ab3294
+2bce1571-2649-4be1-bb5e-3b8015605820,8a6c54a9-08f5-40a2-bbf9-418832faa216,Storefront and admin strings must be translatable.,0,cd1b1b9c-1c1f-4987-ae31-781daed2bb7f
+2bce1571-2649-4be1-bb5e-3b8015605820,8a6c54a9-08f5-40a2-bbf9-418832faa216,The installation must allow selection of a language.,1,9cac50f2-acd8-4b0d-ba30-0dd60a189294
+2bce1571-2649-4be1-bb5e-3b8015605820,8a6c54a9-08f5-40a2-bbf9-418832faa216,The shopper must be able to be served a locale-prefixed URL.,2,cee8adc5-67c6-454d-80db-bd74a2480d9e
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,8b2c73df-f4d3-41a6-b688-f7aa4475aadc,The admin surface must not be read-only and should allow modifications.,0,08156495-f1d1-4b74-bc60-c686338f4dc8
+ca7e35cd-79c0-4891-ab00-dcf756646463,8bb03f08-f6b3-479e-bdd4-4a08a0690e11,Users can successfully view their account information.,0,a1259c83-7a14-4308-87ef-d4f6248e84d1
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,8bf1d279-88dd-4e99-b869-876d04ccaec1,An order-confirmation email is sent to the user after an order is placed.,0,89826d4f-3008-4650-9a53-ea68774b0438
+2bce1571-2649-4be1-bb5e-3b8015605820,8c5140ce-5073-4fc2-8237-26b1f76f38a9,"If the hook registration is incorrectly moved, the system must fail with an explicit error naming the problem.",0,7b27fe14-f37d-41d9-b034-4d3bafb515b3
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,8ca52b40-1cb1-4207-8423-ee89b4cb6ca7,"The system provides an order summary that itemizes line items, items subtotal, shipping, tax, and total for confirmation before placing the order.",0,f6c5fbfd-b04d-42bd-8bc9-7c65aa837853
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,8cdf1db8-45a2-4ec2-b829-1607b6815a94,The codebase is structured and documented to allow a single person to read and understand it completely.,0,18182c80-33b7-4d9a-adb3-c604550096d7
+2bce1571-2649-4be1-bb5e-3b8015605820,8ce10da7-bca1-495c-8ff6-4756574014a7,"The installation must support Stripe card payments, PayPal, and cash on delivery out of the box.",0,9158c737-b7fe-428a-a24b-ba7f58e8aeae
+2bce1571-2649-4be1-bb5e-3b8015605820,8cea8b76-5afa-46f1-9ab3-6318a62d2b98,PayPal checkout must rely on the availability of the PayPal API.,0,46c2d519-c59d-4458-81db-383de1692cb2
+2bce1571-2649-4be1-bb5e-3b8015605820,8cee8f45-09e3-443d-aad0-a5f9a95aa6ab,The refund must be submitted to the gateway and recorded as a transaction.,0,079f743a-916c-4220-bbac-1fd465a0e9ec
+ca7e35cd-79c0-4891-ab00-dcf756646463,8d014ce9-8946-4b3f-9f2d-2de56790504d,The application is accessible via desktop browsers.,0,195bd34a-906a-4185-a2b0-d1b98656632f
+ca7e35cd-79c0-4891-ab00-dcf756646463,8d014ce9-8946-4b3f-9f2d-2de56790504d,The application is accessible via mobile browsers.,1,2e870efd-9428-4c2c-a9dd-5022765af659
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,8d48f71b-549d-4f13-98ae-fcf6d97d5fa4,A user can select a product from the homepage and add it to the cart.,0,3604d4f4-d263-4c68-8539-96a6cda8648c
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,8d48f71b-549d-4f13-98ae-fcf6d97d5fa4,"After adding a product, the cart icon count increases to reflect the total quantity of items.",1,4f731495-46d4-4794-9af1-ffa5b119c24a
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,8d48f71b-549d-4f13-98ae-fcf6d97d5fa4,"The added product appears on the shopping cart page with the correct name, image, unit price, and quantity.",2,57e2df7c-6471-44e2-994f-1bfb8ebf8a9a
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,8d48f71b-549d-4f13-98ae-fcf6d97d5fa4,The cart subtotal equals the sum of each product's unit price multiplied by its quantity.,3,462ccc1a-9d01-4853-817b-20ff4a464fda
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,8d48f71b-549d-4f13-98ae-fcf6d97d5fa4,Changing a product's quantity updates the cart count and subtotal.,4,f19c7903-3148-4869-a1ab-6461374ba11a
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,8d48f71b-549d-4f13-98ae-fcf6d97d5fa4,Removing a product removes it from the cart and updates the cart count and subtotal.,5,68b0be67-8bd1-459a-9ad2-6aa453fe611e
+2bce1571-2649-4be1-bb5e-3b8015605820,8db3c39e-8027-4a94-ad32-5246636cf215,An administrator must have the ability to view lifetime sales and a time series of sales.,0,f5ec7633-4600-4456-a3a4-a3c953f402d9
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,8e9471d3-c784-4829-90c9-c26d7c317fdc,REACT_APP_API_URL must be unset for Demo mode to utilize the in-browser mock API and localStorage.,0,c40adaad-8d38-4423-aef6-1922cec01b06
+2bce1571-2649-4be1-bb5e-3b8015605820,8ea6f7e2-5d3c-40f7-926e-c5a9e32dab1d,The user sees a confirmation page displaying the order number.,0,44651687-7c53-40bc-b403-1d8018db5884
+2bce1571-2649-4be1-bb5e-3b8015605820,8ea6f7e2-5d3c-40f7-926e-c5a9e32dab1d,The user receives a confirmation email after the order is placed.,1,9d131ac2-c542-4921-95f0-ea63fa9a6b00
+2bce1571-2649-4be1-bb5e-3b8015605820,8f9aee29-89d2-4657-a5ee-14283cd35835,A summary is displayed at the end of the import process.,0,5d9facff-5a30-4a14-a5eb-756947f6564b
+2bce1571-2649-4be1-bb5e-3b8015605820,8f9aee29-89d2-4657-a5ee-14283cd35835,"The summary includes counts of created items, updated items, and skipped items.",1,4dcd6da1-9603-44db-938c-359018e73e07
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,8fd5d47b-f2cb-48c4-b94e-050b15778c69,"Keyword search over product names, case-insensitive, substring match.",0,0befce5c-77fe-4f78-bf98-6d382b9e01d9
+2bce1571-2649-4be1-bb5e-3b8015605820,905dcc64-ef13-4e9c-9192-e6d33142358f,"An administrator must be able to enable, disable, and configure each payment method independently.",0,ecba6e65-8cf1-4396-9bf0-619232417449
+811d1e2d-569d-4420-a913-91b541bdf47a,90eb7275-5a7c-42c0-9093-e11ccf766a73,Invalid routes produce an appropriate response.,0,8f84dfa1-0259-4cd2-b405-47a433aa5131
+811d1e2d-569d-4420-a913-91b541bdf47a,90eb7275-5a7c-42c0-9093-e11ccf766a73,Error messages are understandable.,1,3e3ecc07-c0aa-48f8-ad28-7e0f14cbb235
+811d1e2d-569d-4420-a913-91b541bdf47a,90eb7275-5a7c-42c0-9093-e11ccf766a73,The application remains usable after recoverable errors.,2,39173e32-e49a-4be0-8630-f62610873c29
+811d1e2d-569d-4420-a913-91b541bdf47a,90eb7275-5a7c-42c0-9093-e11ccf766a73,No unexpected blank screens appear.,3,90f0c5a2-fee0-4bef-9fd4-5ac12277eabf
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,912f39b2-6980-4c0e-8a86-bed5298e5c57,The home page displays a rotating promotional banner carousel.,0,a7dba9ba-9459-4cce-b6b1-ecbfd2d86a2c
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,9144b5ba-7daf-4632-a938-0ae1c684a094,Payments are verified on the server side with the payment processor.,0,4de07582-de37-49f7-8cb0-bae7a305ea32
+2bce1571-2649-4be1-bb5e-3b8015605820,9197c3f9-d6eb-41c0-b5b3-60f7a0415187,The import must validate the file before writing any data.,0,b23b25af-64b6-4510-aff7-d4197bc8e937
+2bce1571-2649-4be1-bb5e-3b8015605820,9197c3f9-d6eb-41c0-b5b3-60f7a0415187,The import must report per-row issues.,1,2f19cb62-42c5-4ee9-9f8d-110186197b25
+2bce1571-2649-4be1-bb5e-3b8015605820,9197c3f9-d6eb-41c0-b5b3-60f7a0415187,The import must allow re-checking after the file is corrected.,2,fda02640-2c12-4d57-bb82-7a7ed96e8780
+5109c6a8-d870-4327-a7f3-6a61ddb0d144,91d25ff3-b156-4ea7-8b3b-2c09939be6a3,Each step must clearly display what is expected of the user.,0,e1b07bea-0682-45cc-aefd-8321ec764c30
+5109c6a8-d870-4327-a7f3-6a61ddb0d144,91d25ff3-b156-4ea7-8b3b-2c09939be6a3,The system should persist the shipping address and payment method.,1,8e652b20-0cfe-4957-b2c0-467e297a861d
+2bce1571-2649-4be1-bb5e-3b8015605820,924c8ba5-7a67-4177-b41e-cfdec4650e1c,The checkout process does not require any account details.,0,f889a11c-467a-45f1-b6de-8332081351dc
+2bce1571-2649-4be1-bb5e-3b8015605820,924c8ba5-7a67-4177-b41e-cfdec4650e1c,The shopper can still complete the order successfully.,1,729b9afa-dc85-401e-a7e6-3b9b14a7dba6
+ca7e35cd-79c0-4891-ab00-dcf756646463,924e9972-8d1a-48a9-b317-4a23cc185196,Color contrast meets accessibility standards.,0,20e81265-0ab8-4096-8f17-f84899f83a2f
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,92521b00-46dc-4415-9a51-3f3cec74228f,An automated test suite is implemented.,0,298ef71f-5c64-4ce8-a0de-ad22ab173619
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,929a9b58-2e41-4688-b9d3-c76aee24ef2f,The MongoDB instance must be accessible using the specified MONGO_URL when in live mode.,0,07a0461b-d4b6-45b3-be05-49ef99938b6e
+2bce1571-2649-4be1-bb5e-3b8015605820,933a9cef-a1a7-47f5-a76a-1f3ca37a8b90,An operator can mark a shipment delivered; the order’s shipment status reflects the aggregate of its shipments.,0,47ba81a8-028d-4783-80a4-216a0cc8eabb
+2bce1571-2649-4be1-bb5e-3b8015605820,93d44c7c-4315-4f9a-a860-8e7ee3405521,An administrator must be able to define shipping zones by country and province.,0,10463ddd-9bd3-4c56-8dd4-8e2367164b93
+2bce1571-2649-4be1-bb5e-3b8015605820,93dbe524-d3b8-4305-b204-89fd6a163847,Checkout must offer the payment methods that are enabled for the installation.,0,4a3fde0f-fcbb-4393-8341-3c214530955f
+2bce1571-2649-4be1-bb5e-3b8015605820,93e9a40f-f667-4bb6-ad06-3206ddeb575e,Uploaded images are resized.,0,7096af3d-8c02-45bc-9c74-16b8547fa1bd
+2bce1571-2649-4be1-bb5e-3b8015605820,93e9a40f-f667-4bb6-ad06-3206ddeb575e,Images are served at the configured dimensions.,1,b985c9ca-574d-46c0-9627-a69ee402dec9
+2bce1571-2649-4be1-bb5e-3b8015605820,94343d3d-7f6c-4684-8470-89c4e9f5c082,The operator must maintain the PostgreSQL instance and handle backups.,0,102e53c5-c4a6-472f-b436-2519698bd3c6
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,9487f169-3599-4d89-84c3-dc2252cddd7a,Complete read patient messages according to FR-013 acceptance criteria.,0,e523176e-9443-4796-b163-3bf20e2ea6f1
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,9487f169-3599-4d89-84c3-dc2252cddd7a,Complete send patient text message according to FR-014 acceptance criteria.,1,dbdd72c4-7ff9-478e-8595-9e02ebcd4465
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,9487f169-3599-4d89-84c3-dc2252cddd7a,Complete refresh conversation according to FR-015 acceptance criteria.,2,03a03531-0798-449d-8084-c5182caf2416
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,94ab16d2-27ca-4e45-aed6-3869eb06c9a0,"Users can update their name, email, and password.",0,fab4418c-54e3-4316-8b55-df2cd1be015d
+2bce1571-2649-4be1-bb5e-3b8015605820,94bc062e-2d9a-44fb-8f8c-546a6e134988,A failed payment must leave the cart intact and return the shopper to checkout with an explanatory message.,0,49754f59-2e9b-44bb-a944-01817556e62c
+2bce1571-2649-4be1-bb5e-3b8015605820,94ed4504-e8f0-445e-a645-133e595d70d8,Outbound webhooks must be available for integration.,0,3cff8c12-08ce-4bc7-bc3e-64321573d95d
+2bce1571-2649-4be1-bb5e-3b8015605820,94ed4504-e8f0-445e-a645-133e595d70d8,A complete REST API must be provided for integration.,1,ddb332cf-985f-4900-80c4-8935629b682e
+2bce1571-2649-4be1-bb5e-3b8015605820,94ed4504-e8f0-445e-a645-133e595d70d8,Merchants must be able to connect to ERP systems without core changes.,2,49d05064-6658-4157-b722-02f1dee4ed81
+2bce1571-2649-4be1-bb5e-3b8015605820,94ed4504-e8f0-445e-a645-133e595d70d8,Merchants must be able to connect to PIM systems without core changes.,3,acf3703d-3f91-4933-a198-2c30a97dc519
+2bce1571-2649-4be1-bb5e-3b8015605820,94ed4504-e8f0-445e-a645-133e595d70d8,Merchants must be able to connect to marketing platforms without core changes.,4,01819da5-bed7-4542-87a7-d5271fcd474c
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,9508c17b-b7d4-4d4c-a2dc-0c200e0c3581,The catalog must display all available products to users.,0,cc882e88-aa7b-46af-bf1a-49833be8188a
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,9536806b-df23-4df0-996a-4d07c469dc99,The cart displays the subtotal and the total item count.,0,7a36d469-605c-42ab-9964-7c67b6bb2eab
+ca7e35cd-79c0-4891-ab00-dcf756646463,95b8f96e-447c-4e1e-823e-c6e236b4f12d,The dashboard shall display total workouts.,0,82c2577d-0e00-4282-b1d2-a2a38bc4aa88
+2bce1571-2649-4be1-bb5e-3b8015605820,9613c6d6-0029-47b9-bb6e-bcfe28537e19,"A shipping provider must be able to be registered by an extension to supply live rates, labels and tracking.",0,b48e0c89-3c7a-4993-9e6d-a134178a8de3
+2bce1571-2649-4be1-bb5e-3b8015605820,97980b70-ecba-4621-88c9-3703ad068dba,The system shall provide a supported upgrade path across two or more minor versions.,0,c2abba0a-ee8a-4e4f-9f29-c774a5250b0c
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,9899120c-6c17-4d91-9d27-e9e030575d8b,GET /api/users/:id requires authentication.,0,0e066c9c-9269-4f9f-a6b0-1c4378c9b4b9
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,9899120c-6c17-4d91-9d27-e9e030575d8b,The user document returned does not include the bcrypt password hash.,1,6cd560ab-f567-43e8-ad2a-cc2cc08ada43
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,98ac47ed-744f-44e3-907f-c354bd1c1d4e,The search functionality returns relevant results even when users input partial product names.,0,47ff039a-e8de-44ac-93bd-29dc600aa4dd
+2bce1571-2649-4be1-bb5e-3b8015605820,9a34a620-0485-45eb-bf12-06dc599b2548,Users can select shipping methods during checkout.,0,7ee62353-2ee2-4ba7-b1c7-4f5e4bf78d81
+2bce1571-2649-4be1-bb5e-3b8015605820,9a34a620-0485-45eb-bf12-06dc599b2548,Users can view shipping costs before completing the purchase.,1,16a3d111-b5ea-47a1-84f5-51e49488dda2
+ca7e35cd-79c0-4891-ab00-dcf756646463,9a500d1c-4f01-4210-947b-bd6aa07775dd,Users can successfully start a new workout.,0,18dd5837-de35-4c71-b9a5-b80ba8cc5deb
+ca7e35cd-79c0-4891-ab00-dcf756646463,9ae68dcb-0a75-440d-a5d9-afd2f71eeba3,The system shall display progress charts.,0,d3c98cf3-c5d3-4b32-999e-6d4ab20b4ad1
+2bce1571-2649-4be1-bb5e-3b8015605820,9b4f02ab-0e95-4442-88ee-e069670d009c,An administrator must be able to create a category tree of any depth and assign products to these categories.,0,0e66e7b1-9531-4dca-ba2a-b0df554a258d
+ca7e35cd-79c0-4891-ab00-dcf756646463,9be7ac77-5afa-4e74-b71b-beb5e94511de,"The system shall show sets, repetitions, and weights.",0,73964b68-0bf2-464f-813e-db00167bfb41
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,9bfc549b-744a-4759-897c-ed6166dff81e,Payments must be processed using the PayPal JavaScript SDK in sandbox mode.,0,935e0bb9-9b6b-4240-9889-d33aadb0adc7
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,9c0fc3a8-d968-4be0-a87c-9b1bf0351de1,Users must be able to add products to their cart from the product catalog.,0,8aca44c9-3b6b-4d98-8667-7c7eab52dc6e
+2bce1571-2649-4be1-bb5e-3b8015605820,9d143964-d41f-4a6a-88cd-dcfdd06c7da1,A guest shopper must be able to look up their order using the order number and the email address they provided.,0,3caecece-9f73-4c10-a138-cdceeb97e97c
+2bce1571-2649-4be1-bb5e-3b8015605820,9d248337-2b19-4930-b0fc-ca7a704ef643,"Checkout must offer only the shipping methods available for the shipping address, along with their calculated rates.",0,f82e88dc-d1e4-4131-ba6b-d18838760edd
+2bce1571-2649-4be1-bb5e-3b8015605820,9e302013-88db-4fdb-9eb4-02f2291d99c8,The system shall perform signature verification and contract tests per gateway to ensure payment status updates correctly.,0,71594b56-3b1d-40c9-9869-a50703de756c
+2bce1571-2649-4be1-bb5e-3b8015605820,9ed49e60-5c6b-405c-bcd7-9a0728fe4476,The developer must be able to intercept a core operation before it runs.,0,8f8c62f5-025b-4b49-a8a9-fc551d1e0ee7
+2bce1571-2649-4be1-bb5e-3b8015605820,9ed49e60-5c6b-405c-bcd7-9a0728fe4476,The developer must be able to intercept a core operation after it runs.,1,183d00f9-0d34-4531-97b9-4ec8038a6f93
+2bce1571-2649-4be1-bb5e-3b8015605820,9ed49e60-5c6b-405c-bcd7-9a0728fe4476,The developer must be able to replace a computed value through published hook and processor APIs.,2,11fe395f-a3f7-42aa-8418-ba01fd3363ed
+2bce1571-2649-4be1-bb5e-3b8015605820,9ee5405d-96d8-4356-954b-912818365710,The shipment status must update to delivered.,0,ce4b5c69-1174-4d16-b63e-784c78b02563
+2bce1571-2649-4be1-bb5e-3b8015605820,9ee5405d-96d8-4356-954b-912818365710,The derived status must update to completed.,1,63d0e4b7-60f2-40f1-9244-69002c154956
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,a114780f-fb5d-44fa-af87-e50b69aa0a6f,The header badge accurately reflects the number of distinct items in the cart.,0,62aab0af-433f-481e-81ad-153f23ef2da7
+2bce1571-2649-4be1-bb5e-3b8015605820,a11dd379-6177-4792-ad54-5f84a47e16a7,Uploaded files must be able to be stored on the local filesystem.,0,0538e820-7edb-45f0-806d-26506d09cd12
+2bce1571-2649-4be1-bb5e-3b8015605820,a11dd379-6177-4792-ad54-5f84a47e16a7,Uploaded files must be able to be stored on Amazon S3.,1,4deda656-1e47-44db-bdef-9ddd4ff5171d
+2bce1571-2649-4be1-bb5e-3b8015605820,a11dd379-6177-4792-ad54-5f84a47e16a7,Uploaded files must be able to be stored on Google Cloud Storage.,2,7ed3247a-3b23-4b27-9d9d-223ee9b73f5e
+2bce1571-2649-4be1-bb5e-3b8015605820,a11dd379-6177-4792-ad54-5f84a47e16a7,Uploaded files must be able to be stored on Azure Blob Storage.,3,1024559b-1332-4c8a-b2d8-62f07e3d35bf
+2bce1571-2649-4be1-bb5e-3b8015605820,a11dd379-6177-4792-ad54-5f84a47e16a7,The storage location must be selectable by configuration.,4,941a846f-6320-486f-bf62-2f0ab61c8bfe
+2bce1571-2649-4be1-bb5e-3b8015605820,a1ae1565-2307-4e7f-a849-9f3dc7e2460c,Users can filter products by categories.,0,623622f7-fe25-4cfa-a115-e35feb986439
+2bce1571-2649-4be1-bb5e-3b8015605820,a1ae1565-2307-4e7f-a849-9f3dc7e2460c,Users can search for products using keywords.,1,2927215e-9265-4c07-bf0c-06ca81e21ce8
+2bce1571-2649-4be1-bb5e-3b8015605820,a3350df0-fe03-45e6-bc50-356415c77b67,The shopper must be able to complete checkout without the need to create an account.,0,45290df3-1a56-46d3-84a2-349dff381409
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,a43ce256-037b-4a2d-adeb-42cac899c9c4,Shipping fees must follow the specified flat rate structure.,0,8cbe4bf8-6eaa-49ac-a214-a28ca8d471dc
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,a4405178-a3c5-4eaf-8565-8f88f25275a7,Users can browse products without signing in.,0,4d36412f-9afa-49ea-983e-b82f9b8785fa
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,a4405178-a3c5-4eaf-8565-8f88f25275a7,Users can add products to the cart without signing in.,1,2988dfe3-53bc-4906-a3aa-6c3588a122c6
+2225df18-3438-4788-8334-fb756e3b8319,a4c42dcc-8c2b-498f-b744-3342a874bcaa,Ticking the checkbox updates the panel to report that 1 requirement is selected.,0,087b76b5-b1b7-4760-820b-13705d8f7687
+2225df18-3438-4788-8334-fb756e3b8319,a4c42dcc-8c2b-498f-b744-3342a874bcaa,Ticking the checkbox enables the start control.,1,a80970d0-e7eb-4ae2-be34-b508e8a51412
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,a4ea8de5-7841-4722-a955-6324304e1323,A JWT is issued upon successful registration.,0,64b08a7e-d306-4f0a-bd11-33f4d6b2cdaa
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,a4ea8de5-7841-4722-a955-6324304e1323,The user session persists after registration.,1,71163b79-6c83-4ab1-a618-128ff8c80a5f
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,a546e24d-815b-49de-90ef-013b998e85af,The system must implement the React Router v5 API.,0,f7ed087a-a7e0-46ff-8940-77660aa22aeb
+5109c6a8-d870-4327-a7f3-6a61ddb0d144,a71d0ed6-cf52-4848-921e-22c9c641d67f,The product image must be prominently displayed.,0,dc994889-3f99-47a1-bb9e-988666ed4beb
+5109c6a8-d870-4327-a7f3-6a61ddb0d144,a71d0ed6-cf52-4848-921e-22c9c641d67f,The product information must be clearly organized and easy to read.,1,10537782-980f-46d3-ad64-f82de6378995
+2bce1571-2649-4be1-bb5e-3b8015605820,a766e3fb-117f-4bd9-8c03-2b7495b4a3a8,The order activity log must only allow new entries to be added and cannot be modified or deleted.,0,e0e112cc-afa8-49ee-adcd-74126b1900f3
+2bce1571-2649-4be1-bb5e-3b8015605820,a767a181-ac18-4848-bd95-5ad245889051,The cart recomputes line totals after every change.,0,d251bf28-ce7f-4d40-895d-9fcf470607c8
+2bce1571-2649-4be1-bb5e-3b8015605820,a767a181-ac18-4848-bd95-5ad245889051,The cart recomputes subtotal after every change.,1,db19bb10-c884-4102-bbb4-c87c702a7b2f
+2bce1571-2649-4be1-bb5e-3b8015605820,a767a181-ac18-4848-bd95-5ad245889051,The cart recomputes discount after every change.,2,7d2eea2e-e8ef-4117-8f8f-d09b14488852
+2bce1571-2649-4be1-bb5e-3b8015605820,a767a181-ac18-4848-bd95-5ad245889051,The cart recomputes shipping after every change.,3,85299bc6-12b1-4f3a-942e-1cc421008389
+2bce1571-2649-4be1-bb5e-3b8015605820,a767a181-ac18-4848-bd95-5ad245889051,The cart recomputes tax after every change.,4,9f0fe389-aeff-412a-899b-f7fc9f8f76d7
+2bce1571-2649-4be1-bb5e-3b8015605820,a767a181-ac18-4848-bd95-5ad245889051,The cart recomputes grand total after every change.,5,974fad73-904a-4da6-b840-e221426d0353
+2bce1571-2649-4be1-bb5e-3b8015605820,a89bb560-df59-46f4-b8d9-9727f5062df9,The administrator must be able to send a test event to a webhook endpoint.,0,0e5e0b8d-385e-408d-81ed-1fdf8da30b94
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,a9787a68-3b23-4100-8b01-23f68143c8c7,The system must ensure that isDelivered and deliveredAt are set appropriately during order fulfilment.,0,d5ca3c26-014c-4a6a-a914-6d700ec63a76
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,a9b0efc5-da15-4427-99f1-ca6bfd3d6eec,Users must be able to select from at least three different payment methods during checkout.,0,c2272a4f-16b1-4793-9119-1a9e907eea3c
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,a9b2085b-aa88-47c8-8355-e82a1aa2699c,Star-rating display rendered from a numeric rating.,0,6116f7f1-63d8-4da9-a649-dc6e99cc1755
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,aa203772-dd2d-47bc-af31-9f40734dfd27,Complete review pain logs according to FR-011 acceptance criteria.,0,9912369e-6741-447a-acb9-56a7018b6cb0
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,ab026d60-0ad5-4c0c-a8b3-abeb125420c6,the system shall reject an order placed with an empty cart,0,716ed072-f231-46bb-80a8-cab7cd280a94
+2bce1571-2649-4be1-bb5e-3b8015605820,ab4e3b16-cac7-41ee-91af-b975bf3a39a7,Users can read blog posts.,0,f841745f-87ec-4e4c-a582-d845d5d07ee7
+2bce1571-2649-4be1-bb5e-3b8015605820,ab4e3b16-cac7-41ee-91af-b975bf3a39a7,Administrators can create and manage blog posts.,1,cf2b2c75-b8f5-41eb-abd5-dc6090a4850e
+2bce1571-2649-4be1-bb5e-3b8015605820,abb42871-6ce8-4da3-a63f-ca9a2820bb81,The payment status must update to reflect a partial refund.,0,e1052efa-e5a0-446d-9839-a820a4ddd23e
+2bce1571-2649-4be1-bb5e-3b8015605820,abb42871-6ce8-4da3-a63f-ca9a2820bb81,The order status must remain completed.,1,3dafae00-6a5f-436d-a6eb-d07e43eae780
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,abe94cba-5383-4e2d-a1c0-9b7c66a3dd27,The application fails to start if JWT_SECRET is unset.,0,79a58d65-3ce3-47ad-9eff-bf8b7f1bc900
+2bce1571-2649-4be1-bb5e-3b8015605820,ac0e838f-ce42-49de-87f8-1cfbe4e70dce,"An order records its line items, addresses, totals, payment method, shipping method and a point-in-time snapshot of each product’s name, SKU and price.",0,a488cafd-8be6-42d4-9421-f8222b40efc1
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,aca3182e-fa98-4a20-8cd1-a18f41285afe,Cart operations are usable without authentication.,0,081f9d2c-7a98-47f6-8cee-d507fbf91909
+2bce1571-2649-4be1-bb5e-3b8015605820,ad07e04b-fee3-42a6-b4f4-fbf0b2728ddf,There are no open defects classified as Critical.,0,0515a8b4-f121-4670-942f-1261278138e9
+2bce1571-2649-4be1-bb5e-3b8015605820,ad07e04b-fee3-42a6-b4f4-fbf0b2728ddf,There are no open defects classified as High.,1,e9e28000-f6c8-4a8a-833b-28725a987f6b
+2bce1571-2649-4be1-bb5e-3b8015605820,ad325f22-f0e0-46ec-a367-16a99031d6b0,Webhook receivers must handle slow or down states without generating unbounded delivery backlog.,0,2fdc3782-9bff-404b-b204-8b4269168aa4
+2bce1571-2649-4be1-bb5e-3b8015605820,ad56a504-6f4e-4eec-9a3f-db73d73d0962,"An administrator must be able to place widgets in designated areas of a page, order them, and limit their placement to specific routes.",0,c0338dea-a715-44cd-a49a-c8f8b3e809d3
+2bce1571-2649-4be1-bb5e-3b8015605820,ad7ed0ab-f18b-4d38-afb0-496bbcf112a6,The system must allow customers to register for an account.,0,030024cc-1dac-4380-9440-d7b183759148
+2bce1571-2649-4be1-bb5e-3b8015605820,ad7ed0ab-f18b-4d38-afb0-496bbcf112a6,The system must support customer login functionality.,1,760cae9e-2637-4731-879a-3b43c6fde680
+2bce1571-2649-4be1-bb5e-3b8015605820,ad7ed0ab-f18b-4d38-afb0-496bbcf112a6,The system must allow customers to manage their profiles.,2,9940435f-d6ee-479b-b5ef-3707c278153a
+2bce1571-2649-4be1-bb5e-3b8015605820,ad7ed0ab-f18b-4d38-afb0-496bbcf112a6,The system must provide an address book for customers.,3,d4129e1a-d80c-4026-9c22-52b859026b88
+2bce1571-2649-4be1-bb5e-3b8015605820,ad7ed0ab-f18b-4d38-afb0-496bbcf112a6,The system must support customer grouping functionalities.,4,b4bd17eb-3b4f-4bcc-b757-ab346a04998e
+2bce1571-2649-4be1-bb5e-3b8015605820,ad7ed0ab-f18b-4d38-afb0-496bbcf112a6,The system must allow customers to reset their passwords.,5,3ddca171-7ead-4dec-bc7a-d14f64adda4f
+2bce1571-2649-4be1-bb5e-3b8015605820,ad7ed0ab-f18b-4d38-afb0-496bbcf112a6,The system must maintain an order history for customers.,6,f87c2d70-7f87-4123-a5d3-11c787d397a1
+2bce1571-2649-4be1-bb5e-3b8015605820,ad7ed0ab-f18b-4d38-afb0-496bbcf112a6,The system must allow guest users to track their orders.,7,7caed032-3ad3-4dc9-9168-84fa410cab6b
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,ae296014-01f6-4847-a269-553f79c8ad31,The system shall ensure that the first contentful paint on the home page is less than 2.5 seconds.,0,8509e2ca-afdc-4915-ae27-14d6ea574fe0
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,aecd5c8b-38b4-417b-91c0-d0f3939e1ccd,Unauthenticated visitors can access the product catalog.,0,5cafc9ed-9117-4c78-bed8-08b667b455ee
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,aecd5c8b-38b4-417b-91c0-d0f3939e1ccd,Unauthenticated visitors can perform search operations on the product catalog.,1,37dc0062-e7b8-4ef8-9f2b-49e3a80ed409
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,af6eb415-6b53-40b3-888b-6a2bb329be85,"Orders must include a shipping address, payment method, priced line-item snapshot, and paid/delivered status.",0,fcef52a9-375e-4084-b5bd-3aeaecd23aec
+2bce1571-2649-4be1-bb5e-3b8015605820,b02a3f22-4080-4561-9586-08bddedeeb3f,"An administrator can promote a landing page to be the store homepage, and is warned about what the change replaces before confirming.",0,44b1126b-32fd-4808-b020-1c6b0ae44637
+2bce1571-2649-4be1-bb5e-3b8015605820,b0515730-005c-42b6-883a-41abed144b90,An operator can cancel an order where its payment status permits it.,0,d525b801-b104-4e52-bca1-7c6522b1560d
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,b0dfcb5b-b8b5-4cd9-a17e-77497d828311,Complete select account to link according to FR-008 acceptance criteria.,0,6a521788-07ab-443a-81f8-38c1b299af6c
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,b0dfcb5b-b8b5-4cd9-a17e-77497d828311,Complete enter and submit patient information according to FR-009 acceptance criteria.,1,0d6ef013-cd60-400e-97e2-e7e8f8a45559
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,b0dfcb5b-b8b5-4cd9-a17e-77497d828311,Complete complete onboarding and confirm according to FR-010 acceptance criteria.,2,60b29e82-7d26-4b12-a63e-15e187af5b11
+ca7e35cd-79c0-4891-ab00-dcf756646463,b0f5b0a0-8e07-438d-af91-8cc2ded5de42,The system shall provide a centralized overview of the user's fitness activity.,0,0236c3b8-6340-4495-8aac-fb6a73fdb7d3
+2225df18-3438-4788-8334-fb756e3b8319,b1005d90-534b-4110-b682-6c551a202069,"On the Test Runs page of the Amazon-Clone project, the 'Start a new run' panel lists the approved requirement named 'Product Detail Page' as a selectable choice.",0,66ce1212-7767-4f5a-9423-1cb3cbcd737c
+2225df18-3438-4788-8334-fb756e3b8319,b1005d90-534b-4110-b682-6c551a202069,"When no requirement is selected, the panel reports that 0 requirements are selected and the start control is disabled.",1,742b3148-68cb-43df-9002-79a7f3e709e1
+2225df18-3438-4788-8334-fb756e3b8319,b1005d90-534b-4110-b682-6c551a202069,Selecting 'Product Detail Page' updates the panel to report that 1 requirement is selected and enables the start control.,2,47e0c2e4-132e-484f-8ca3-51638611d166
+2225df18-3438-4788-8334-fb756e3b8319,b1005d90-534b-4110-b682-6c551a202069,"Activating the enabled start control creates a new test run, and the page confirms the run has started without the user navigating away.",3,21df9a30-a51d-4f1b-93a7-650d75341885
+2bce1571-2649-4be1-bb5e-3b8015605820,b1446745-e465-4344-a787-2a2bfc8d4961,Merchants must manage their own gateway accounts and PCI obligations.,0,19136fdd-f169-40dd-9e8b-f0988ed80be5
+2bce1571-2649-4be1-bb5e-3b8015605820,b269bfac-72d2-45b9-982c-28d030ad9b93,The page builder must allow administrators to visually assemble pages by dragging widgets into rows and columns and previewing the outcome.,0,70a4a248-611a-4bde-b8c4-4137860fbcb0
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,b318832e-1ae9-4d70-a424-a8cf3ce96803,All authenticated routes must be wrapped in PrivateRoute; an AdminRoute must be added for admin paths.,0,532bc859-e721-47cf-90de-51ff9bbe3882
+2bce1571-2649-4be1-bb5e-3b8015605820,b41c8629-1b44-4cf0-b12d-107323e9c287,A customer must be able to change their password while logged in by providing their current password.,0,7685d8aa-abb3-488f-b1d1-0527118364da
+2bce1571-2649-4be1-bb5e-3b8015605820,b44010c4-0b2d-47aa-905a-3fe8112f048d,An order_refunded event must fire and notify any subscribed integration.,0,b33e7688-4e5c-439a-b4a1-1ce4d0b81667
+811d1e2d-569d-4420-a913-91b541bdf47a,b443ea41-318a-4716-916c-354c6e1dc661,Login form is accessible.,0,fc0edbc9-df72-47cc-82c8-ac09a11b7f24
+811d1e2d-569d-4420-a913-91b541bdf47a,b443ea41-318a-4716-916c-354c6e1dc661,Email and password fields are available.,1,043b7c44-1aaf-4012-85a9-85e5e841ec5b
+811d1e2d-569d-4420-a913-91b541bdf47a,b443ea41-318a-4716-916c-354c6e1dc661,Invalid credentials produce appropriate feedback.,2,33d96aaf-681c-4208-8fed-c12274aee42c
+811d1e2d-569d-4420-a913-91b541bdf47a,b443ea41-318a-4716-916c-354c6e1dc661,Successful authentication allows access to authenticated functionality.,3,e0089a02-366d-4d44-98d9-03d2136fa83d
+811d1e2d-569d-4420-a913-91b541bdf47a,b443ea41-318a-4716-916c-354c6e1dc661,Logout functionality is available.,4,24e6f57e-80fa-4684-9b63-9e5dbbf9076f
+2bce1571-2649-4be1-bb5e-3b8015605820,b6982ce3-f059-4fd9-8441-b6888886a039,Any authenticated administrator can perform any administrative action.,0,0adee26a-56fd-450c-950e-8aec59b3915c
+b6e4aec4-7fa2-4899-883a-002401b9dac7,b77e3016-a16a-4ac5-9eb0-a467e4534043,The search input field must be visible on the homepage.,0,fc4f5d37-a336-4a4e-98a2-d502410d572d
+b6e4aec4-7fa2-4899-883a-002401b9dac7,b77e3016-a16a-4ac5-9eb0-a467e4534043,Users must be able to interact with the search input.,1,7a412200-839f-4bdd-a90e-75fdd03af438
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,b84d783f-aa72-4df4-8979-c2f5b6a7a7a9,The admin dropdown is only accessible to users with admin privileges.,0,16cc6a57-f6b0-4f22-abc2-f7105fec17ad
+2bce1571-2649-4be1-bb5e-3b8015605820,b89d4ff3-0c57-4499-acd1-e537bc1e2f4d,The system must allow recovery of an abandoned cart through an emailed link that restores the cart contents.,0,7476da13-2a8e-4aaf-a473-c92a5bc9bcdb
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,b8c72b6d-cc64-4f36-86dc-a0656a62b1a7,Orders must include a shipping address.,0,0e2f2ac8-83b9-4ab1-8f3e-d4700eeffe54
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,b8c72b6d-cc64-4f36-86dc-a0656a62b1a7,Orders must include a payment method.,1,f0eb6943-40d7-4e1f-8770-432aa3240a63
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,b8c72b6d-cc64-4f36-86dc-a0656a62b1a7,Orders must include a priced line-item snapshot.,2,1e18c594-121d-4eb7-94e7-e387fbf7eab6
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,b8c72b6d-cc64-4f36-86dc-a0656a62b1a7,Orders must include a paid/delivered status.,3,eb7800c1-1060-47ca-9b61-d81cdfe74626
+2bce1571-2649-4be1-bb5e-3b8015605820,b90686ab-e85d-4d8a-be73-ad0754c83e1a,Order placement must be atomic.,0,e14b1dcc-789f-40bf-9c81-36449c224a63
+ca7e35cd-79c0-4891-ab00-dcf756646463,b9bde77b-3ced-4296-8eea-5133a75b9028,The system provides a user-friendly response to network failures.,0,c14494f8-5b4f-4871-9ffe-ddc6a3deac53
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,bad94389-99e6-40fc-92e8-b0dbb92f2854,The system must provide a way to submit a review for products.,0,e7587667-071e-4758-b40f-f4c75eb2c2c7
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,bb248fb8-3993-4e21-9287-771a80c40f67,The home page displays a product grid of the full catalog.,0,fb58a095-61e9-42c9-9a05-20ac28670531
+2bce1571-2649-4be1-bb5e-3b8015605820,bb68aff8-406f-4e8f-bec5-db0d3fb04b88,No hard-coded English strings must be present in rendered pages.,0,a0d2e848-c943-457e-8f85-491d74738b54
+2bce1571-2649-4be1-bb5e-3b8015605820,bb68aff8-406f-4e8f-bec5-db0d3fb04b88,"Addresses, dates, numbers, and currencies must follow relevant locale and country conventions.",1,2604f89c-9090-4f54-8d4f-c04fff72038c
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,bc93d1a2-82da-412c-90d7-eda7e8ddcd35,Complete assigned-patient dashboard according to FR-005 acceptance criteria.,0,215e2a92-831f-466b-9499-d62f8974ae0e
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,bc93d1a2-82da-412c-90d7-eda7e8ddcd35,Complete patient name search according to FR-006 acceptance criteria.,1,1d71a250-16ca-4558-8226-db0695941857
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,bc93d1a2-82da-412c-90d7-eda7e8ddcd35,Complete patient selection and identity according to FR-007 acceptance criteria.,2,e9d79e81-d074-4af3-be07-5af9f3ae98b4
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,bccd5a3f-d245-4a5e-8b8e-fd80593e14b2,The order-detail page SHALL render a PayPal button for unpaid orders.,0,79582a02-268d-4a21-971c-926c77e19142
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,bccd5a3f-d245-4a5e-8b8e-fd80593e14b2,On approval the system SHALL mark the order paid and record the payment timestamp.,1,57171215-0320-4dcc-aa4c-f9c602550a1b
+2bce1571-2649-4be1-bb5e-3b8015605820,bcf4792e-9971-4d75-94a1-af6feea5f9f4,The developer must be able to add a module in a project directory.,0,a8caa595-c1b5-42b8-b121-9ef914a7cb09
+2bce1571-2649-4be1-bb5e-3b8015605820,bcf4792e-9971-4d75-94a1-af6feea5f9f4,Adding a module must not require modifying core source.,1,bb5c34f3-ab97-476c-8e33-212a42ff6af2
+ca7e35cd-79c0-4891-ab00-dcf756646463,bdcaecc4-d507-4d9c-8664-f0f6c4321c66,The system shall display workout frequency.,0,2c85196c-a359-4690-8e67-5c11ba8ec1f8
+2bce1571-2649-4be1-bb5e-3b8015605820,bddf9aa2-6941-4d29-b81b-806bb91009a7,"A customer must be able to request a password reset and set a new password using a single-use, time-limited link.",0,044c4551-350b-4171-a140-f0f5b44cb47f
+2bce1571-2649-4be1-bb5e-3b8015605820,be17f604-11f0-45d0-baf1-4409a4fb856b,Live rates and labels must be unavailable.,0,931273a3-8b5a-4af6-91ec-e3e99a9e40ca
+2bce1571-2649-4be1-bb5e-3b8015605820,be17f604-11f0-45d0-baf1-4409a4fb856b,Flat-rate shipping must remain unaffected.,1,750accf8-52e1-49fa-998e-7dfe1ae7511a
+2bce1571-2649-4be1-bb5e-3b8015605820,c01b2a05-0b81-47d4-b883-45c72ef5ad50,A cart persists across sessions for an anonymous shopper.,0,cd78c391-5e4b-4699-8f85-4a1a50f95267
+2bce1571-2649-4be1-bb5e-3b8015605820,c01b2a05-0b81-47d4-b883-45c72ef5ad50,The cart is associated with the account on login.,1,40d1979e-7a05-48f5-8e99-4973844acec8
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,c06b859f-0e2b-493c-9d14-e74d7c4b2559,Unauthenticated visitors can add items to a cart.,0,c03de751-ece7-47b5-8ace-78af22cc1c2b
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,c06b859f-0e2b-493c-9d14-e74d7c4b2559,The cart can be viewed by unauthenticated visitors.,1,2937609f-bcbd-490b-aa81-2a85031b77ed
+2bce1571-2649-4be1-bb5e-3b8015605820,c0a568fb-a86a-498f-9e46-992fd85b81ba,"Tax must be calculated based on the tax class of each product, the destination address, and the configured rates, and shown before payment.",0,97ac95c5-64ab-42dd-979e-0154b5d051a9
+2bce1571-2649-4be1-bb5e-3b8015605820,c0d59b56-5e46-473d-8e7a-c28fe07ff3c7,The system must allow users to add items to a cart.,0,f11726cd-53bc-4248-be7a-6c90c73cb3c7
+2bce1571-2649-4be1-bb5e-3b8015605820,c0d59b56-5e46-473d-8e7a-c28fe07ff3c7,The system must support cart recovery features.,1,4378be0a-fa8a-43d6-b7e3-8b56f23a6d8d
+2bce1571-2649-4be1-bb5e-3b8015605820,c0d59b56-5e46-473d-8e7a-c28fe07ff3c7,The system must facilitate the checkout process.,2,60e8b81a-f01d-4dcc-bcae-02d01f815f07
+2bce1571-2649-4be1-bb5e-3b8015605820,c0d59b56-5e46-473d-8e7a-c28fe07ff3c7,The system must manage shipping zones and methods.,3,1b6d4d1c-56b2-4c77-b791-b1f81e4c7041
+2bce1571-2649-4be1-bb5e-3b8015605820,c0d59b56-5e46-473d-8e7a-c28fe07ff3c7,The system must handle packages for shipping.,4,50772a7f-4992-4d4b-9df9-2b8bb97ff007
+2bce1571-2649-4be1-bb5e-3b8015605820,c0d59b56-5e46-473d-8e7a-c28fe07ff3c7,The system must support tax classes and rates for transactions.,5,173ef4b4-ff4e-47b1-8930-b8e15eb43d5e
+2bce1571-2649-4be1-bb5e-3b8015605820,c0d59b56-5e46-473d-8e7a-c28fe07ff3c7,The system must provide various payment methods.,6,9b442a1b-e284-4978-8ae8-96e0657d8d4c
+2bce1571-2649-4be1-bb5e-3b8015605820,c0d59b56-5e46-473d-8e7a-c28fe07ff3c7,The system must allow the creation and management of coupons.,7,fee39d55-4be5-4b89-a319-58165b0f665c
+2bce1571-2649-4be1-bb5e-3b8015605820,c0e1e198-23e8-4241-a43e-d9a21f06615d,A shopper can add a product to a cart.,0,e3680b0f-6897-4f6c-a46f-ecf8e28db7ae
+2bce1571-2649-4be1-bb5e-3b8015605820,c0e1e198-23e8-4241-a43e-d9a21f06615d,A shopper can change a line quantity.,1,5ff804f0-5648-4dce-81f1-42e0ffbba949
+2bce1571-2649-4be1-bb5e-3b8015605820,c0e1e198-23e8-4241-a43e-d9a21f06615d,A shopper can remove a line.,2,9ac36468-e63a-4812-ac6f-d6a97527013a
+2bce1571-2649-4be1-bb5e-3b8015605820,c17ee6a7-6e3b-4649-8c41-0646f2ff5b41,A new customer must receive a welcome email if the installation allows it.,0,10b5fcd7-5323-4881-9de3-e635267425ab
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,c23a3016-7136-430d-8d2e-9755dca7db37,Home page displays a rotating promotional banner carousel.,0,d1070242-47f8-46b6-9845-437cde75336e
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,c23a3016-7136-430d-8d2e-9755dca7db37,Home page displays a product grid of the full catalog.,1,944626fb-1dde-4e2c-8349-3c905a39658a
+2bce1571-2649-4be1-bb5e-3b8015605820,c2cabc8c-8666-4bc6-896f-a656f2252301,The system must support admin authentication for secure access.,0,fe7c78af-ea71-448f-a2cc-0181294d5600
+2bce1571-2649-4be1-bb5e-3b8015605820,c2cabc8c-8666-4bc6-896f-a656f2252301,The system must provide dashboards for administrative oversight.,1,dd9d6c27-cdb8-4fb9-a04c-39fa0775d7ad
+2bce1571-2649-4be1-bb5e-3b8015605820,c2cabc8c-8666-4bc6-896f-a656f2252301,The system must allow for grids with filtering and pagination.,2,87f4671f-5808-435b-a1b2-5c4db1b5293d
+2bce1571-2649-4be1-bb5e-3b8015605820,c2cabc8c-8666-4bc6-896f-a656f2252301,The system must support configurable settings for the platform.,3,a6a23c14-546c-417b-ad6b-8832a2aca981
+2bce1571-2649-4be1-bb5e-3b8015605820,c2cabc8c-8666-4bc6-896f-a656f2252301,The system must allow for bulk import of data.,4,3020a9b6-74fa-4775-b66c-34139bddf426
+2bce1571-2649-4be1-bb5e-3b8015605820,c2cabc8c-8666-4bc6-896f-a656f2252301,The system must support webhooks for integration.,5,9cc41ad1-3546-4fdf-bef1-0f9d05c3ccd8
+2bce1571-2649-4be1-bb5e-3b8015605820,c2cabc8c-8666-4bc6-896f-a656f2252301,The system must allow for the definition of metafields.,6,cbfd11bd-23bc-4450-bb7c-d081e95f27f6
+2bce1571-2649-4be1-bb5e-3b8015605820,c3a6437a-aa47-450f-946c-60a3d961fd6a,"Every status change, shipment, refund, and administrative action must be logged and cannot be edited or deleted.",0,eb333d85-1a7d-4203-81da-173cf3e8e0ae
+2bce1571-2649-4be1-bb5e-3b8015605820,c5315a75-f01e-4cfc-9a1d-44e4f99ee946,A cart line referencing an unavailable or out of stock product must be flagged and block checkout until resolved.,0,22cf8251-93ad-4a9e-84d1-2ccbac65ec78
+2bce1571-2649-4be1-bb5e-3b8015605820,c5818a91-0d31-4706-bd2a-6fdb08e3fe7a,"When a product is deleted, it must be removed from listings and search results immediately while preserving historical order lines.",0,080f13ca-96e8-44e5-8cc9-dfc4e920e3cb
+ca7e35cd-79c0-4891-ab00-dcf756646463,c62ed60b-78cd-4baa-840e-7ee7b867c9cd,Users can see total workouts completed.,0,128b33c0-eb98-4db4-a2c1-1ad96398eccd
+ca7e35cd-79c0-4891-ab00-dcf756646463,c62ed60b-78cd-4baa-840e-7ee7b867c9cd,Users can see average weight lifted.,1,cacd5052-dae5-461e-934b-668fdf59c805
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,c6c74732-6c78-4df1-99e3-b63745c65928,Pagination or infinite scroll for large catalogs.,0,b8bda398-1390-4f78-8567-3579d2ff0061
+ca7e35cd-79c0-4891-ab00-dcf756646463,c6dbb58d-40bc-425a-866d-882e2a264557,Users can view a list of their past workouts.,0,e45e25fa-84e3-4d1a-969c-70c45982bc51
+2bce1571-2649-4be1-bb5e-3b8015605820,c70acd43-b0d3-4d4f-b748-d35d85f2bef2,Users can proceed to checkout from the cart.,0,7d9b4a2f-0dce-43b1-abd5-4a987add54ae
+2bce1571-2649-4be1-bb5e-3b8015605820,c70acd43-b0d3-4d4f-b748-d35d85f2bef2,Users can enter shipping and payment information during checkout.,1,6d52fd49-5494-4e68-b353-ac1e6bb2a842
+2bce1571-2649-4be1-bb5e-3b8015605820,c7d8aabe-78d0-45ea-a2a7-f7e4087583da,An operator can void a shipment label before dispatch.,0,825dff7d-ca89-417e-9992-0bd3400e2328
+ca7e35cd-79c0-4891-ab00-dcf756646463,c85bdeac-b574-4134-8489-e49335fdabde,The system has mechanisms to prevent accidental loss of data.,0,f9c94270-5ded-41ff-8233-d9ab905bea46
+2bce1571-2649-4be1-bb5e-3b8015605820,c8de1151-fa17-4c41-a361-8dc43ed5671c,The administrator must be able to import products from a CSV file.,0,9b1f72c3-5c10-4173-a7e0-fb13a0e4fdfb
+2bce1571-2649-4be1-bb5e-3b8015605820,c8de1151-fa17-4c41-a361-8dc43ed5671c,The administrator must be able to import categories from a CSV file.,1,41e7b9d1-0e01-417f-baed-a5eb28e522f1
+2bce1571-2649-4be1-bb5e-3b8015605820,c8de1151-fa17-4c41-a361-8dc43ed5671c,The administrator must be able to import customers from a CSV file.,2,fb63a056-9c6c-4670-bc77-43a84860b623
+2bce1571-2649-4be1-bb5e-3b8015605820,c8de1151-fa17-4c41-a361-8dc43ed5671c,The administrator must be able to import orders from a CSV file.,3,c51d8aed-8f9b-4362-a550-5e1035d7170a
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,c92283b8-ba48-4bad-90e6-f6c2c4904df6,GET /api/users/seed and GET /api/products/seed are secured or removed from the deployed build.,0,dbcab507-5a5d-4ca6-9ac8-8ffd2462ddbb
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,c9ff204a-5c5c-4955-9237-81dfbc11675e,The search-results price filter's default band must use an open upper bound.,0,16e53c61-1c88-40b6-ab7f-c8ef7f4d00e3
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,ca20c22e-fd52-4a92-8efa-21e615e84800,Adding a product already in the cart updates the quantity of that product instead of creating a duplicate entry.,0,e7e5260b-b4a7-4593-b52d-2f7fbc14452f
+2bce1571-2649-4be1-bb5e-3b8015605820,ca4a4fef-babe-4181-8b14-e9b3da293d2a,Failure in a non-essential subsystem must not prevent order placement or fulfillment.,0,fe0ea275-58ae-4e6c-87cb-cfb9608b9a41
+ca7e35cd-79c0-4891-ab00-dcf756646463,ca6f3686-9875-4b40-a219-1d752b2f333c,The system shall track personal records.,0,4c3f912a-ef82-4823-b54c-cb2dbf84a817
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,cab1b40d-e0cc-455c-94c9-40ca455a39e7,Demo-mode users and orders are stored in localStorage.,0,f67f3e1d-ad0e-4b8b-bf96-764c283d5ee3
+ca7e35cd-79c0-4891-ab00-dcf756646463,cac54245-a5aa-4caa-8fd3-e0e2bda7fd25,The system uses secure methods for user authentication.,0,b5b31d37-2496-4469-9ee9-af9ef5b9c870
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,cb599602-7f70-4200-ad36-162537a9a934,The PayPal client ID is retrieved from the backend via GET /api/config/paypal.,0,d317422e-84a7-42f2-ae1d-29b8c47dd1e4
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,cb673cb6-0011-4386-a09b-52080749c762,Non-admin users cannot access the admin route.,0,5162e6fc-6b6c-402a-b00c-aa93f6fe2e6f
+2bce1571-2649-4be1-bb5e-3b8015605820,cc4dcf44-cda4-44a2-8b8d-10caa3d93e22,"A payment transaction must be recorded against the order with the gateway’s reference, amount and outcome.",0,fcaddf37-d88a-4cc5-a2f8-2854a8ae2e22
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,cd9b3d07-a876-439c-accc-6c3949f0d02c,The system must ensure external product images are accessible.,0,8e416650-dc62-4c73-ad19-0f0dd0e6db51
+ca7e35cd-79c0-4891-ab00-dcf756646463,cebe4cbe-ac5f-4c37-9b01-f34203d3fc8f,Users can successfully add optional notes to their workouts.,0,aa7e7040-cdc2-44e6-8668-f44837f9512c
+2bce1571-2649-4be1-bb5e-3b8015605820,cee75bc9-c52d-4255-80e4-f19c2f265af7,Users can add products to their cart.,0,555f384c-eb0a-49f8-a321-7aa18dd0a17f
+2bce1571-2649-4be1-bb5e-3b8015605820,cee75bc9-c52d-4255-80e4-f19c2f265af7,Users can view the contents of their cart.,1,9974b54d-5343-4c07-a99c-eefebb3f53fb
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,cff5d6e4-2a1f-443d-b384-35ba637ab9ae,CORS is restricted to the known frontend origin.,0,968ddaec-ee1b-4adb-95e8-0913966282a1
+2bce1571-2649-4be1-bb5e-3b8015605820,d0805146-e1d5-4581-bf07-184900a365db,An SMTP relay or equivalent must be provided by the operator for outbound email.,0,58b9ba21-eaa9-4579-80b7-c0166910df5c
+811d1e2d-569d-4420-a913-91b541bdf47a,d09f79fc-9979-4ad3-b251-33e01b42cc04,Main navigation menu opens.,0,b7f58830-6eef-4604-a279-942edb61d217
+811d1e2d-569d-4420-a913-91b541bdf47a,d09f79fc-9979-4ad3-b251-33e01b42cc04,Navigation links respond to clicks.,1,ca96715c-7108-4c7f-b0af-e22b77091426
+811d1e2d-569d-4420-a913-91b541bdf47a,d09f79fc-9979-4ad3-b251-33e01b42cc04,Relevant application pages load.,2,fe94d9db-9fbc-4ddd-9f56-c72226ba88c1
+811d1e2d-569d-4420-a913-91b541bdf47a,d09f79fc-9979-4ad3-b251-33e01b42cc04,Navigation does not lead to unintended broken pages.,3,3c59f3d3-81f5-4c33-a8b9-35b333fbec70
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,d0a13027-6282-46a2-be7c-cd8d4bd24486,Users must log in to proceed to checkout.,0,68832412-0b02-4040-bd2d-8138bdb2ae6c
+2bce1571-2649-4be1-bb5e-3b8015605820,d0f124ee-f63d-4557-833b-fade600f6f38,"Upon completion of the import, a summary must display the counts of created, updated, and skipped items.",0,cfba4ffa-c2a5-4156-94ab-9b5ad16aef95
+2bce1571-2649-4be1-bb5e-3b8015605820,d199afbf-49a5-4821-b1e0-76139bcc29f6,The shipment status must update to partially shipped.,0,7d213609-05ef-4bf7-9932-3eaa584d8902
+2bce1571-2649-4be1-bb5e-3b8015605820,d199afbf-49a5-4821-b1e0-76139bcc29f6,The derived status must remain processing.,1,9117bef8-524a-4f76-a793-0c6b869d117f
+2bce1571-2649-4be1-bb5e-3b8015605820,d199afbf-49a5-4821-b1e0-76139bcc29f6,The customer-facing order view must reflect the correct status of parcels.,2,b0a15845-e383-466c-b630-8759a00dde17
+2bce1571-2649-4be1-bb5e-3b8015605820,d1b2f192-6fd1-400e-a3a3-447a908daff6,Only one coupon can be applied to a shopping cart during checkout.,0,11f502df-6bd6-425f-a3f1-cabfec68b9fc
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,d1b84f1a-12b9-483e-a4b6-d94f239df30c,"The cart is synchronized across devices, but currently it is per-browser.",0,eafd1fc6-fa14-46c7-b636-73c20a851a5b
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,d1c01698-3367-4cff-b84f-6fe300509e71,Complete review progress reports according to FR-012 acceptance criteria.,0,ea08836f-d17f-4608-8978-62c6195dfb23
+2bce1571-2649-4be1-bb5e-3b8015605820,d1d0b1ad-55d4-4f03-966f-f148477bda6a,The refund must be submitted to the payment gateway.,0,0479a243-ade4-411d-abcd-0d2c1c0c117b
+2bce1571-2649-4be1-bb5e-3b8015605820,d1d0b1ad-55d4-4f03-966f-f148477bda6a,The refund must be recorded as a transaction.,1,23830b99-deab-4a08-818b-399c08f64a49
+2bce1571-2649-4be1-bb5e-3b8015605820,d1e14eb1-b0fa-4789-942e-a2d27c54816c,The system shall treat returns as a first-class entity if determined necessary.,0,683e3889-e196-4855-9828-14ac1d0a60e3
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,d20c14a9-2e86-436a-a446-044e1e89a561,Seed endpoints are available to populate catalog and user data.,0,4d406fd6-7543-45c4-9f6b-204ea7dca83a
+2bce1571-2649-4be1-bb5e-3b8015605820,d224efd3-c335-4413-b981-bef185242162,An administrator can see a dashboard.,0,c3c7528b-3346-4a51-924c-b1d6dd708f17
+2bce1571-2649-4be1-bb5e-3b8015605820,d224efd3-c335-4413-b981-bef185242162,The dashboard summarises recent sales.,1,95259de8-d139-454e-b972-6db558e065e9
+2bce1571-2649-4be1-bb5e-3b8015605820,d224efd3-c335-4413-b981-bef185242162,The dashboard summarises order volume.,2,06f82128-b72c-42da-b9aa-da03a4f7f94e
+2bce1571-2649-4be1-bb5e-3b8015605820,d224efd3-c335-4413-b981-bef185242162,The dashboard summarises store activity.,3,7a9d8ad3-cfd8-4bbe-ac85-75fed79f8334
+2bce1571-2649-4be1-bb5e-3b8015605820,d27388ee-4832-4e8c-83f0-dcd46d8c969c,Operators must have visibility into system activity.,0,7b40aad5-dbf9-43fb-84a9-346511073d73
+2bce1571-2649-4be1-bb5e-3b8015605820,d2dc1b68-92eb-4a89-82f4-054211d7472d,An administrator can approve comments.,0,4d964074-a424-4f20-9636-af347d2548c1
+2bce1571-2649-4be1-bb5e-3b8015605820,d2dc1b68-92eb-4a89-82f4-054211d7472d,An administrator can reject comments.,1,0430a9d2-dd11-4ff0-8b99-6659375044d7
+2bce1571-2649-4be1-bb5e-3b8015605820,d2dc1b68-92eb-4a89-82f4-054211d7472d,An administrator can delete comments.,2,1140cada-2f71-43b9-9719-c1dbb35b424a
+2bce1571-2649-4be1-bb5e-3b8015605820,d3bbdcfa-9b40-4628-abbe-5eeed1ee2a20,The system must support a module system for extensibility.,0,0213ee11-437d-42d8-8ec7-a9b00b71db13
+2bce1571-2649-4be1-bb5e-3b8015605820,d3bbdcfa-9b40-4628-abbe-5eeed1ee2a20,The system must provide a hook and processor registry for integrations.,1,3977acf7-5f74-4c95-9839-ffdc441de4da
+2bce1571-2649-4be1-bb5e-3b8015605820,d3bbdcfa-9b40-4628-abbe-5eeed1ee2a20,The system must include an event bus for communication between components.,2,d978200c-d2fd-4a85-9dc3-3c362da78098
+2bce1571-2649-4be1-bb5e-3b8015605820,d3bbdcfa-9b40-4628-abbe-5eeed1ee2a20,The system must support GraphQL schemas for data querying.,3,e37fa54e-8abd-40e0-bf97-e17b33a69374
+2bce1571-2649-4be1-bb5e-3b8015605820,d3bbdcfa-9b40-4628-abbe-5eeed1ee2a20,The system must provide a REST API for external integrations.,4,c5401855-1da6-4e69-8bda-9a68f83ec6ce
+2bce1571-2649-4be1-bb5e-3b8015605820,d3bbdcfa-9b40-4628-abbe-5eeed1ee2a20,The system must support scheduled jobs for automation.,5,98d775c3-9cd6-4a9d-b702-ffa995c9a57b
+2bce1571-2649-4be1-bb5e-3b8015605820,d3bbdcfa-9b40-4628-abbe-5eeed1ee2a20,The system must allow for localisation of content.,6,188b86f0-9e23-4595-a1d4-2f3e6411499f
+2bce1571-2649-4be1-bb5e-3b8015605820,d3bbdcfa-9b40-4628-abbe-5eeed1ee2a20,The system must provide file storage adapters for different storage solutions.,7,7b3a8bff-5c77-44fa-a538-3aff98968072
+2bce1571-2649-4be1-bb5e-3b8015605820,d481561e-5c74-4972-9eed-ef4358bd8419,An administrator can upload files and images.,0,ff444310-6e30-4da1-a691-35c43e637440
+2bce1571-2649-4be1-bb5e-3b8015605820,d481561e-5c74-4972-9eed-ef4358bd8419,An administrator can browse files and images.,1,a3993893-2bde-4e74-aad9-1637ca4da042
+2bce1571-2649-4be1-bb5e-3b8015605820,d481561e-5c74-4972-9eed-ef4358bd8419,An administrator can rename files and images.,2,5fea3513-e135-4fd6-9d6a-e40f0488e5e2
+2bce1571-2649-4be1-bb5e-3b8015605820,d481561e-5c74-4972-9eed-ef4358bd8419,An administrator can move files and images.,3,6920b8fd-1e35-4972-abc6-3fb5b9aa487d
+2bce1571-2649-4be1-bb5e-3b8015605820,d481561e-5c74-4972-9eed-ef4358bd8419,An administrator can delete files and images.,4,0082eeea-0e07-4c76-98e0-8bd90b93b9b0
+ca7e35cd-79c0-4891-ab00-dcf756646463,d4a32872-447b-4d91-8593-3b0bd0b3e464,The system shall allow users to create custom exercises.,0,ff4c7c06-d6e1-4b44-a296-653cd5f63361
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,d4b5a5aa-8a8d-4fe6-bda2-61e2ca56a775,The system allows the visitor to select a payment method from PayPal or Stripe.,0,bd638802-762d-478d-93b8-a2916aa56de7
+ca7e35cd-79c0-4891-ab00-dcf756646463,d4ccbc89-d5b4-47a8-a50a-805961fbd896,Users can view their workout history and progress metrics.,0,e122947e-94f9-4445-9e8f-e5c72f184e7a
+ca7e35cd-79c0-4891-ab00-dcf756646463,d4ccbc89-d5b4-47a8-a50a-805961fbd896,Progress metrics are updated in real-time after each workout.,1,a84a13fa-0cdf-407f-8130-6402b4c92767
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,d4cfd3dc-ece4-4024-ba1f-b5a7c6c948f4,"Keyword search over product names, case-insensitive, substring match.",0,ff0ab743-723c-44f8-ade5-26b0be584f3d
+ca7e35cd-79c0-4891-ab00-dcf756646463,d4e62f84-5b5a-440e-aac4-6aed263ec3a6,Users can successfully search for exercises by name.,0,d86a39cc-0bf4-4ac0-a73c-c1d357bba383
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,d57b4741-642a-406d-8f45-f2a7f7c5fa4f,The system allows an admin to sign in and access the catalog list view from an Admin dropdown in the header.,0,2c428cd0-5365-47d5-a112-c201711a4a66
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,d57e6c2d-886e-4a0f-8c81-f5b6572b85d2,The payment-method radio group must not hard-code checked on the PayPal input.,0,87cd3cfb-4823-4feb-8082-0379b029bd24
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,d57e6c2d-886e-4a0f-8c81-f5b6572b85d2,The control must visually move to Stripe when selected.,1,853e01e4-6da6-4fb8-b1b6-e00c8d18767c
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,d57e6c2d-886e-4a0f-8c81-f5b6572b85d2,Implement Stripe integration or remove the Stripe option.,2,fbcd6129-2514-4337-ac9f-ee6de65a1ebb
+2bce1571-2649-4be1-bb5e-3b8015605820,d6060da9-fc60-462d-838f-b07cc9b24593,Admin list views must support filtering.,0,daf3f02e-9f53-4079-af9b-f8c2009a1901
+2bce1571-2649-4be1-bb5e-3b8015605820,d6060da9-fc60-462d-838f-b07cc9b24593,Admin list views must support sorting.,1,830cb25f-f950-4fe8-99b1-058adc781c7c
+2bce1571-2649-4be1-bb5e-3b8015605820,d6060da9-fc60-462d-838f-b07cc9b24593,Admin list views must support pagination.,2,d33fe078-770e-42b3-8ce1-16f0070ef0f6
+2bce1571-2649-4be1-bb5e-3b8015605820,d6060da9-fc60-462d-838f-b07cc9b24593,Admin list views must support multi-row selection with bulk actions.,3,6253487c-52c9-450b-80c3-1505fd9c741f
+2bce1571-2649-4be1-bb5e-3b8015605820,d61f8514-4732-4225-9dc9-9b7c3f9ca52a,The product has a unique SKU.,0,f25757ba-b21b-4930-a8f3-5c4bf78910c3
+2bce1571-2649-4be1-bb5e-3b8015605820,d61f8514-4732-4225-9dc9-9b7c3f9ca52a,The product can have at least one image associated with it.,1,661e322f-9a91-4e21-b314-ecfb514d3e30
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,d64cd162-7bb7-458b-a195-6cebcc974902,the system shall implement email verification on registration,0,43a6a121-fc09-4de9-b70e-dec95dc1dc28
+2bce1571-2649-4be1-bb5e-3b8015605820,d80226a3-96d9-477a-89f7-b1442b68d4ff,Tax must be computed per order line and shown as a separate total.,0,ae8469ca-afbd-490d-af9e-0837a502b4d3
+2bce1571-2649-4be1-bb5e-3b8015605820,d868b64d-fac7-46cf-ac79-4ab81d2163ae,The cart contents remain available after the browser is closed.,0,2815ffa1-a0dc-4451-bf22-91db40a85f9d
+2bce1571-2649-4be1-bb5e-3b8015605820,d868b64d-fac7-46cf-ac79-4ab81d2163ae,The cart contents are saved and associated with the user's account upon logging in.,1,8b068cfb-bb7f-4eea-8a6b-d7cc49331553
+ca7e35cd-79c0-4891-ab00-dcf756646463,d8dc6264-076c-453c-89b8-fd923f218295,Error messages are understandable and helpful.,0,3fcbcb0e-e1fb-4b40-a071-8a2e65260e87
+2bce1571-2649-4be1-bb5e-3b8015605820,d9ac2738-fb0a-469f-b10d-7c9f6265ca63,A shipment must exist only if something was actually shipped.,0,a061e1aa-15bf-4d17-9262-d93fb6cc83db
+2bce1571-2649-4be1-bb5e-3b8015605820,d9ac2738-fb0a-469f-b10d-7c9f6265ca63,There must be no pending or processing shipments.,1,ba2495f7-31b6-4bdf-9ae3-1d10cfab799a
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,d9cda8f8-b67c-49c5-a98b-2dc55044b43a,Category navigation across five fixed categories in the header.,0,7ea6b2a7-c628-4603-ac00-2e8513dbb83b
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,db97da79-c4a2-4419-a7b6-85583a6439d7,The system can identify users with admin privileges using a role flag.,0,8de441c9-2752-4b8f-b615-0e36f95a2290
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,dc37875c-4d48-440c-9a21-a97bfbc68c22,The application must be hosted using AWS Amplify.,0,ba1bfa24-d89a-4ce3-8f66-94a54a473367
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,dc3c0bff-7ae8-44f5-a4cb-727b3cb11bf7,The system must adhere to the specified technology stack.,0,bdf0c5d9-89f9-486e-b1a8-49e4b6bb6bd8
+5109c6a8-d870-4327-a7f3-6a61ddb0d144,dc5bffee-4cde-4bf6-9b2f-265d1a6422cc,Submitting a query should navigate to the search results page.,0,af20b76e-225b-4cd5-9e55-c82a2009ccd4
+5109c6a8-d870-4327-a7f3-6a61ddb0d144,dc5bffee-4cde-4bf6-9b2f-265d1a6422cc,The header should display the submitted query.,1,742a239e-5437-4bbf-ac8e-a5628883374a
+5109c6a8-d870-4327-a7f3-6a61ddb0d144,dc5bffee-4cde-4bf6-9b2f-265d1a6422cc,An empty result set should render without error.,2,fbac2927-0bd4-4f70-bb07-eba77f979597
+ca7e35cd-79c0-4891-ab00-dcf756646463,dc79bc07-e144-4b0f-a96f-5942caf4fa80,The system shall allow users to create fitness goals.,0,e5b48dff-407e-4bca-8d47-93da0ab6a3d2
+ca7e35cd-79c0-4891-ab00-dcf756646463,dccfdbe6-6ab9-423a-8064-f7b58939690e,The main dashboard loads within an acceptable time frame.,0,c13574bb-e88f-47a4-879d-15945c9b664d
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,dcd36fc0-2120-466c-bff8-87a200e47a2b,The system shall allow local setup from clone to running frontend in no more than 2 commands.,0,d2a012ed-7b55-4e1c-ba1e-fb1154046e31
+2bce1571-2649-4be1-bb5e-3b8015605820,ddab151a-b311-45cc-9aa6-6e9175d7abd1,The system shall check and decrement stock inside the placement transaction to prevent inventory oversell under contention.,0,c4c1616c-bf9c-4a19-ba34-d197bf9cebc3
+2bce1571-2649-4be1-bb5e-3b8015605820,ddc6db4d-fcba-43f2-982c-46e5f5fefd60,A customer must be able to view their order history and the details of individual orders.,0,64e07131-35ef-4ffe-8d27-202c9cedcd43
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,de92daf4-b3ae-43c5-a5ac-71d59cca8f9d,The src/data/data.js file must be deleted.,0,1a18461f-3d39-4561-a0d2-699301757c9b
+ca7e35cd-79c0-4891-ab00-dcf756646463,df2b84f3-0fd0-4ad8-92ed-2755603035d0,Users can create a new workout.,0,c7ad6e78-18ed-4aae-bdb4-4d7eadff1dd3
+ca7e35cd-79c0-4891-ab00-dcf756646463,df2b84f3-0fd0-4ad8-92ed-2755603035d0,Users can save the created workout.,1,a961ac1d-4dba-4506-a286-61e6b3119328
+2bce1571-2649-4be1-bb5e-3b8015605820,dfb64561-b126-4647-9def-8b1c2183319c,An administrator must be able to create a collection of products that is independent of the category tree.,0,d1bc842d-93a3-475e-9b25-5d6cda9c7684
+ca7e35cd-79c0-4891-ab00-dcf756646463,e1ac8552-330b-4a75-a55b-5aecffef0345,The server validates all incoming data.,0,e72af7f0-c99a-4a89-a5bd-5e3113a853b9
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,e2af1aeb-9cc6-4610-b99b-f8164e20dc72,Order totals are recomputed on the server side.,0,8bca214a-f8ec-4dc5-955f-9f0191867bee
+2bce1571-2649-4be1-bb5e-3b8015605820,e2b45031-3284-4920-a605-004e57100e19,A minor-version upgrade requires no manual database work; schema changes arrive through versioned migrations that run automatically.,0,c21eaf0f-5764-4f12-b2cc-7d947f6f866b
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,e2d82960-1a4a-444c-ac4d-1f680fbee0cb,Visitors can input a partial product name into the search box.,0,0a11d56c-bf06-43d1-9014-daa67e751832
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,e2d82960-1a4a-444c-ac4d-1f680fbee0cb,Search results render filtered by substring match on product name.,1,fbbf2119-69b0-4f15-b581-83b31286cf86
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,e2d98dd9-d173-4cf6-8295-ecb1b0d8932d,The system shall ensure that there are 0 critical security defects.,0,4704b934-2910-4b6b-b40c-b13e0925452b
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,e2ec7465-7a64-445c-a732-45dded2739bd,Rate limiting is implemented on sign-in and registration endpoints.,0,e36bf4ff-a9c2-459b-a598-731c4fbcd420
+ca7e35cd-79c0-4891-ab00-dcf756646463,e3110035-822a-4466-a185-d72fb2747efd,The system shall allow users to set workout frequency targets.,0,d4e8f980-c797-47dc-9783-1456e9137d80
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,e311707e-89e8-4e18-8325-9e56bde5a001,All orders must include a flat 15% tax.,0,bf396f86-d2f9-4ea6-a4a6-250982c7a163
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,e313cff6-2a7a-4b1c-b098-0d6f0c70295f,Visitors can add products to the cart.,0,57f82e8e-3a49-438f-82b1-f48332e7bec0
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,e313cff6-2a7a-4b1c-b098-0d6f0c70295f,The cart badge in the header increments when a product is added.,1,cfbd8680-9d1d-478f-a94b-f59752dfdcf9
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,e313cff6-2a7a-4b1c-b098-0d6f0c70295f,Visitors can adjust the quantity of products in the cart via a dropdown.,2,4a1733e5-de82-4e22-a189-178e98243538
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,e313cff6-2a7a-4b1c-b098-0d6f0c70295f,The quantity dropdown is bounded by available stock.,3,a35efeb1-55c9-49f8-954a-df64c1cfefd5
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,e368c345-6a19-4583-afea-6f703a1023fa,the system shall mark an order paid with a timestamp and the processor’s result payload,0,7014287e-c0ba-45d7-b3fb-6c8feec03b10
+2bce1571-2649-4be1-bb5e-3b8015605820,e3bcb12b-c450-437c-b68e-0204e1088ca2,"The cumulative refund must not exceed the amount that was captured, and the original order lines must remain unchanged.",0,5a8be8b0-4191-4e6f-810c-8c183d926b20
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,e45b9587-e197-4266-b07f-bf31d13e35c7,The build process must include the specified NODE_OPTIONS.,0,6d9587f8-1084-4668-a1ea-6b8f6d09e896
+2bce1571-2649-4be1-bb5e-3b8015605820,e4796e48-b0d1-45a3-aaca-afc5a0131ac6,A clean installation results in a browsable seeded storefront.,0,a8d16a04-b292-458a-ab6c-eaba1f6cab4a
+2bce1571-2649-4be1-bb5e-3b8015605820,e4796e48-b0d1-45a3-aaca-afc5a0131ac6,The installation follows the published installation guide without omitting any steps.,1,442fabc5-5131-4c9e-b872-344658df0d14
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,e48c5f2e-def4-4af5-8f1e-c81e1a3b95a4,The system implements the entire e-commerce purchase funnel from product selection to order confirmation.,0,89d45a91-7d0e-4704-8b7c-9e9ac5a4c9bf
+2bce1571-2649-4be1-bb5e-3b8015605820,e4d5b78b-5597-42c2-8843-d81c0d7c59ec,"An operator must be able to filter and sort the order grid using number, date, status, customer, and total.",0,23710ed7-28cd-458a-a05b-6443768e082d
+2bce1571-2649-4be1-bb5e-3b8015605820,e5452a70-8243-46a4-9b5c-136801f38cce,Minor-version upgrades must require no manual database work.,0,c15cdaf8-5ef4-40b0-9574-32caf4adce8a
+2bce1571-2649-4be1-bb5e-3b8015605820,e5452a70-8243-46a4-9b5c-136801f38cce,Minor-version upgrades must not break published extension contracts.,1,f0d0809e-1d9f-43f8-8dbb-aab8b0d6f60d
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,e5a5b4e6-1460-4832-bc41-68164ce47199,"Sort controls (price, rating, newest).",0,e1234ea4-8f50-4c84-96ab-2cfc43de791d
+2225df18-3438-4788-8334-fb756e3b8319,e5bc30b7-df15-4ca6-b36c-b8eaac34799a,The panel updates to show that 1 requirement is selected.,0,3d145b2b-9d55-4514-ac05-5e2e2a5a3a22
+2225df18-3438-4788-8334-fb756e3b8319,e5bc30b7-df15-4ca6-b36c-b8eaac34799a,The start control is enabled.,1,4a25e326-e658-4a28-87f6-cba11d97d85c
+ca7e35cd-79c0-4891-ab00-dcf756646463,e613e5a1-91d2-4e7e-b42b-64de7cd522eb,The system shall allow users to view exercise history.,0,9049fca5-4a04-403e-a423-5f59f3b2ac03
+ca7e35cd-79c0-4891-ab00-dcf756646463,e6ab0437-7e6e-4728-add2-3bfc69e78577,The dashboard shall display recent personal records.,0,d6b11b56-1eca-4f64-9f31-afb33c76e9bf
+2bce1571-2649-4be1-bb5e-3b8015605820,e7eb8714-4c57-4df8-8e82-4f88d819a831,The administrator must be able to register outbound webhooks for selected topics.,0,65e3719b-d1f0-4382-9fc7-f746cb647282
+2bce1571-2649-4be1-bb5e-3b8015605820,e7eb8714-4c57-4df8-8e82-4f88d819a831,The registration must include a signing secret.,1,16977945-354d-4431-87b9-30055292f45a
+2bce1571-2649-4be1-bb5e-3b8015605820,e85d6dad-b333-4f0c-a0f6-c2dc7b3499a8,The developer must be able to register an after-hook on order placement to push the order to an external ERP.,0,5808a182-c6c6-4774-8d33-a66dba14ded0
+ca7e35cd-79c0-4891-ab00-dcf756646463,e9438706-4ec4-4299-991b-3f206d22b3c1,Users can successfully record sets and repetitions.,0,0d32b74a-5395-4557-a830-5287cfc60997
+2bce1571-2649-4be1-bb5e-3b8015605820,eaca6073-476d-4e76-b893-edb4700dd435,The developer must be able to create a migration that establishes the table for storing the ERP reference.,0,4daeb742-57ef-4332-9c66-bbf81f83444a
+2bce1571-2649-4be1-bb5e-3b8015605820,eb93a7ea-9cd3-4186-bb38-6d5c4a67a459,"The developer must be able to run the dev server, and the hook must fire on the next test order without editing any core files.",0,b85e5656-79ae-4c68-99fe-b285429e10eb
+ca7e35cd-79c0-4891-ab00-dcf756646463,ec187926-7074-4632-b6a7-fdfa42d98526,Users can update their profile information.,0,95f34cc6-20ef-4e98-98da-07177e1b7454
+ca7e35cd-79c0-4891-ab00-dcf756646463,ec187926-7074-4632-b6a7-fdfa42d98526,Users can change their password.,1,66fc8c55-a428-4621-b747-525f682249d5
+2bce1571-2649-4be1-bb5e-3b8015605820,ed206b6d-1fdb-476c-9c64-7dd05c0b70a3,Each installation must serve only one store.,0,6efdc592-0696-4f97-bc1e-5d1d5c20ec13
+ca7e35cd-79c0-4891-ab00-dcf756646463,eebb50be-9a30-452d-aac8-d07628b1ed7b,Users can successfully record the duration of their workout.,0,391cf6a7-f938-4dfa-8019-53107f165df5
+2bce1571-2649-4be1-bb5e-3b8015605820,eecbb2bd-f83e-4a9e-9df2-bddea08a27fc,"A merchant can run order fulfilment, partial shipments, refunds and cancellations entirely from the admin console.",0,68ae588c-afbf-497a-9353-9a603c455427
+2bce1571-2649-4be1-bb5e-3b8015605820,eefd1526-2c05-4d2d-ad4f-5b5c383a734a,A payment method must be able to be added by an extension without requiring core changes.,0,cf4c0a2f-8db0-45e1-bff8-8977745dfb4c
+2bce1571-2649-4be1-bb5e-3b8015605820,ef0c7371-caf8-4cb1-8cdd-ceaba2674209,Payment-side cancellation must cancel the order.,0,b1ff47b4-53b6-40cd-88cf-dd17fb0dbc5f
+2bce1571-2649-4be1-bb5e-3b8015605820,ef0c7371-caf8-4cb1-8cdd-ceaba2674209,Shipment-side cancellation must not cancel the order.,1,9beac876-4f72-45c7-9e3f-1af215618b04
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,f10bf6b2-ac5f-4f0e-b910-180e5bde4a51,Store Administrators can view the product catalog.,0,242f89f3-88c2-42ae-a1db-548bf4eb7d03
+2bce1571-2649-4be1-bb5e-3b8015605820,f1910845-f949-4ac8-b97f-dbf471b9708f,The system shall require a tree-wide check for readers before any column removal to manage schema drift.,0,3d8ecb12-ddcf-473e-bebc-4879b4eab960
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,f1c8bdcf-7f74-4217-b7ea-42e62052959c,Home page displays a secondary horizontally-scrolling 'More Products' carousel.,0,c1e0944b-f881-4de9-a9a3-8c3e60fcfb4c
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,f21aba47-7cf3-411e-a537-5575d419757c,Users can add a product to the cart from the detail page.,0,b03fd1f8-94fe-42ca-b2f5-a0a54678c92b
+2bce1571-2649-4be1-bb5e-3b8015605820,f31b393a-ce4c-46f1-b3f7-4062bb37adf0,The cart opens successfully.,0,5a19a4bd-0177-4f27-b6c4-7053308428b9
+2bce1571-2649-4be1-bb5e-3b8015605820,f31b393a-ce4c-46f1-b3f7-4062bb37adf0,The coupon code can be applied.,1,88870e3c-7be9-4687-bc25-0678c052b044
+2bce1571-2649-4be1-bb5e-3b8015605820,f31b393a-ce4c-46f1-b3f7-4062bb37adf0,The discount is reflected in the subtotal.,2,75022881-cc91-4cee-8e13-398ecf2ab93b
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,f321338b-e336-41c4-b5a4-245651a248d1,The application uses the REACT_APP_API_URL environment variable to determine live mode.,0,87ddf6bd-e88c-4f26-a584-73a894bc3eb8
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,f40cd286-6f4d-40fa-90f7-e2f0506e6374,Catalog imagery must be served using third-party image CDNs.,0,d8e59ea8-f18d-438b-b4f4-bfc17942607b
+ca7e35cd-79c0-4891-ab00-dcf756646463,f421c6df-e5bd-4933-9e05-0406bde303cd,Users can log workouts in less than 2 minutes.,0,b0f5602d-6d88-4a21-81f9-1e3ac5328efd
+ca7e35cd-79c0-4891-ab00-dcf756646463,f421c6df-e5bd-4933-9e05-0406bde303cd,The logging process requires minimal input from the user.,1,8feebb2d-c2b6-4956-a664-6cd46b16cb67
+ca7e35cd-79c0-4891-ab00-dcf756646463,f505f65c-0653-4fb4-930e-65a45d58b9cc,The system shall allow users to view individual workout details.,0,ed0a683f-6e05-4aa9-845e-a53af8e076ac
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,f50db621-8fa6-47e7-bb3a-2bd220bc7a7f,Complete email sign-in according to FR-001 acceptance criteria.,0,e5b9387d-b0b9-4196-9a96-d6f0c7f05d3f
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,f50db621-8fa6-47e7-bb3a-2bd220bc7a7f,Complete google sign-in and role routing according to FR-002 acceptance criteria.,1,e6ccca0c-a9be-4c21-a1a4-df2a53264ece
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,f50db621-8fa6-47e7-bb3a-2bd220bc7a7f,Complete protected route access according to FR-003 acceptance criteria.,2,2bd16a0f-3c60-4bec-8bcf-bc652927de38
+aac9fd2f-d855-4309-bd9d-2b429a2d2692,f50db621-8fa6-47e7-bb3a-2bd220bc7a7f,Complete logout according to FR-004 acceptance criteria.,3,b63400d3-427e-4a38-80fa-a7cd85171b63
+2bce1571-2649-4be1-bb5e-3b8015605820,f5d31c43-f19a-4a37-8f25-88a629567c2e,"Checkout must collect a contact email, a shipping address, and a billing address, validated against the destination country’s address format.",0,70d2cf06-361c-46a4-b52d-af0ccd7a68dd
+2bce1571-2649-4be1-bb5e-3b8015605820,f5d71c24-da1e-4e4d-b88e-ed21b2f4a6c9,Out of stock products must be hidden from listings unless explicitly configured to be shown by the installation.,0,a3dcbf65-e305-4701-8c50-8459e5f90c23
+2bce1571-2649-4be1-bb5e-3b8015605820,f69030a2-e223-406a-8ff0-a5a774cf1e53,"An administrator must have the ability to create, edit, disable, and delete customer accounts.",0,7074b6c5-0d17-4ead-a446-9502816f521e
+2bce1571-2649-4be1-bb5e-3b8015605820,f6d630d1-aab3-49d1-860e-0f26641ee3be,The administrator must be able to change store settings from the console.,0,8d5a93a0-daa6-44e8-ac0f-d26ec994eef2
+2bce1571-2649-4be1-bb5e-3b8015605820,f6d630d1-aab3-49d1-860e-0f26641ee3be,The administrator must be able to change catalog settings from the console.,1,529f243e-ae1d-40bd-9bde-ffcf04bed960
+2bce1571-2649-4be1-bb5e-3b8015605820,f6d630d1-aab3-49d1-860e-0f26641ee3be,The administrator must be able to change checkout settings from the console.,2,c8eaae1a-1739-4ea5-a03b-68a338a32d02
+2bce1571-2649-4be1-bb5e-3b8015605820,f6d630d1-aab3-49d1-860e-0f26641ee3be,The administrator must be able to change customer settings from the console.,3,fe0424b3-90e2-4f6b-a595-87f057a98d1f
+2bce1571-2649-4be1-bb5e-3b8015605820,f6d630d1-aab3-49d1-860e-0f26641ee3be,The administrator must be able to change shipping settings from the console.,4,985851ba-4fa7-43c5-a164-e8d22eb4b824
+2bce1571-2649-4be1-bb5e-3b8015605820,f6d630d1-aab3-49d1-860e-0f26641ee3be,The administrator must be able to change tax settings from the console.,5,7b6dd44b-6191-4fda-8a77-b3645d003864
+2bce1571-2649-4be1-bb5e-3b8015605820,f6d630d1-aab3-49d1-860e-0f26641ee3be,The administrator must be able to change payment settings from the console.,6,4ecfb6a0-b8e6-4ee4-b337-b52ca1fa1319
+2bce1571-2649-4be1-bb5e-3b8015605820,f6d630d1-aab3-49d1-860e-0f26641ee3be,The administrator must be able to change branding settings from the console.,7,3cec185d-cf5a-464d-9dbe-af14c502619e
+2bce1571-2649-4be1-bb5e-3b8015605820,f6d630d1-aab3-49d1-860e-0f26641ee3be,The administrator must be able to change system settings from the console.,8,12dfe42e-fa47-4e81-9d07-f5b3d55d2d21
+2bce1571-2649-4be1-bb5e-3b8015605820,f6f4b401-b733-40be-a8bc-812a4e200ffb,Two GraphQL schemas must be published.,0,67cd3154-4049-474b-adee-050b8b595469
+2bce1571-2649-4be1-bb5e-3b8015605820,f6f4b401-b733-40be-a8bc-812a4e200ffb,The storefront schema must not expose any admin-only types.,1,61b523a2-35d0-4d5e-9a1d-32c07dde99bb
+2bce1571-2649-4be1-bb5e-3b8015605820,f707fa81-6668-4bd4-81ed-b07aa68449e3,The operator can open an order with multiple line items.,0,e08b53bb-d63c-4edc-8935-fb487f904e96
+2bce1571-2649-4be1-bb5e-3b8015605820,f707fa81-6668-4bd4-81ed-b07aa68449e3,The operator can create a shipment for the available items.,1,dcd0519b-2006-47e5-bcb4-1f94ed8777df
+2bce1571-2649-4be1-bb5e-3b8015605820,f707fa81-6668-4bd4-81ed-b07aa68449e3,The carrier and tracking number must be recorded.,2,8bc86669-e31c-40f3-8686-43b9df786df5
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,f70b7717-8247-4056-93d9-57698f557993,"The system provides endpoints and UI for creating, editing, and deleting products.",0,8d020cce-f2ec-4680-92ef-ade7569886c3
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,f7994f13-4716-4839-baf8-4dbefbd545a3,"Users can sign out, and the session along with cart-related data is cleared.",0,b9fcca02-4d1c-4a81-becc-14c9231a9478
+2bce1571-2649-4be1-bb5e-3b8015605820,f82f042e-e573-4ee4-812a-d365c51cbdfe,The blog publishes an RSS feed.,0,3c69d80b-2b3c-462c-a1a9-3b9c3db69cf7
+2bce1571-2649-4be1-bb5e-3b8015605820,f82f042e-e573-4ee4-812a-d365c51cbdfe,The RSS feed contains recent posts.,1,4ac8b19a-ad32-4d40-a8eb-9c10b4cfa057
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,f89a17e5-d3dc-4d98-ab5b-e2a96fadec29,"Users can change the quantity of items in the cart, limited by available stock.",0,0699ed20-9ff8-4b95-a1aa-286a68056940
+2bce1571-2649-4be1-bb5e-3b8015605820,f8cd5663-7975-4a66-89f3-327786fb3157,"Extension registration must happen at a single, well-defined point in start-up.",0,43bf148a-6ae9-4a8c-8de0-0fcdb2687f5c
+2bce1571-2649-4be1-bb5e-3b8015605820,f8cd5663-7975-4a66-89f3-327786fb3157,Attempting to register later must fail loudly rather than silently.,1,df35d7b4-d9fd-4929-bb1a-a1f193218dd1
+ca7e35cd-79c0-4891-ab00-dcf756646463,f8d0633b-4b54-414b-9e7e-b5a30e0e453f,User data is stored and transmitted securely.,0,f8d5258b-3941-46c8-946b-b4d11a98c018
+ca7e35cd-79c0-4891-ab00-dcf756646463,f9d4bd10-14cb-4d21-8aa4-ef0d46dc23a5,The system shall allow users to filter exercises by muscle group.,0,149299d6-d6b7-4e0a-89e4-2957a28b88e7
+2bce1571-2649-4be1-bb5e-3b8015605820,fa35d980-093b-4f58-936f-0c19c4a7b300,A reader can comment on a post.,0,c35c20ce-bc9d-4598-8025-ba827deb3b14
+2bce1571-2649-4be1-bb5e-3b8015605820,fa35d980-093b-4f58-936f-0c19c4a7b300,Comments await moderation before appearing.,1,4af61258-eef9-488f-96ce-0aac29a8d73b
+ca7e35cd-79c0-4891-ab00-dcf756646463,fa6ea0a8-c2f3-40f9-8c36-8b3541702203,"Form controls are usable by all users, including those with disabilities.",0,a289ac6e-448a-4462-85ba-60b7d0d58a64
+2bce1571-2649-4be1-bb5e-3b8015605820,fa7121b5-004a-4354-bb1d-63a6c62494eb,Edits made in the page builder must be saved and accurately reflect the changes made by the administrator.,0,15f7a42c-3a39-4270-8423-4d850738eee3
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,fa72f152-346d-4dad-86c9-741e23ab8298,"The system must demonstrate a complete e-commerce transaction flow including catalog, cart, authenticated checkout, payment, and order history.",0,fcce360c-1b7f-4296-b419-684a2981e8eb
+ca7e35cd-79c0-4891-ab00-dcf756646463,fa746f0d-d8fe-48ff-856d-dc9cec70ab96,The system checks user permissions before accessing records.,0,2a1febbe-3920-4d5a-8d18-1fef0a5028f8
+2bce1571-2649-4be1-bb5e-3b8015605820,fa9d5a8c-35a1-4e72-a673-089e79ec9c1c,The tax amount is shown before payment.,0,2a4d85d3-108f-4af6-8b06-342b557df09e
+2bce1571-2649-4be1-bb5e-3b8015605820,fa9d5a8c-35a1-4e72-a673-089e79ec9c1c,The correct tax amount is calculated based on the product's tax class.,1,b369a80f-f3ff-4f0b-a94a-63e12f4aaf42
+2bce1571-2649-4be1-bb5e-3b8015605820,faa3fa47-5bf3-480b-8880-60967d954ffe,Media upload and serving must rely on the configuration of object storage.,0,fec75267-23f6-4f2d-afa5-c1e258100d7a
+ca7e35cd-79c0-4891-ab00-dcf756646463,faa8abf2-cff9-421e-8b60-ada413d8db28,Personal information is handled securely.,0,484d22ed-ecb9-45d4-b660-57cdcdbfe7d9
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,fad0abf1-b55a-459a-b927-e577a609837f,The product detail page displays the product image.,0,1923a2c8-e44f-4cd9-aff7-c82e41db4407
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,fad0abf1-b55a-459a-b927-e577a609837f,The product detail page displays the product brand.,1,0088ed61-2188-422f-a84d-2836450a070c
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,fad0abf1-b55a-459a-b927-e577a609837f,The product detail page displays the product description.,2,e9259163-f0a7-4a04-ac75-2b0c0026090a
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,fad0abf1-b55a-459a-b927-e577a609837f,The product detail page displays the product price.,3,f2e3473e-f4cb-43b4-996d-1e8004ac3c93
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,fad0abf1-b55a-459a-b927-e577a609837f,The product detail page displays the star rating.,4,ebce55e4-4a68-46fa-baca-d1eb57b0b01f
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,fad0abf1-b55a-459a-b927-e577a609837f,The product detail page displays the review count.,5,b13a2427-bdce-4efc-84a9-a0b8e07f8d8a
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,fad0abf1-b55a-459a-b927-e577a609837f,The product detail page displays the stock status.,6,6ecbbf01-5237-4224-a727-77c743548943
+caedb8eb-0cf7-4445-940f-fbd4ab8310a3,fae7e9a0-4ea0-4299-9f49-44573353962e,The user session remains active even after a page reload.,0,ae5aacaf-ee13-4289-b81b-d41017335e3b
+2bce1571-2649-4be1-bb5e-3b8015605820,fb1edbff-2571-40f3-8329-79e4973ed236,The operator can create a second shipment for the remaining item.,0,11f09449-5ad7-4d2e-863b-bc667078f520
+ca7e35cd-79c0-4891-ab00-dcf756646463,fbde5aa0-43cf-4bd6-ad3b-2f9730c48d13,Workout logging interactions respond quickly to user input.,0,0488860d-aba9-43be-b5d8-941b4a449beb
+811d1e2d-569d-4420-a913-91b541bdf47a,fe80492c-f48d-4111-8760-4af1e0384857,Products can be added to the cart.,0,4ecd05d5-800e-4d64-9c6a-c9da095bb6cb
+811d1e2d-569d-4420-a913-91b541bdf47a,fe80492c-f48d-4111-8760-4af1e0384857,Cart contents are visible.,1,e24a3fb7-a03f-4e5d-9abb-ba10b5bae1fd
+811d1e2d-569d-4420-a913-91b541bdf47a,fe80492c-f48d-4111-8760-4af1e0384857,Product quantities are represented correctly.,2,abc44ee2-1d9e-4041-88e8-479af725cad6
+811d1e2d-569d-4420-a913-91b541bdf47a,fe80492c-f48d-4111-8760-4af1e0384857,Users can remove items.,3,bb00d5e2-7c94-427f-90cd-94be7c42bb21
+811d1e2d-569d-4420-a913-91b541bdf47a,fe80492c-f48d-4111-8760-4af1e0384857,Cart totals update appropriately.,4,64063d70-f458-43be-bae4-616e3c997632
+2bce1571-2649-4be1-bb5e-3b8015605820,ff44b29f-d7b0-4b05-8df4-c8b7c554ce1f,The upgrade from version 2.3 runs migrations without user intervention.,0,08b5c03f-6e35-4125-8e61-f13286aa4f10
+2bce1571-2649-4be1-bb5e-3b8015605820,ff44b29f-d7b0-4b05-8df4-c8b7c554ce1f,"Existing orders, customers, and content remain intact after the upgrade.",1,b59b62dc-e957-46e0-b3ba-fac1a7b7226a
+2bce1571-2649-4be1-bb5e-3b8015605820,ff44b29f-d7b0-4b05-8df4-c8b7c554ce1f,Content is rendered correctly post-upgrade.,2,6239d3ea-2e51-45e7-8afa-3130cf1977ff

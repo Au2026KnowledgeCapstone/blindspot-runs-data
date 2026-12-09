@@ -1,0 +1,363 @@
+result_id,idx,kind,description,outcome,evidence_id,id
+02f5b6e8-8e74-470d-be9c-91b561ded9fb,0,navigate,Navigate to the main dashboard to access patient records.,completed,,8e307f1d-7702-4e37-8422-60b0f32942a9
+02f5b6e8-8e74-470d-be9c-91b561ded9fb,1,read,Check for available patient records on the dashboard.,completed,,85be5fc1-176c-4442-a235-b2af9093e7ed
+02f5b6e8-8e74-470d-be9c-91b561ded9fb,2,navigate,Access the patient details to review wound progress reports.,stopped,,6b649371-4287-41b0-96d6-5f536e987693
+0bffa4b0-be8f-4f9b-9ddf-96dcea679573,0,click,Access the product listings to perform cart operations,completed,,d0b9d90c-9d1b-4139-9b1c-df2be0b56d03
+0bffa4b0-be8f-4f9b-9ddf-96dcea679573,1,read,Observe the product listings and their details,completed,,48d84c83-77e0-4433-a2e6-0561763039fe
+0bffa4b0-be8f-4f9b-9ddf-96dcea679573,2,click,View product details to add to the cart,completed,,78ce60f7-e66c-4249-b69e-ace48d60c91e
+0bffa4b0-be8f-4f9b-9ddf-96dcea679573,3,click,Add the selected product to the cart,completed,,a96986b0-f8a5-4297-ae2e-2d0219c6a7f5
+0bffa4b0-be8f-4f9b-9ddf-96dcea679573,4,click,Access the cart to verify the added item,completed,,87e6b985-2a40-47cb-b538-5d65262d0258
+0bffa4b0-be8f-4f9b-9ddf-96dcea679573,5,read,Confirm that the product is listed in the cart,completed,,8eb8eaad-0c53-4f6f-8a0e-af606aeace51
+0c0fa014-64bb-4051-bb5c-df1061b06f97,0,click,Navigate to the Accessories page to view products.,completed,,eb513a7a-c8ac-44ff-aef7-8300ec6df846
+0c0fa014-64bb-4051-bb5c-df1061b06f97,1,click,Select the Stainless Steel Thermos - Yellow product to view details and pricing.,completed,,053e481b-ae07-4998-8b06-37d273300656
+0c0fa014-64bb-4051-bb5c-df1061b06f97,2,read,Observe the product details including price and tax information.,completed,,7fe4f99a-ae62-43ef-9d3c-949590a33d6f
+0c0fa014-64bb-4051-bb5c-df1061b06f97,3,click,Navigate to the shopping cart to check tax calculation before payment.,completed,,dbccc968-c2e3-4538-b952-a72c72ed5db6
+0c0fa014-64bb-4051-bb5c-df1061b06f97,4,read,Verify that the tax amount is displayed in the shopping cart before payment.,completed,,a1f2400c-3952-43e6-af37-72cea2540d8a
+0d8df8e7-d08e-462f-8d40-bb774fc375c5,0,click,Navigate to HP Laptop product page and view details.,completed,,2a6edcc4-1e27-4a4a-8828-449d1a163a3c
+0d8df8e7-d08e-462f-8d40-bb774fc375c5,1,click,Add HP Laptop to shopping cart and view updated cart details.,completed,,8a5dd4cf-f765-416e-a070-96a9783e825b
+0d8df8e7-d08e-462f-8d40-bb774fc375c5,2,click,View the shopping cart to validate the added product and its details.,completed,,bb75b808-4105-4865-92b0-0d30380975eb
+0d8df8e7-d08e-462f-8d40-bb774fc375c5,3,read,"Verify the details of the product in the cart including name, price, and quantity.",completed,,979aa3fa-56dc-4314-b9f0-907eb1c982fa
+0d8df8e7-d08e-462f-8d40-bb774fc375c5,4,read,Check the subtotal in the cart for correctness based on added product details.,completed,,140611dd-0d91-4701-9503-7758e5c953f8
+0d8df8e7-d08e-462f-8d40-bb774fc375c5,5,click,Close the shopping cart view after validation.,stopped,,2ec041be-44dc-445f-90df-008d28afefaa
+0e51f8fa-420b-4f4f-81ce-907c5d946953,0,navigate,Access the Test Runs page to start a test run.,completed,,65a73236-8f4d-4c17-b375-4db50dc80b87
+0e51f8fa-420b-4f4f-81ce-907c5d946953,1,read,Verify the presence of the 'Product Detail Page' requirement and its checkbox.,completed,,aa56c9ce-2495-4d39-9268-44f527646254
+0e51f8fa-420b-4f4f-81ce-907c5d946953,2,check,Select the 'Product Detail Page' requirement to enable the start control.,completed,,1c2811f7-fac6-4953-a4b1-31e01b1343b5
+0e51f8fa-420b-4f4f-81ce-907c5d946953,3,read,Confirm that the panel now indicates 1 requirement selected and the start control is enabled.,completed,,f872be50-2905-42fc-9f19-e22feb855c14
+0e51f8fa-420b-4f4f-81ce-907c5d946953,4,click,Activate the start control to create a new test run.,completed,,efcb1f79-3931-4dd2-8abf-1188b8d81af3
+0f52a95d-91b3-49cd-a650-e75ac4e05c5d,0,click,Navigate to HP Laptop product details to add to cart.,completed,,f9c8fc4e-486c-41e3-8dc2-d3e1fbd6450e
+0f52a95d-91b3-49cd-a650-e75ac4e05c5d,1,click,Add the HP Laptop to the shopping cart.,completed,,d01d36ad-dfc7-4ac9-85a3-4a217710a370
+0f52a95d-91b3-49cd-a650-e75ac4e05c5d,2,click,View shopping cart to validate item addition.,completed,,6be69c8f-0e96-4b9e-b938-d92e0ee7a615
+0f52a95d-91b3-49cd-a650-e75ac4e05c5d,3,read,Verify that the shopping cart contains the correct product information.,completed,,5f5b4acb-04f0-49c5-848e-b7cab0dca36e
+0f52a95d-91b3-49cd-a650-e75ac4e05c5d,4,read,Ensure the cart item count reflects the correct number of items.,completed,,0251342d-f3bb-462a-b323-1766a31a6900
+1100ceb3-9c77-4674-8801-1bb2350ec7b8,0,click,Navigate to the Accessories category to browse products.,completed,,20b49348-1a9d-4c21-bf8e-cf93f86a16ae
+1100ceb3-9c77-4674-8801-1bb2350ec7b8,1,click,Access the details of the selected product to initiate purchasing.,completed,,0c5c90cc-df91-4832-a894-e197d9c27931
+1100ceb3-9c77-4674-8801-1bb2350ec7b8,2,click,Proceed to the shopping cart after selecting the product.,completed,,413233cb-4a16-48cd-81d9-a47c90c0df1c
+1100ceb3-9c77-4674-8801-1bb2350ec7b8,3,click,Initiate the checkout process without creating an account.,stopped,,ed85645e-7f6e-47e2-8a61-0722b2081ddf
+136dbd82-5b05-495f-a74c-b70d4e4e7fc5,0,click,Navigate to the account page to view profile details.,completed,,1660c766-135e-4c7d-8f69-319176458e70
+136dbd82-5b05-495f-a74c-b70d4e4e7fc5,1,read,Observe the profile details displayed on the account page.,completed,,3c8d8168-e7a1-4b66-be5e-fdbfe8f07a60
+136dbd82-5b05-495f-a74c-b70d4e4e7fc5,2,click,Activate the edit profile option to modify user information.,completed,,b16b69f6-ebd0-40f6-8fb2-cf0287764973
+136dbd82-5b05-495f-a74c-b70d4e4e7fc5,3,read,Observe the edit profile form to confirm fields available for editing.,completed,,43608d1d-a2d1-4bf9-9c58-aa53e5193493
+1646327d-8214-4d52-a89a-cf797492e788,0,click,Navigate to HP Laptop product details.,completed,,6ae9356c-4205-468f-9cf2-d46ad7b7314a
+1646327d-8214-4d52-a89a-cf797492e788,1,click,Add the HP Laptop to the shopping cart.,stopped,,363efda3-e289-4017-b4cb-f55738218a21
+18d27e8f-f1c7-49f5-93f9-a0ab994df911,0,click,Navigate to the Accessories page to view products.,completed,,74ad0180-42a8-4b1c-a655-3988cc8968ab
+18d27e8f-f1c7-49f5-93f9-a0ab994df911,1,read,Observe the product details including tax class information.,completed,,4c96cbc6-61a2-4969-b57a-85702e65e934
+18d27e8f-f1c7-49f5-93f9-a0ab994df911,2,click,View details for the Stainless Steel Thermos - Yellow product.,completed,,4101b0a6-6ecf-4993-9a5c-fb5e7495b426
+18d27e8f-f1c7-49f5-93f9-a0ab994df911,3,read,Check the displayed tax amount for the selected product.,completed,,709701bd-b809-4d9e-9ad5-2368eb465b81
+18d27e8f-f1c7-49f5-93f9-a0ab994df911,4,click,Proceed to the shopping cart to review the tax amount before payment.,completed,,49924508-082d-4e8a-977a-40c5bf760ca2
+18d27e8f-f1c7-49f5-93f9-a0ab994df911,5,read,Verify that the tax amount is displayed in the shopping cart before payment.,completed,,12cd4d6e-de2a-4a82-ab22-ec6d8ec9352a
+25925ae7-d324-49be-93b4-81ab4beab51e,0,click,Access the accessories category to view products including their tax classes.,completed,,e25d292c-2f70-49bf-add6-2ab022c08540
+25925ae7-d324-49be-93b4-81ab4beab51e,1,read,Capture product details and tax class indications for verification.,completed,,833c0a0a-9164-4a88-a98d-8045b2455be3
+25925ae7-d324-49be-93b4-81ab4beab51e,2,click,Open product details to find out more about tax class on this item.,completed,,30cd635e-c36e-46d6-97c2-a5c8579a2c7a
+25925ae7-d324-49be-93b4-81ab4beab51e,3,read,Verify tax information and price of the selected product.,completed,,064abf42-c640-4427-8975-cec1dd2c53ad
+25925ae7-d324-49be-93b4-81ab4beab51e,4,click,Access another product's details to ensure tax calculations are consistent across similar items.,completed,,8900c25a-e2ed-48fc-bea3-54cb11e9c176
+25925ae7-d324-49be-93b4-81ab4beab51e,5,read,Capture tax details for the Stainless Steel Thermos - Black to compare with the previous product.,completed,,b4d31adb-bdbc-41ab-8caf-6472d16f586b
+25925ae7-d324-49be-93b4-81ab4beab51e,6,click,Inspect tax calculations for another variant of the thermos product.,completed,,3ddec27c-2498-4d3d-99db-5b184c7786a0
+25925ae7-d324-49be-93b4-81ab4beab51e,7,read,Review tax amounts displayed for the Stainless Steel Thermos - White for overall product accuracy.,completed,,14357707-eeda-4f1a-bec6-b06c6bec6fc4
+2a4ef541-4a03-4a28-b4f7-1075b22dd2de,0,click,Navigate to Accessories section to observe order activity log.,completed,,0576cb2c-3ab0-443c-8e69-84b28921216a
+2a4ef541-4a03-4a28-b4f7-1075b22dd2de,1,read,Observe the presence of the order activity log in the Accessories section.,completed,,58d7405c-6f33-49a6-b186-d6c0e4ccecf1
+2a4ef541-4a03-4a28-b4f7-1075b22dd2de,2,click,Check the shopping cart for order activity interactions.,completed,,2991e7db-87cf-4ee6-a838-abf807033a73
+2a4ef541-4a03-4a28-b4f7-1075b22dd2de,3,read,Examine the entries in the shopping cart to assess recorded actions.,completed,,0f82f677-0c7b-498b-95d5-c39171dc4cff
+2a4ef541-4a03-4a28-b4f7-1075b22dd2de,4,click,Navigate to the Blog for further evidence on order activities.,completed,,0d506d53-cc69-4b77-b323-fd696537fb50
+2a4ef541-4a03-4a28-b4f7-1075b22dd2de,5,read,Observe whether the blog contains entries that reference order activities.,completed,,d9b07ea1-c6f6-42ce-86d4-f0c64e088a04
+2a4ef541-4a03-4a28-b4f7-1075b22dd2de,6,click,Return to the homepage to consolidate findings.,completed,,5a92e67a-1b19-4c67-ac07-04998b24ee4e
+2a4ef541-4a03-4a28-b4f7-1075b22dd2de,7,screenshot,Capture a screenshot of the final state for review.,completed,,4c2b4f51-c29d-4fe2-85bf-71be26c9d367
+31087925-931e-47e8-a31f-d57276551fe3,0,click,Navigate to the Accessories page to view products.,completed,,a7b22c3f-6d87-4d6b-89f1-9b7305b2ebc9
+31087925-931e-47e8-a31f-d57276551fe3,1,read,Observe the product listings and their tax classes.,completed,,5c550d86-2a21-4ed3-a830-748cd9b41e1b
+31087925-931e-47e8-a31f-d57276551fe3,2,click,Select the Stainless Steel Thermos - Yellow to view its details.,completed,,37bcae90-4589-4705-b744-09c6fcc9df70
+31087925-931e-47e8-a31f-d57276551fe3,3,read,Check the displayed tax amount for the selected product.,completed,,4115c1d9-fba9-4455-95e9-f4eb67c7d73f
+31087925-931e-47e8-a31f-d57276551fe3,4,click,Proceed to the shopping cart to verify tax calculation before payment.,completed,,8a255bd0-5d64-4fd4-b3f3-dfbac71af5f4
+31087925-931e-47e8-a31f-d57276551fe3,5,read,Observe the tax amount displayed in the shopping cart before payment.,completed,,c4974780-3d91-46ee-98b1-08a8519ad582
+324c96a3-f5b9-4735-83e7-ebabae9f6e27,0,click,Navigate to the product detail page for HP Laptop,completed,,20a0e052-eda9-44c2-b5d0-6036aa6dc1bc
+324c96a3-f5b9-4735-83e7-ebabae9f6e27,1,read,Verify the product image is displayed,completed,,f36c1eca-2944-4ca0-9f01-d32436101a90
+324c96a3-f5b9-4735-83e7-ebabae9f6e27,2,read,Verify the product name is displayed,completed,,26e4cbc7-2a8b-4dc8-a372-b585033a04f9
+324c96a3-f5b9-4735-83e7-ebabae9f6e27,3,read,Verify the brand name is displayed,completed,,7359d489-5456-4286-97b3-8ff5684cc800
+324c96a3-f5b9-4735-83e7-ebabae9f6e27,4,read,Verify the product description is present,completed,,3b083329-7797-4b25-8d0a-13f5e83bb8b0
+324c96a3-f5b9-4735-83e7-ebabae9f6e27,5,read,Verify the price is displayed,completed,,a7690d07-d314-4652-a018-ccf7e7ee8409
+324c96a3-f5b9-4735-83e7-ebabae9f6e27,6,read,Verify the product rating is visible,completed,,62c5c32a-78f6-4730-998b-6f6ef4026644
+324c96a3-f5b9-4735-83e7-ebabae9f6e27,7,read,Verify the review count is displayed,completed,,91972563-0fce-4984-841a-f5dc4763df54
+324c96a3-f5b9-4735-83e7-ebabae9f6e27,8,read,Verify the stock availability is shown,completed,,0723ebec-b076-4849-bcd0-6f9b309fef12
+339c1d0b-4e4a-4667-829e-bd35dbff029a,0,click,Access the registration page to examine its functionality.,completed,,a799c661-107d-4eaa-8728-c90ae2cad709
+339c1d0b-4e4a-4667-829e-bd35dbff029a,1,read,Verify the presence of registration fields.,completed,,579f6e9f-7699-4605-a8e5-994c0fc2b5e2
+339c1d0b-4e4a-4667-829e-bd35dbff029a,2,navigate,Return to the Sign In page to check for any relevant user messages or instructions related to registration.,stopped,,94b94c27-eb9f-4756-8b49-da90fbbe68d9
+3689b457-7b86-461c-afd8-cea76ca0377f,0,click,Navigate to the products page to view available items.,completed,,26732f77-0c04-4cdc-8a44-aa4522b07531
+3689b457-7b86-461c-afd8-cea76ca0377f,1,read,Observe the list of products available for selection.,completed,,31b8bc02-158f-4826-a750-7ae2dce45e11
+3689b457-7b86-461c-afd8-cea76ca0377f,2,click,Select the HP Laptop to view its details and add it to the cart.,stopped,,d62ff0e9-fc05-4d59-bb6d-b279ce58ea96
+36a6dc69-9579-470b-a674-22bd79e6e43d,0,click,Navigate to the product detail page for HP Laptop.,completed,,66183373-67f0-4cf2-81cc-31c8d0e3a725
+36a6dc69-9579-470b-a674-22bd79e6e43d,1,read,Verify the product image is displayed.,completed,,8dfa4c54-b377-44c2-847c-349d58c5509a
+36a6dc69-9579-470b-a674-22bd79e6e43d,2,read,Verify the product name is displayed.,completed,,fdc17095-1184-4bf4-9d31-6441ef94fc49
+36a6dc69-9579-470b-a674-22bd79e6e43d,3,read,Verify the brand name is displayed.,completed,,ac99818e-cdfa-4b16-9560-c0c756430a4c
+36a6dc69-9579-470b-a674-22bd79e6e43d,4,read,Verify the product description is displayed.,completed,,fba656ff-36cf-4dbd-a4de-551336603ea3
+36a6dc69-9579-470b-a674-22bd79e6e43d,5,read,Verify the product price is displayed.,completed,,9ed9ffaa-03d1-4df1-96c9-d55399dbed60
+36a6dc69-9579-470b-a674-22bd79e6e43d,6,read,Verify the product rating is displayed.,completed,,5121cb49-2cb6-43da-9441-1e2412f83392
+36a6dc69-9579-470b-a674-22bd79e6e43d,7,read,Verify the review count is displayed.,completed,,e816970b-3199-4588-a693-9d166c6b6da1
+36a6dc69-9579-470b-a674-22bd79e6e43d,8,read,Verify the stock information is displayed.,completed,,1455209d-cb93-4ba5-bc6d-7b31ed6c2d27
+36fb58bf-6015-4f20-a2d8-3a9072a25b17,0,navigate,Access the Test Runs page to start a test run.,completed,,9c037f55-832b-4597-9334-3a2b6c3e0a68
+36fb58bf-6015-4f20-a2d8-3a9072a25b17,1,read,Verify the presence of the 'Product Detail Page' requirement and its checkbox.,completed,,e667bd3e-efd2-4f9e-b653-ad8173b83fa6
+36fb58bf-6015-4f20-a2d8-3a9072a25b17,2,check,Select the 'Product Detail Page' requirement to enable the start control.,completed,,585cced3-e97b-47e3-a3d4-61fe1ff2d588
+36fb58bf-6015-4f20-a2d8-3a9072a25b17,3,read,Confirm that the panel now indicates 1 requirement selected and the start control is enabled.,completed,,52809bf2-57d2-4d40-986e-dc850f5a2a01
+36fb58bf-6015-4f20-a2d8-3a9072a25b17,4,click,Activate the start control to create a new test run.,completed,,d9c457bb-03d7-42eb-a4e5-c9f62be2650b
+38741666-788f-4d17-9713-314bc1fed2cf,0,click,Navigate to the HP Laptop product detail page.,completed,,04ebbeef-0fc6-40b7-a73f-4b9204e1d6be
+38741666-788f-4d17-9713-314bc1fed2cf,1,read,Gather evidence of the product details displayed on the HP Laptop detail page.,completed,,b15a1f02-5436-4abc-ac15-04638d28af8e
+38741666-788f-4d17-9713-314bc1fed2cf,2,click,Navigate to the Lenovo Laptop product detail page.,completed,,ace174ac-9b0c-479a-8626-ab5617f12beb
+38741666-788f-4d17-9713-314bc1fed2cf,3,read,Gather evidence of the product details displayed on the Lenovo Laptop detail page.,completed,,7984d50c-05a6-4345-84e5-aa8377acbf0d
+38741666-788f-4d17-9713-314bc1fed2cf,4,click,Navigate to the Mouse product detail page.,completed,,354a2488-b15d-4265-aa70-df44969900d2
+38741666-788f-4d17-9713-314bc1fed2cf,5,read,Gather evidence of the product details displayed on the Mouse detail page.,completed,,4fde9d22-2f76-4c34-a3c5-070e225f17bf
+38741666-788f-4d17-9713-314bc1fed2cf,6,click,Navigate to the Monitor product detail page.,completed,,edfc5241-fd96-49ac-a665-aefcaa0f0f7f
+38741666-788f-4d17-9713-314bc1fed2cf,7,read,Gather evidence of the product details displayed on the Monitor detail page.,completed,,722dd0ff-edcc-4687-9eab-5e6bceaaa89a
+3ac41f0d-0dbe-4fec-904f-a553d411b7c7,0,click,Navigate to the products page to view available items.,completed,,b90f4df9-937b-4d75-8918-58b60d20e03c
+3ac41f0d-0dbe-4fec-904f-a553d411b7c7,1,click,Select the HP Laptop to view its details and add it to the cart.,stopped,,1663a1b0-e6f2-4096-a50d-82f852f9dbb2
+4228bb63-a2c0-4e3e-a081-207b6bd754dd,0,click,Navigate to the Accessories page to add items to the cart.,completed,,113f9ef0-fdef-46f6-ac05-e850337a7496
+4228bb63-a2c0-4e3e-a081-207b6bd754dd,1,click,Add the Stainless Steel Thermos - Yellow to the cart.,completed,,9da80284-758a-4290-a6e0-409ad02a31d2
+4228bb63-a2c0-4e3e-a081-207b6bd754dd,2,click,Return to the home page to close the browser and test cart persistence.,completed,,4db83479-9052-4dab-ab3d-3ef3df7a5d27
+4228bb63-a2c0-4e3e-a081-207b6bd754dd,3,wait,Wait for the browser to close and reopen to check cart persistence.,completed,,992eb817-ed67-4efe-b8b6-3923c3384364
+4228bb63-a2c0-4e3e-a081-207b6bd754dd,4,click,Navigate to the sign-in page to log in and check cart association.,completed,,4d8a4e23-e912-4914-bf9f-4d32040c4048
+424a5f0d-1ad5-450b-a4ec-46489a75d9bd,0,navigate,Access the Test Runs page to start a test run.,completed,,551f7227-1180-4b7c-bb3e-3f26591edc7c
+424a5f0d-1ad5-450b-a4ec-46489a75d9bd,1,read,Verify the presence of the 'Product Detail Page' requirement and its checkbox.,completed,,d0f87dd2-a7fb-46c3-89d9-c4bf7e086223
+424a5f0d-1ad5-450b-a4ec-46489a75d9bd,2,check,Select the 'Product Detail Page' requirement to enable the start control.,completed,,a4ab4c6b-b3c3-4acd-ba8d-2ddbebabe6a7
+424a5f0d-1ad5-450b-a4ec-46489a75d9bd,3,read,Confirm that the panel indicates 1 requirement selected and the start control is enabled.,completed,,de968ce7-36fe-47cb-8935-b8db6e9ae8d7
+424a5f0d-1ad5-450b-a4ec-46489a75d9bd,4,click,Activate the start control to create a new test run.,completed,,6649be86-2db8-46c6-9341-c826c9ea5481
+42c92f18-860b-428a-ac63-3122e3baf070,0,click,Navigate to the HP Laptop product page to add it to the cart.,completed,,ba2feeb0-34d9-4b9b-b624-b22690268936
+42c92f18-860b-428a-ac63-3122e3baf070,1,click,Add the HP Laptop to the shopping cart.,completed,,37e851d0-8204-4da8-8198-52f072df4779
+42c92f18-860b-428a-ac63-3122e3baf070,2,click,Navigate to the shopping cart to verify the added product.,completed,,39a9fa27-7029-49ec-b02b-48e8848666c0
+42c92f18-860b-428a-ac63-3122e3baf070,3,read,Verify that the shopping cart displays the correct product details and subtotal.,completed,,aa04d808-db43-4eca-bff4-b8445aebefff
+44bf2bbd-b073-4fbd-902f-4eab04a36c29,0,click,Access the product detail page for HP Laptop.,completed,,c2ebfe19-c33d-4b50-8848-09a8c94b7848
+44bf2bbd-b073-4fbd-902f-4eab04a36c29,1,click,Add the HP Laptop to the shopping cart.,completed,,579c444c-c695-41c1-822c-05d9ce52cde8
+44bf2bbd-b073-4fbd-902f-4eab04a36c29,2,click,Navigate to the shopping cart page to verify the added product details.,completed,,ad71a613-4ef6-4766-b4e4-cfae66128194
+44bf2bbd-b073-4fbd-902f-4eab04a36c29,3,read,Verify product details in the shopping cart.,completed,,1cef229c-6150-41bc-bd33-05eb6ac01b71
+44bf2bbd-b073-4fbd-902f-4eab04a36c29,4,read,Verify the cart subtotal based on added products.,completed,,198f894e-72c0-4641-b7e8-f28b1400d6a9
+47cdb64c-17f8-4efd-ab3e-eb4b31e36f8f,0,click,Navigate to the cart page to verify accessibility and operations of the cart.,completed,,3e16729a-ab3e-418a-8dfc-84c4a1164efd
+47cdb64c-17f8-4efd-ab3e-eb4b31e36f8f,1,read,Observe the cart page to check for product addition functionality.,completed,,79adb7ec-f2f7-45d1-81e1-d0441dd6c771
+47cdb64c-17f8-4efd-ab3e-eb4b31e36f8f,2,click,Add this product to the cart without requiring authentication.,completed,,4de27f2e-0830-4060-8db0-29f375ed46ca
+47cdb64c-17f8-4efd-ab3e-eb4b31e36f8f,3,read,Check the product addition confirmation or cart status after adding the product.,completed,,d34ea448-090b-4128-aeb4-f957d642a8d6
+4cfe9d0b-d545-42bc-b04f-11de2e795baf,0,click,Access the product listing to verify item addition capabilities.,completed,,10881c03-95c9-471e-a18e-f0b02b447b6f
+4cfe9d0b-d545-42bc-b04f-11de2e795baf,1,observe,Check the availability of products.,completed,,115019ee-ea75-480b-97cd-c94a8e0df804
+4cfe9d0b-d545-42bc-b04f-11de2e795baf,2,click,Select the HP Laptop to view its details and add it to the cart.,completed,,8683b3ea-9d83-4548-8527-17fc420bc56e
+4cfe9d0b-d545-42bc-b04f-11de2e795baf,3,observe,Review the product details before adding to the cart.,completed,,74f63aa1-1182-43c8-bb4b-6789d5a909cc
+4cfe9d0b-d545-42bc-b04f-11de2e795baf,4,click,Add HP Laptop to the cart.,completed,,c2ae5fcb-c0c7-4d0c-b09c-e08a2a888e15
+4cfe9d0b-d545-42bc-b04f-11de2e795baf,5,click,Go to the cart to verify that the HP Laptop has been added successfully.,completed,,57c83f76-b90d-47fc-ba64-43ce9e2068dd
+4cfe9d0b-d545-42bc-b04f-11de2e795baf,6,observe,Verify that the cart contains the HP Laptop.,completed,,1c6e7b94-6c6f-4e54-aa40-40ebc65573f7
+50afc478-9f96-4dcf-a4ec-10d928f456f2,0,navigate,Access the Test Runs page to start a test run.,completed,,2b3619fb-b81e-4d24-94b4-2c06a09d8379
+50afc478-9f96-4dcf-a4ec-10d928f456f2,1,read,Verify the presence of the 'Product Detail Page' requirement and the start control.,completed,,d49a5e08-b174-4f6d-a7d0-afe994419580
+50afc478-9f96-4dcf-a4ec-10d928f456f2,2,check,Select the 'Product Detail Page' requirement to enable the start control.,completed,,2cd477fc-7445-4a6e-9ac2-5bae4190f3f7
+50afc478-9f96-4dcf-a4ec-10d928f456f2,3,read,Confirm that the start control is enabled after selecting the requirement.,completed,,74dd2ec1-4574-4066-beca-ffe21ddcc440
+50afc478-9f96-4dcf-a4ec-10d928f456f2,4,click,Activate the start control to create a new test run.,completed,,5bd9eb40-7b12-4b37-b895-4441441c097d
+50afc478-9f96-4dcf-a4ec-10d928f456f2,5,read,Verify that a new test run has been created and is visible without reloading the page.,completed,,1f937f7f-4b54-4cf1-97a9-e23bc3ff0cbc
+5183e43d-af24-4791-a680-df18044e879c,0,click,Access the product detail page for HP Laptop.,completed,,913b8d3f-e0a4-4487-bb67-ef5d1559ef34
+5183e43d-af24-4791-a680-df18044e879c,1,read,View details of the HP Laptop product.,completed,,4f1d61b3-1cf8-4318-9cc1-da3ce1326f7d
+5183e43d-af24-4791-a680-df18044e879c,2,click,Access the product detail page for Lenovo Laptop.,stopped,,0585165f-0025-4a6c-a1ce-b5c451c091e3
+53096668-438d-470d-aa78-77d666bf2a4a,0,click,Navigate to the product detail page for HP Laptop.,completed,,13e5f9ca-0387-46fc-85e1-ca00455a97c4
+53096668-438d-470d-aa78-77d666bf2a4a,1,read,Inspect the product detail page for HP Laptop.,completed,,dc1b909f-d4fc-4a63-96fb-35143a258aaa
+53096668-438d-470d-aa78-77d666bf2a4a,2,click,Navigate to the product detail page for Lenovo Laptop.,completed,,47cb474c-4ce0-47cd-8181-58b60b8e1cf3
+53096668-438d-470d-aa78-77d666bf2a4a,3,read,Inspect the product detail page for Lenovo Laptop.,completed,,e2d2befe-345f-4dff-839e-7e8f2d070ec1
+53096668-438d-470d-aa78-77d666bf2a4a,4,click,Navigate to the product detail page for Mouse.,stopped,,c0ea04b1-4f0c-4dc2-be16-5bfb25e22755
+5381f697-0462-4b9d-9ae4-0c94a2650f19,0,navigate,Access the Test Runs page to start a test run.,completed,,2442cabd-c646-4633-b9de-565512019861
+5381f697-0462-4b9d-9ae4-0c94a2650f19,1,read,Verify the presence of the 'Product Detail Page' requirement and its checkbox.,completed,,2e0938b2-e0aa-4a8c-a093-4bb39c89a117
+5381f697-0462-4b9d-9ae4-0c94a2650f19,2,check,Select the 'Product Detail Page' requirement to enable the start control.,completed,,7e882de8-40ae-4d87-8ec6-f998199fc98d
+5381f697-0462-4b9d-9ae4-0c94a2650f19,3,read,Confirm that the start control is enabled after selecting the requirement.,completed,,334b9398-4349-4aef-a776-02a39a3b1ed8
+5381f697-0462-4b9d-9ae4-0c94a2650f19,4,click,Activate the start control to create a new test run.,completed,,281c148a-b80f-4412-a250-f64a9ac2cd45
+53985e97-0f93-472c-8cc8-31d0999e8f0d,0,click,Select the product to add to cart.,stopped,,767c81cc-48cb-4324-9319-110a615c656c
+5466b275-9c40-4bc0-8420-14bd9048af7d,0,click,Navigate to products available for addition to the cart.,completed,,693fa3a5-7c9b-4fbf-a534-bf79d25983cb
+5466b275-9c40-4bc0-8420-14bd9048af7d,1,click,Select HP Laptop for cart addition.,completed,,11c99efe-4c31-4923-8ff3-ba1778b3d8d3
+5466b275-9c40-4bc0-8420-14bd9048af7d,2,click,Add the selected HP Laptop to the cart.,completed,,1f10f669-c73d-486d-a842-66076b6fcd49
+5466b275-9c40-4bc0-8420-14bd9048af7d,3,click,View the cart to verify the laptop is added.,completed,,82d28433-1b54-4a7f-8b80-acd1030cd84a
+5466b275-9c40-4bc0-8420-14bd9048af7d,4,read,Inspect the cart for the added product.,completed,,771188b1-ee19-477e-9c81-ed6758d7c027
+70119e94-130c-45bc-bf4c-de07ae9e8b95,0,click,Select patient Aidan to review their wound progress report.,stopped,,bbca0296-7642-46c5-93aa-7b0b2cc5b233
+729d4fc2-bfeb-49a0-a027-81b17dbb846a,0,click,Navigate to the sign-in page to check registration access.,completed,,0e97f802-2873-4329-aec4-bb944c6c09b1
+729d4fc2-bfeb-49a0-a027-81b17dbb846a,1,read,Check if registration option is present in the sign-in page.,completed,,334eae0e-48c9-4806-988a-ee2a338b520b
+729d4fc2-bfeb-49a0-a027-81b17dbb846a,2,click,Activate registration option to proceed with user registration.,stopped,,8da8f6d6-5e9c-4a8d-af0f-2097bd2e2b6c
+72a5f2d4-bb39-4ed0-88cf-29f849ac0e9a,0,click,Navigate to the Accessories page to view order-related items.,completed,,6916b626-f4a0-4dab-9d21-14cdc9848c40
+72a5f2d4-bb39-4ed0-88cf-29f849ac0e9a,1,read,Observe the available products and their details on the Accessories page.,completed,,8b304bbf-cd0d-405a-8c85-141bafb8b290
+72a5f2d4-bb39-4ed0-88cf-29f849ac0e9a,2,click,View details of the Stainless Steel Thermos - Yellow to check for order actions.,completed,,f261a9d0-4271-43a2-a98e-ef08be6ed36f
+72a5f2d4-bb39-4ed0-88cf-29f849ac0e9a,3,read,Check the details of the Stainless Steel Thermos - Yellow for any order actions.,completed,,50bce438-91d1-40ab-83b3-b7e122d285ce
+72a5f2d4-bb39-4ed0-88cf-29f849ac0e9a,4,click,Navigate to the Account page to access order history and activity logs.,completed,,1d2b0bf0-5afa-4136-a73d-0a7da20bf4ca
+72a5f2d4-bb39-4ed0-88cf-29f849ac0e9a,5,read,Observe the order history and activity logs on the Account page.,completed,,b99e68ec-9cd7-4685-9764-9fc3d771104d
+72a5f2d4-bb39-4ed0-88cf-29f849ac0e9a,6,click,Access the Order Activity Log to verify recorded actions.,completed,,9f3db018-e57c-41aa-8be8-b53c461ba614
+72a5f2d4-bb39-4ed0-88cf-29f849ac0e9a,7,read,Review the Order Activity Log for entries related to significant actions.,completed,,5f45a8c0-358c-476f-9747-f780cfd1d69d
+741b4aea-26d2-4012-8cc4-5d68ed8a6de6,0,navigate,Access the Test Runs page to start a test run.,completed,,bfcd009c-27bf-4a15-b23c-c1a17c17f176
+741b4aea-26d2-4012-8cc4-5d68ed8a6de6,1,read,Verify the presence of the 'Start a new run' panel and the approved requirement checkbox.,completed,,b0c579f4-0870-4016-b831-4c6d848f9c9f
+741b4aea-26d2-4012-8cc4-5d68ed8a6de6,2,check,Select the approved requirement 'Product Detail Page'.,completed,,e9043822-7a20-4c02-9bb2-7f441cfc7632
+741b4aea-26d2-4012-8cc4-5d68ed8a6de6,3,read,Confirm that the panel updates to report 1 requirement selected and the start control is enabled.,completed,,f6eb466c-02bb-437a-8fbd-4ec19b2a9db1
+741b4aea-26d2-4012-8cc4-5d68ed8a6de6,4,click,Activate the start control to create a new test run.,completed,,1e5a5796-616f-4dfc-b982-f274c9c31500
+741b4aea-26d2-4012-8cc4-5d68ed8a6de6,5,read,Verify that the new test run is created and visible without reloading the page.,completed,,a73ba575-88cb-4946-8a9d-463e98b4bff9
+765940fa-d613-422c-891b-2c1bcbdcecdd,0,click,Navigate to the accessories page to select a product for checkout.,completed,,9133e078-c7fd-4508-941a-b3d51afc64f6
+765940fa-d613-422c-891b-2c1bcbdcecdd,1,click,Select the Stainless Steel Thermos - Yellow for checkout.,completed,,fba95238-7079-4131-a02b-4327c948f621
+765940fa-d613-422c-891b-2c1bcbdcecdd,2,click,Add the selected product to the shopping cart.,stopped,,1fab8762-61bd-4e7f-bd50-fc506efac16c
+76bfc1fb-d88c-4bb6-b91e-9b36c81e6863,0,navigate,Access the Test Runs page to start a test run.,completed,,06c4100c-5bde-47eb-93c4-dbaf2913a9b2
+76bfc1fb-d88c-4bb6-b91e-9b36c81e6863,1,read,Verify the presence of the 'Product Detail Page' requirement with a checkbox.,completed,,43cd0b49-f48b-46a5-bf53-e14e62a36e8c
+76bfc1fb-d88c-4bb6-b91e-9b36c81e6863,2,check,Select the 'Product Detail Page' requirement to enable the start control.,completed,,cfc29bc5-baad-4830-a7ec-ce050dca555e
+76bfc1fb-d88c-4bb6-b91e-9b36c81e6863,3,read,Confirm that the panel reports 1 requirement selected and the start control is enabled.,completed,,430ba7e4-e020-4677-9f1a-ff7524ebd2fc
+76bfc1fb-d88c-4bb6-b91e-9b36c81e6863,4,click,Activate the start control to create a new test run.,completed,,a8d0cb35-5981-4e11-ab82-35dd79052251
+76bfc1fb-d88c-4bb6-b91e-9b36c81e6863,5,read,Verify that a new test run has been created and is visible to the user without reloading the page.,completed,,aa716c38-6973-4018-8fdc-96a9020ebac5
+7a41c04f-b87e-4c76-9068-c89c929fb7bc,0,click,Navigate to the product detail page.,completed,,623ea32d-3e7d-4a5e-ac67-47c841409128
+7a41c04f-b87e-4c76-9068-c89c929fb7bc,1,read,Inspect the product detail page for critical information display.,completed,,a19e4796-adb3-468a-85bb-69373727df48
+7a41c04f-b87e-4c76-9068-c89c929fb7bc,2,read,Check if the product name 'HP Laptop' is displayed correctly.,completed,,3a4fe146-09e5-484b-8a0f-cad395c6c138
+7a41c04f-b87e-4c76-9068-c89c929fb7bc,3,read,Verify the product image is present and loaded correctly.,completed,,96080fae-35a5-464d-9d55-b9957d959e96
+7a41c04f-b87e-4c76-9068-c89c929fb7bc,4,read,Ensure the product description is present and correctly displayed.,completed,,2e4265c3-adb6-4eaa-a180-b1d358bfbde1
+7a41c04f-b87e-4c76-9068-c89c929fb7bc,5,read,Verify the price of the product is visible and accurate.,completed,,1635423a-5de6-45b5-9937-455a360ef2e9
+7a41c04f-b87e-4c76-9068-c89c929fb7bc,6,read,Check the product rating is correctly displayed and formatted.,completed,,734263e2-be95-4850-9f71-7f7ed71aae56
+7a41c04f-b87e-4c76-9068-c89c929fb7bc,7,read,Verify the review count is shown and accurate.,completed,,097bbbe5-ed24-444c-9419-59855064ada9
+7a41c04f-b87e-4c76-9068-c89c929fb7bc,8,read,Ensure that stock availability is indicated correctly.,completed,,4ae620e2-874b-46ae-8ca5-a206bccf8574
+82479905-17cd-4604-8bc6-0a2ffd848b10,0,read,Observe initial page content to check if it has the search feature implemented.,completed,,fdc7b6a9-6fd9-4420-8d4c-b977ed50cca5
+82479905-17cd-4604-8bc6-0a2ffd848b10,1,fill,Input a search keyword to test functionality.,completed,,5f2cdf14-e9a3-4e81-affe-7b84ccf890f1
+82479905-17cd-4604-8bc6-0a2ffd848b10,2,click,Submit the search and load the results page.,stopped,,de7fdfad-5dd1-491d-b7aa-848317ed8f0c
+82e3d7c4-22c6-4075-b35b-d910239276f9,0,click,Navigate to the HP Laptop product detail page.,completed,,dfec7fcf-9806-4f64-9829-4e7429b6e80a
+82e3d7c4-22c6-4075-b35b-d910239276f9,1,read,Gather product details from the HP Laptop product detail page.,completed,,43b8a9be-2137-405e-aa06-b08bb40b62b0
+82e3d7c4-22c6-4075-b35b-d910239276f9,2,click,Navigate to the Lenovo Laptop product detail page.,completed,,f756f8cd-b63b-4e0e-971c-bd7a995bf765
+82e3d7c4-22c6-4075-b35b-d910239276f9,3,read,Gather product details from the Lenovo Laptop product detail page.,completed,,31ab9220-4939-429e-9dbf-e85f10c174e1
+82e3d7c4-22c6-4075-b35b-d910239276f9,4,click,Navigate to the Mouse product detail page.,stopped,,db09a118-26a3-4564-b918-d2049877dac3
+836205e6-36cd-4df5-9d78-91ce2ef2ba19,0,click,Navigate to the products page to observe cart functionality and item availability.,completed,,995386a2-ab4b-4faf-9993-29da8be6d8d5
+836205e6-36cd-4df5-9d78-91ce2ef2ba19,1,click,Open product details for the HP Laptop to confirm it can be added to the cart without the need for authentication.,completed,,4c4cb056-5cdb-406c-a900-357d42bf2c41
+836205e6-36cd-4df5-9d78-91ce2ef2ba19,2,click,Add HP Laptop to the cart to verify the operation does not require authentication or login.,completed,,345f0e74-d3db-487c-bb22-18763e3cb977
+836205e6-36cd-4df5-9d78-91ce2ef2ba19,3,click,Check the cart to see if the HP Laptop has been added successfully without needing to log in.,completed,,8e36e23b-8b21-4fb4-ace2-baba176c8a34
+836205e6-36cd-4df5-9d78-91ce2ef2ba19,4,read,Confirm that the HP Laptop item is present in the cart without requiring authentication details.,completed,,ce770373-dbe0-438a-9964-5c27feedb0b0
+836205e6-36cd-4df5-9d78-91ce2ef2ba19,5,click,Return to the home page after verifying cart functionality.,completed,,6cc8edeb-c35d-4173-b1c7-ce0391af9cec
+87358185-878a-4758-8abd-abaa3e9c6d55,0,click,Navigate to the HP Laptop product page.,completed,,93b0eb77-f8f2-4a23-b565-a1f417ec1606
+87358185-878a-4758-8abd-abaa3e9c6d55,1,click,Add the HP Laptop to the shopping cart.,completed,,c936c2c5-27b1-4cdc-8e54-6630d0ff84e8
+87358185-878a-4758-8abd-abaa3e9c6d55,2,click,Navigate to the shopping cart to verify the added product.,completed,,a30a3cd7-dc64-4c3c-a58d-dfbd4462f72f
+87358185-878a-4758-8abd-abaa3e9c6d55,3,read,Verify that the cart displays the correct product details.,completed,,0b88d670-815a-45f1-b426-e04bf75b44ba
+87358185-878a-4758-8abd-abaa3e9c6d55,4,read,Verify the cart subtotal reflects the added product's price.,completed,,cc4f6fd5-8e27-43cf-90b6-a42007ac0806
+87629e9a-e62b-4f83-9cfd-b6e4ebc0465c,0,click,Navigate to the Accessories page to add items to the cart.,completed,,bce80304-d89f-47e5-aa27-7e61f9e22d95
+87629e9a-e62b-4f83-9cfd-b6e4ebc0465c,1,click,Select the Stainless Steel Thermos - Yellow to add to the cart.,completed,,aacde919-107e-4643-a02e-ecda96c2d99b
+87629e9a-e62b-4f83-9cfd-b6e4ebc0465c,2,click,Return to the home page after adding an item to the cart.,completed,,5a423cc6-ee84-4e80-b5b1-4a57593fcb42
+87629e9a-e62b-4f83-9cfd-b6e4ebc0465c,3,screenshot,Capture the current state of the cart before closing the browser.,completed,,4d73c102-015a-4c5a-907c-11d467cf89be
+87629e9a-e62b-4f83-9cfd-b6e4ebc0465c,4,wait,Wait for a few moments to simulate closing the browser.,stopped,,31e9a5a9-916e-45d1-b76e-af7b283d68d4
+8f293c74-5052-4559-a814-0b197939f45e,0,click,Select patient to review wound progress reports.,stopped,,298195b2-3e2d-4870-8421-f2ea953f3b29
+9222db03-652d-4d59-8762-442715032ecd,0,click,Navigate to the HP Laptop product detail page to verify its content.,completed,,b21ad6f7-a58d-49a7-8840-429b0ce7d4c6
+9222db03-652d-4d59-8762-442715032ecd,1,read,Inspect the product detail page for HP Laptop.,completed,,e965bfa4-090e-46cf-b122-76a6e1f22d15
+9222db03-652d-4d59-8762-442715032ecd,2,click,Navigate to the Lenovo Laptop product detail page to verify its content.,completed,,f98f74a1-3c52-414f-ba28-603dbc6cd95c
+9222db03-652d-4d59-8762-442715032ecd,3,read,Inspect the product detail page for Lenovo Laptop.,completed,,e23a6d16-27c7-4fc7-a172-33b289f4e9c7
+9222db03-652d-4d59-8762-442715032ecd,4,click,Navigate to the Mouse product detail page to verify its content.,completed,,e0e2df4b-3f15-49a6-848e-5441390d4887
+9222db03-652d-4d59-8762-442715032ecd,5,read,Inspect the product detail page for Mouse.,completed,,f158cbb0-6ef6-4516-95b1-b74567a1a557
+9222db03-652d-4d59-8762-442715032ecd,6,click,Navigate to the Monitor product detail page to verify its content.,completed,,3ba0affe-8e74-447c-bcf6-9cf12f78a0cf
+9222db03-652d-4d59-8762-442715032ecd,7,read,Inspect the product detail page for Monitor.,completed,,08205592-ea75-483f-acee-dafdb6a00bef
+9331af08-fb36-436a-8a9c-333d60da701c,0,navigate,Access the Test Runs page to start a test run.,completed,,7ba206a0-3af9-46aa-bb63-026ca589c576
+9331af08-fb36-436a-8a9c-333d60da701c,1,read,Verify the presence of the 'Product Detail Page' requirement and its checkbox.,completed,,3793f530-c43c-4570-9b38-a2f7f10de372
+9331af08-fb36-436a-8a9c-333d60da701c,2,check,Select the 'Product Detail Page' requirement to enable the start control.,completed,,b0cd7567-8366-4af0-8b75-b2a3923a223c
+9331af08-fb36-436a-8a9c-333d60da701c,3,read,Confirm that the panel reports 1 requirement selected and the start control is enabled.,completed,,786fa08e-f0e9-470e-9af5-2e4eb60184e8
+9331af08-fb36-436a-8a9c-333d60da701c,4,click,Activate the start control to create a new test run.,completed,,5742d639-b0dc-4dc3-8581-ab43122a6937
+958cf5c1-aa74-4397-8985-bb1e97995ea4,0,click,Navigate to the Accessories page to select a product for checkout.,completed,,357364a7-cf04-4d2f-85f2-5b5e66623a34
+958cf5c1-aa74-4397-8985-bb1e97995ea4,1,click,Select the Stainless Steel Thermos - Yellow for checkout.,completed,,75231225-3d83-45a7-9b89-203750afb7aa
+958cf5c1-aa74-4397-8985-bb1e97995ea4,2,click,Add the selected product to the shopping cart.,stopped,,cafab28d-f522-4847-a688-8f150c575fa6
+9ac35a89-13e9-4ce3-a96c-7c381b8cae97,0,click,Navigate to the product detail page for HP Laptop,completed,,c49b7f87-45ae-4913-8b3f-7ff5080e21f7
+9ac35a89-13e9-4ce3-a96c-7c381b8cae97,1,read,Gather product details,completed,,432fc527-1e9a-4b53-884f-d9618881fd34
+9ac35a89-13e9-4ce3-a96c-7c381b8cae97,2,read,Gather product image,completed,,81588c7c-b021-49e6-9273-0b87ad4949d8
+9ac35a89-13e9-4ce3-a96c-7c381b8cae97,3,read,Gather product name,completed,,b2b37baa-b344-4077-986e-484021c8fa5f
+9ac35a89-13e9-4ce3-a96c-7c381b8cae97,4,read,Gather product brand,completed,,53bca1e1-c439-46d3-a7bd-5bef543d3f99
+9ac35a89-13e9-4ce3-a96c-7c381b8cae97,5,read,Gather product description,completed,,e1dc4d3c-e46b-460a-9246-bff4a0ddfded
+9ac35a89-13e9-4ce3-a96c-7c381b8cae97,6,read,Gather product price,completed,,b0321ffc-9bc1-49d7-abc7-6b7e1593379a
+9ac35a89-13e9-4ce3-a96c-7c381b8cae97,7,read,Gather product rating,completed,,45ad90a0-4a27-45a1-a9b9-c0689d4f3674
+9ac35a89-13e9-4ce3-a96c-7c381b8cae97,8,read,Gather product review count,completed,,3872b68b-b0ab-41cd-81b6-e2066f84197d
+9ac35a89-13e9-4ce3-a96c-7c381b8cae97,9,read,Gather product stock information,completed,,46adbc10-db1d-4d61-aee9-8b212e7e8985
+ae786928-7ed2-4f26-8c31-84e16848bc85,0,click,Navigate to the workouts section to check for recent activity.,completed,,d9faeb92-1ab2-47b1-811d-04a4d95f6edf
+ae786928-7ed2-4f26-8c31-84e16848bc85,1,read,Observe the content of the workouts section for recent activity.,completed,,7c3edf00-0365-47a9-8544-5d95055213be
+ae786928-7ed2-4f26-8c31-84e16848bc85,2,click,Return to the nutrition dashboard after checking workouts.,completed,,6daef2ab-1094-4f05-a97a-0716f48aeefe
+ae786928-7ed2-4f26-8c31-84e16848bc85,3,read,Verify the dashboard content after returning from workouts.,completed,,eed4250e-33af-4d98-9ded-a5e27c71ae02
+af9613ef-f436-4123-b9db-3d962d3551f7,0,click,Navigate to the product detail page for HP Laptop.,completed,,428d232d-6a2d-4dee-8484-9dc189bde1bd
+af9613ef-f436-4123-b9db-3d962d3551f7,1,read,Gather details about the HP Laptop product.,completed,,d27c7ae5-de22-4450-976f-809d59c77cb3
+af9613ef-f436-4123-b9db-3d962d3551f7,2,click,Navigate to the product detail page for Lenovo Laptop.,completed,,d003792c-8111-4f91-91c6-f248f5f297a9
+af9613ef-f436-4123-b9db-3d962d3551f7,3,read,Gather details about the Lenovo Laptop product.,completed,,72f17b23-082e-4e01-a258-95ad6f2f9901
+af9613ef-f436-4123-b9db-3d962d3551f7,4,click,Navigate to the product detail page for Mouse.,completed,,d1e4549f-989c-4712-b8e9-dac5efc7509f
+af9613ef-f436-4123-b9db-3d962d3551f7,5,read,Gather details about the Mouse product.,completed,,3e2f6eaf-d755-4411-aa5d-566e89556523
+af9613ef-f436-4123-b9db-3d962d3551f7,6,click,Navigate to the product detail page for Monitor.,completed,,35aeb29e-6d88-43db-b34c-76a9da4ce46c
+af9613ef-f436-4123-b9db-3d962d3551f7,7,read,Gather details about the Monitor product.,completed,,6fa61879-e676-4347-84f9-ddfd23f2d0dd
+b67971d5-2360-4472-a09a-c9f060688b67,0,click,Navigate to the checkout step to collect shipping information.,completed,,32eadf29-034b-4aa0-984f-b92c71db036e
+b67971d5-2360-4472-a09a-c9f060688b67,1,read,Observe the shipping information form and its fields.,completed,,336a45c9-30e2-4390-bf8a-4a3857e6a086
+b67971d5-2360-4472-a09a-c9f060688b67,2,read,Verify the presence of the full name field.,completed,,3d7a8945-c45f-4873-ae33-f91d903e3498
+b67971d5-2360-4472-a09a-c9f060688b67,3,read,Verify the presence of the address field.,completed,,08de289f-7a15-4973-8c33-a75d874ae055
+b67971d5-2360-4472-a09a-c9f060688b67,4,read,Verify the presence of the city field.,completed,,15784a53-a063-4187-82be-e77741ba18b9
+b67971d5-2360-4472-a09a-c9f060688b67,5,read,Verify the presence of the postal code field.,completed,,6d71fcb7-69b0-4d22-bdff-7a193836073f
+b67971d5-2360-4472-a09a-c9f060688b67,6,read,Verify the presence of the country field.,completed,,3bad5f08-1784-4558-83e8-140e64377f8f
+bbfdc2e3-b600-4abe-b1af-f52dcb72b9a4,0,click,Navigate to the product detail page for HP Laptop.,completed,,e8474380-fbe0-4ea4-b9f8-a719b2fa8d10
+bbfdc2e3-b600-4abe-b1af-f52dcb72b9a4,1,read,Inspect the product detail page for HP Laptop.,completed,,7c9c0b07-e236-4951-a962-886e10034d46
+bbfdc2e3-b600-4abe-b1af-f52dcb72b9a4,2,click,Navigate to the product detail page for Lenovo Laptop.,completed,,55f8c474-67bf-48ec-82c5-1e860a80c48a
+bbfdc2e3-b600-4abe-b1af-f52dcb72b9a4,3,read,Inspect the product detail page for Lenovo Laptop.,completed,,e128109a-99a0-4132-a2a4-d5530d835189
+bbfdc2e3-b600-4abe-b1af-f52dcb72b9a4,4,click,Navigate to the product detail page for Mouse.,completed,,a141131d-20f4-4788-95f8-b5bc043d2634
+bbfdc2e3-b600-4abe-b1af-f52dcb72b9a4,5,read,Inspect the product detail page for Mouse.,completed,,10e3ab27-887c-4cf7-88f8-a030017d16d5
+bbfdc2e3-b600-4abe-b1af-f52dcb72b9a4,6,click,Navigate to the product detail page for Monitor.,completed,,00181bf4-7d6a-4ea7-9f24-e458823d0d73
+bbfdc2e3-b600-4abe-b1af-f52dcb72b9a4,7,read,Inspect the product detail page for Monitor.,completed,,4bff053d-b07b-48bd-8f01-e70f2a49d5f4
+cdb0b0c9-02a6-4c5f-8636-fb903c3cc650,0,click,Navigate to the HP Laptop product detail page.,completed,,f97b43a3-dcf7-4d0e-9489-11a043560cba
+cdb0b0c9-02a6-4c5f-8636-fb903c3cc650,1,read,Gather product details from the HP Laptop product detail page.,completed,,bc4df74a-e91c-4ed9-9038-8cc0b27b94cc
+cdb0b0c9-02a6-4c5f-8636-fb903c3cc650,2,click,Navigate to the Lenovo Laptop product detail page.,completed,,791ffb15-3641-49f4-8647-a0d5f2cb91fd
+cdb0b0c9-02a6-4c5f-8636-fb903c3cc650,3,read,Gather product details from the Lenovo Laptop product detail page.,completed,,cbcc96ef-786f-42c7-b6c7-2fd6fc5ef1dd
+cdb0b0c9-02a6-4c5f-8636-fb903c3cc650,4,click,Navigate to the Mouse product detail page.,stopped,,a59f7305-6c48-4952-91e3-23790102ac7c
+cef81422-3fb0-49f5-8c47-2d12d2ff4d96,0,click,Navigate to the accessories page to select an item for checkout.,completed,,29be7735-fe36-467b-a4c2-ba022e16d161
+cef81422-3fb0-49f5-8c47-2d12d2ff4d96,1,click,Select the Stainless Steel Thermos - Yellow for checkout.,completed,,611a894c-7c08-4c41-9bad-14eecf730bc1
+cef81422-3fb0-49f5-8c47-2d12d2ff4d96,2,click,Add the selected item to the shopping cart.,stopped,,ee5e4470-b17a-43ad-b1f0-de388396e380
+d04bbefc-8a36-4ae4-b687-f32ed3a656bc,0,click,Navigate to the HP Laptop product detail page.,completed,,55170e49-6dce-454b-bd9b-8608fd336bc6
+d04bbefc-8a36-4ae4-b687-f32ed3a656bc,1,read,Gather details about the HP Laptop product.,completed,,03457b90-42fd-4ec3-bb92-30d0275ed9cc
+d04bbefc-8a36-4ae4-b687-f32ed3a656bc,2,click,Navigate to the Lenovo Laptop product detail page.,completed,,31138839-7ad4-4105-a644-d931afd18c73
+d04bbefc-8a36-4ae4-b687-f32ed3a656bc,3,read,Gather details about the Lenovo Laptop product.,completed,,b9b9d84f-4c15-4d0e-880e-ef070341e73f
+d04bbefc-8a36-4ae4-b687-f32ed3a656bc,4,click,Navigate to the Mouse product detail page.,completed,,1d394a3e-de4a-49ae-a0cc-c35d5e90a6fd
+d04bbefc-8a36-4ae4-b687-f32ed3a656bc,5,read,Gather details about the Mouse product.,completed,,b133b4e6-e595-4406-96a8-6c9dde2b202d
+d04bbefc-8a36-4ae4-b687-f32ed3a656bc,6,click,Navigate to the Monitor product detail page.,completed,,91f4f448-c798-40cc-b0a1-9846c5c2fff8
+d04bbefc-8a36-4ae4-b687-f32ed3a656bc,7,read,Gather details about the Monitor product.,completed,,f55d955a-aca7-41a4-81d7-c8195b7cf8c7
+d46b4fa8-9c18-4924-837c-9fc915276620,0,click,Navigate to product details for HP Laptop,stopped,,56b2a06d-54cb-4fb0-b530-0f5b3fa77add
+ddcc844e-8a9a-4144-9db3-52bf03f5689f,0,click,Select the HP Laptop product to view its details.,completed,,d41ac79f-27e4-41cb-b51d-85e18b55b2fe
+ddcc844e-8a9a-4144-9db3-52bf03f5689f,1,click,Add the HP Laptop to the shopping cart.,completed,,30ded67e-6fd6-443d-9102-79b193729074
+ddcc844e-8a9a-4144-9db3-52bf03f5689f,2,click,Navigate to the shopping cart to verify the added product.,completed,,5e1c722c-db05-4a6b-a912-90faebb0c0ff
+ddcc844e-8a9a-4144-9db3-52bf03f5689f,3,read,Verify that the cart displays the correct product details and subtotal.,completed,,593c8336-1d21-4250-afee-25b71c1bf0df
+ddcc844e-8a9a-4144-9db3-52bf03f5689f,4,click,Change the quantity of the product in the cart.,completed,,76162645-9a81-4a57-bdcd-14cd2b2f0a12
+ddcc844e-8a9a-4144-9db3-52bf03f5689f,5,read,Verify that the cart count and subtotal are updated correctly after changing the quantity.,completed,,21bb04cb-de97-464d-b788-3135e22b1c81
+ddcc844e-8a9a-4144-9db3-52bf03f5689f,6,click,Remove the product from the cart.,stopped,,73763c21-cf26-4162-a91c-cceac887f3ae
+df55718f-77cf-4b90-9f91-6d442a8f8996,0,click,Navigate to the Accessories page to view product recommendations.,completed,,f80715b1-02d6-4fbd-8af1-b4748fc2d017
+df55718f-77cf-4b90-9f91-6d442a8f8996,1,read,Observe the product recommendations displayed on the Accessories page.,completed,,26b1d76a-4e21-4d40-a9a0-53b0160044dc
+df55718f-77cf-4b90-9f91-6d442a8f8996,2,click,Navigate to the shopping cart to check for product recommendations.,completed,,13ad54fe-988a-41bc-bb23-28fdb5f1a7a2
+df55718f-77cf-4b90-9f91-6d442a8f8996,3,read,Observe the product recommendations displayed in the shopping cart.,completed,,cb4b08ad-23d1-48ec-ba5d-67646301de0b
+e3865820-1e7b-4467-8dcc-440274cd3eb0,0,click,Navigate to the product detail page for HP Laptop.,completed,,503da08a-7a29-4379-84e5-83dc7af6e614
+e3865820-1e7b-4467-8dcc-440274cd3eb0,1,read,Inspect the product detail page for HP Laptop.,completed,,9c536407-6116-4e5a-bc61-efcc12491031
+e3865820-1e7b-4467-8dcc-440274cd3eb0,2,click,Navigate to the product detail page for Lenovo Laptop.,completed,,0f8fa779-fcf9-400e-b4f2-ffff53492dde
+e3865820-1e7b-4467-8dcc-440274cd3eb0,3,read,Inspect the product detail page for Lenovo Laptop.,completed,,8c0383cd-9179-464b-a35f-6adf360d20b3
+e3865820-1e7b-4467-8dcc-440274cd3eb0,4,click,Navigate to the product detail page for Mouse.,completed,,299e199d-dfb6-4630-a4ce-94991c3dae2b
+e3865820-1e7b-4467-8dcc-440274cd3eb0,5,read,Inspect the product detail page for Mouse.,completed,,c7d2dc02-802e-46b6-974f-635d59555041
+e3865820-1e7b-4467-8dcc-440274cd3eb0,6,click,Navigate to the product detail page for Monitor.,completed,,a2a1cf54-c95b-4c74-838a-3281954db620
+e3865820-1e7b-4467-8dcc-440274cd3eb0,7,read,Inspect the product detail page for Monitor.,completed,,18427346-9400-44bb-9725-4d920e3bea25
+e95821d9-3bdb-4be9-a583-d383a2b7297e,0,click,Navigate to the HP Laptop product detail page.,completed,,6a674026-717d-4158-bc73-7be4e62a386d
+e95821d9-3bdb-4be9-a583-d383a2b7297e,1,read,Gather details about the HP Laptop product.,completed,,cd3333fd-7696-40e2-af33-19b1118f07ed
+e95821d9-3bdb-4be9-a583-d383a2b7297e,2,read,Verify the product image is displayed correctly.,completed,,3ba6c565-2687-420e-951c-ed2dd7bdec8d
+e95821d9-3bdb-4be9-a583-d383a2b7297e,3,read,Verify the product name is displayed correctly.,completed,,4d2f69ab-4033-48c1-8956-1bec8e588c31
+e95821d9-3bdb-4be9-a583-d383a2b7297e,4,read,Verify the product brand is displayed correctly.,completed,,d2449c2f-c4b3-4033-b1c2-648d13ac1a59
+e95821d9-3bdb-4be9-a583-d383a2b7297e,5,read,Verify the product description is displayed correctly.,completed,,cec3ff02-f4cd-4fdb-a8b2-968e5bd1760e
+e95821d9-3bdb-4be9-a583-d383a2b7297e,6,read,Verify the product price is displayed correctly.,completed,,3dea9c2c-9b22-40e2-b420-067587a2e428
+e95821d9-3bdb-4be9-a583-d383a2b7297e,7,read,Verify the product rating is displayed correctly.,completed,,fb71b0bd-2105-4f67-bb3f-25c513662d1c
+e95821d9-3bdb-4be9-a583-d383a2b7297e,8,read,Verify the review count is displayed correctly.,completed,,a4e3e7e6-9e47-46be-b609-9343fb815bfd
+e95821d9-3bdb-4be9-a583-d383a2b7297e,9,read,Verify the stock information is displayed correctly.,completed,,376d4a35-5552-4917-9a06-41e5c861427d
+f07e9172-968b-4a73-8815-7b9e0328378e,0,click,Navigate to the HP Laptop product page to initiate adding it to the cart.,completed,,b182cd1b-6d43-45ff-96f3-3dbf603040e7
+f07e9172-968b-4a73-8815-7b9e0328378e,1,click,Add HP Laptop to the shopping cart.,completed,,4e2f6b5b-b61b-4cc1-845b-d83ba7257a5c
+f07e9172-968b-4a73-8815-7b9e0328378e,2,click,Go to the shopping cart to verify if the product was added successfully.,completed,,18799bba-8c58-4521-8d92-30bdae9e4c9b
+f07e9172-968b-4a73-8815-7b9e0328378e,3,read,Verify the details of the products in the shopping cart for correctness.,completed,,bcac5ac4-263d-471b-b3d6-2c3f1db0542c
+f07e9172-968b-4a73-8815-7b9e0328378e,4,read,Check if the cart icon count reflects the correct quantity of products added.,completed,,0441655b-293f-4f53-95ee-ba7a19b5043d
+f07e9172-968b-4a73-8815-7b9e0328378e,5,click,Check the specific details in the shopping cart for the added HP Laptop.,completed,,5d9528c0-38d1-4476-899d-fe0c99202135
+f07e9172-968b-4a73-8815-7b9e0328378e,6,read,Verify that HP Laptop is correctly displayed in the cart with all details.,completed,,7f76a0a5-5f95-4c18-b71f-a7766de91a99
+f07e9172-968b-4a73-8815-7b9e0328378e,7,screenshot,Capture the final state of the cart for records.,completed,,d0654e21-789b-4435-85df-745bc11d7a40
+f4682718-f3a4-425b-849f-a7781b1f998c,0,click,Navigate to the HP Laptop product detail page.,completed,,c8fa8115-08e5-49ce-a777-0b70e6168b44
+f4682718-f3a4-425b-849f-a7781b1f998c,1,read,Gather product details from the HP Laptop product detail page.,completed,,50b4f17a-30e6-43ec-8e99-b23d4da2c596
+f4682718-f3a4-425b-849f-a7781b1f998c,2,click,Navigate to the Lenovo Laptop product detail page.,completed,,b3e46d22-63cb-44ea-ac36-561fd0038638
+f4682718-f3a4-425b-849f-a7781b1f998c,3,read,Gather product details from the Lenovo Laptop product detail page.,completed,,7350a768-f78e-43d6-9328-8d514ce5eb9a
+f4682718-f3a4-425b-849f-a7781b1f998c,4,click,Navigate to the Mouse product detail page.,completed,,6e76d47a-43c8-4fa6-934f-291968f9154f
+f4682718-f3a4-425b-849f-a7781b1f998c,5,read,Gather product details from the Mouse product detail page.,completed,,097c1948-0229-4362-9236-60e01dda7450
+f4682718-f3a4-425b-849f-a7781b1f998c,6,click,Navigate to the Monitor product detail page.,completed,,37bcc856-1435-4732-9a1f-98089aa864f5
+f4682718-f3a4-425b-849f-a7781b1f998c,7,read,Gather product details from the Monitor product detail page.,completed,,d8e5fac6-2221-460c-b82a-50a0eb04b19c
+f4f94cfc-f566-42b9-8873-2c42c6aaa0a4,0,click,Select the patient named Aidan to review progress reports.,completed,,950a5435-a662-4e0d-be39-4d3444fca905
+f4f94cfc-f566-42b9-8873-2c42c6aaa0a4,1,click,Access the selected patient's progress report.,stopped,,2d385ed3-5daa-4c6f-9337-210fc07231b5
+fb610e14-a9f2-485d-9bce-fa34d26afedb,0,click,Navigate to HP Laptop product detail page,completed,,ba6a67d6-e376-419e-b768-f36d75c52cc9
+fb610e14-a9f2-485d-9bce-fa34d26afedb,1,read,Verify product details for HP Laptop,completed,,9202d28c-b9ba-44e0-89ec-94f6182072db
+fb610e14-a9f2-485d-9bce-fa34d26afedb,2,click,Navigate to Lenovo Laptop product detail page,completed,,8ca0faa2-80cc-431c-9dfd-1c6e57a9f8d5
+fb610e14-a9f2-485d-9bce-fa34d26afedb,3,read,Verify product details for Lenovo Laptop,completed,,ed63e3e2-36cd-4208-b129-1bc472d2af07
+fb610e14-a9f2-485d-9bce-fa34d26afedb,4,click,Navigate to Mouse product detail page,completed,,3a63ef8d-2f31-492e-83fc-cdab33f2b367
+fb610e14-a9f2-485d-9bce-fa34d26afedb,5,read,Verify product details for Mouse,completed,,1ebbc16c-40da-4b2d-a02e-ea27cf07dc28
+fb610e14-a9f2-485d-9bce-fa34d26afedb,6,click,Navigate to Monitor product detail page,completed,,11f4424d-0cb4-41dd-98de-db9597587d58
+fb610e14-a9f2-485d-9bce-fa34d26afedb,7,read,Verify product details for Monitor,completed,,e8487b82-0864-4d8d-85a4-47d7e2804948
+fce29500-ea1f-4439-8023-c3ff6d34cfda,0,click,Navigate to the HP Laptop product page to add the product to the cart.,stopped,,21eb6c11-4f52-477c-928c-9aadc347a92c
+fd394e44-1e0d-4953-b369-089e081521e1,0,click,Navigate to the products page to view available items.,completed,,075bac9f-0fe7-4803-8752-1d5902f19379
+fd394e44-1e0d-4953-b369-089e081521e1,1,read,Observe the list of products available for selection.,completed,,c7a81b18-c4b1-4230-bb87-c342e649916c
+fd394e44-1e0d-4953-b369-089e081521e1,2,click,Select the HP Laptop to view its details and add it to the cart.,stopped,,b77b8eb9-915d-459e-bbf5-ff494bec2121
+fdf7b891-0b80-48d8-a822-3310d2c264ff,0,click,Select Lenovo Laptop for purchase.,completed,,174af0bf-e257-43e5-8740-84fc415df67c
+fdf7b891-0b80-48d8-a822-3310d2c264ff,1,click,Add the Lenovo Laptop to the shopping cart.,completed,,fdafff6a-3257-46b0-a29c-bdb654753948
+fdf7b891-0b80-48d8-a822-3310d2c264ff,2,click,View the shopping cart with added product.,completed,,239556a3-ca7e-4649-9034-c511030197e2
+fdf7b891-0b80-48d8-a822-3310d2c264ff,3,read,Verify the added product information and subtotal.,completed,,f12dc0e0-94a0-464e-b503-fbc641b80211
+ff21c539-8b93-4bbc-b862-a998de48fd8a,0,click,Navigate to the HP Laptop product detail page.,completed,,c294a139-ad1a-462d-9ee2-3e7b225cf5e2
+ff21c539-8b93-4bbc-b862-a998de48fd8a,1,read,Gather product details from the HP Laptop product detail page.,completed,,197e92bf-c16c-4ca9-a52a-6bc9077a180e
+ff21c539-8b93-4bbc-b862-a998de48fd8a,2,click,Navigate to the Lenovo Laptop product detail page.,completed,,f134a1b2-0e25-4c0f-afd9-97d5a7e13948
+ff21c539-8b93-4bbc-b862-a998de48fd8a,3,read,Gather product details from the Lenovo Laptop product detail page.,completed,,b2906e3e-f368-451e-9d10-cdd3b2b8dfd4
+ff21c539-8b93-4bbc-b862-a998de48fd8a,4,click,Navigate to the Mouse product detail page.,stopped,,d15eafdb-ed2e-41f3-8fbf-0107a30fce08
+ff683fb6-d52c-4daa-ac0c-45156dd9e8e9,0,navigate,Navigate to the registration section to check for the relevant controls for signing up.,stopped,,62559f7d-3ba2-4afd-bb0b-013f381e0881
